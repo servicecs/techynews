@@ -1,6 +1,69 @@
 {
-  "updated": "2026-11-30T03:59:36.246931+00:00",
+  "updated": "2026-11-30T15:12:03.262576+00:00",
   "mkd": [
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "Нова алатка за Android измами имитира апликации на 182 банки и 38 крипто платформи",
+      "description": "Компанијата за сајбер безбедност CloudSEK објави детали за комерцијален пакет за Android измами што се продава под името Godfather Tech. Според истражувачите, пакетот има лажни екрани за 182 банки од 56 земји и територии, како и за 38 крипто берзи, паричници и апликации за плаќање. CloudSEK дошле до кодот и алатките преку отворена папка на […]",
+      "url": "https://smartportal.mk/novosti/veb-i-bezbednost/nova-alatka-android-izmami-banki-i-kripto/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/11/february-18-2020-brazil-in-Depositphotos_345565432_XL-150x150.webp",
+      "date": "Mon, 30 Nov 2026 12:40:10 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "Развивачите на Linux објаснија зошто грешките откриени со вештачка интелигенција не се чуваат во тајност",
+      "description": "Упатствата за пријавување безбедносни пропусти во Linux јадрото се ажурирани, а во фокусот повторно се грешките откриени со вештачка интелигенција. Измените ги напиша развивачот Вили Таро (Willy Tarreau), ги прегледаа Грег Кроа-Хартман и Јохан Ховолд, а Линус Торвалдс ги спои во недела, непосредно пред објавата на Linux 7.4-rc5. Правилото „ако сте користеле помош од вештачка […]",
+      "url": "https://smartportal.mk/novosti/softver-prog/zosto-greskite-vo-linux-otkrieni-so-ai-se-javni/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/11/web-application-development-business-technology-Depositphotos_595813616_XL-150x150.webp",
+      "date": "Mon, 30 Nov 2026 11:56:04 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "Развојната верзија на Wine доби изворна поддршка за Mac компјутерите со Apple чипови",
+      "description": "Проектот Wine, кој овозможува Windows апликации да работат на Linux и macOS, ја објави развојната верзија 11.23. Првата ставка во листата на новости е поддршката за „ARM64 macOS“, односно за Mac компјутерите со Apple чипови од M серијата. Тоа значи дека самиот Wine сега може да работи изворно на овие процесори. Досега на нив работеше […]",
+      "url": "https://smartportal.mk/novosti/softver-prog/wine-razvojna-verzija-izvorna-poddrska-mac/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/11/WINE-logo.webp",
+      "date": "Mon, 30 Nov 2026 10:51:27 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "Zen е бесплатен блокатор на реклами со отворен код за сите апликации на компјутерот",
+      "description": "Блокаторите на реклами најчесто работат како додатоци во прелистувачот, а Zen е проект со отворен код кој рекламите и скриптите за следење ги блокира во целиот систем, на Windows, macOS и Linux. Проектот деновиве го пренесе и профилот GitHub Projects на X, а не треба да се меша со прелистувачот Zen Browser. Zen на компјутерот […]",
+      "url": "https://smartportal.mk/novosti/softver-prog/zen-besplaten-blokator-na-reklami/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/11/zen-block-ads-1-150x150.webp",
+      "date": "Mon, 30 Nov 2026 10:31:03 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "WhatsApp ќе овозможи купување „eSIM“ за патување во апликацијата и тестира пораки за еднократно читање",
+      "description": "WhatsApp најави дека корисниците наскоро ќе можат да купат и инсталираат „eSIM“ со мобилен интернет за патувања во странство, без да ја напуштат апликацијата. Според објавата на компанијата, за тоа ќе бидат потребни „неколку допири“, а по пристигнувањето во странство WhatsApp продолжува да се користи со истиот телефонски број, без барање локална SIM картичка на […]",
+      "url": "https://smartportal.mk/novosti/softver-prog/whatsapp-ke-ovozmozi-esim/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/11/sankt-petersburg-russia-january-24-Depositphotos_181580026_XL-150x150.webp",
+      "date": "Mon, 30 Nov 2026 10:16:59 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "Apple, Samsung и Xiaomi планираат да испорачаат помалку телефони во 2027 година поради скапата меморија",
+      "description": "Повеќето големи производители на телефони планираат следната година да испорачаат помалку уреди, а главната причина е скапата меморија. Ова го објави кинескиот медиум Jiemian, кој се повикува на извори од синџирот на снабдување. Најмногу кратат Xiaomi и vivo. Xiaomi, според Jiemian, целта ја спушта од околу 120 милиони телефони за 2026 на околу 90 милиони […]",
+      "url": "https://smartportal.mk/novosti/smartfoni/apple-samsung-xiaomi-planiraat-pomalku-telefoni-vo-2027/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/11/set-four-black-different-smartphones-Depositphotos_372442680_XL-150x150.webp",
+      "date": "Mon, 30 Nov 2026 09:55:20 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "„Милионски тендер“ за македонски средношколци: Новата генерација не сака привилегирани во јавните набавки",
+      "description": "Тендерите би требало да ги добиваат компаниите со најдобрите понуди, а не оние со најголемите административни капацитети. Но, колку мали компании воопшто добиваат шанса да се натпреваруваат со големите? Колку деловни можности пропуштаат поради сложените процедури, обемната документација или едноставно затоа што никој навреме не ги информирал за нив? Може ли вештачката интелигенција да го […]",
+      "url": "https://smartportal.mk/novosti/kompanii-institucii/milionski-tender-makedonski-srednoskolci/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/11/brainster-milionski-tender-1-150x150.webp",
+      "date": "Mon, 30 Nov 2026 09:18:10 +0000"
+    },
     {
       "category": "mkd",
       "source": "SmartPortal",
@@ -30,246 +93,183 @@
     },
     {
       "category": "mkd",
-      "source": "SmartPortal",
-      "title": "YouTube го означи линкот до Firefox во видео за алтернативи на Google како спам",
-      "description": "YouTube го известил каналот All Things Secured дека отстранил линк до официјалната страница на Firefox од едно нивно видео, со образложение дека ги прекршува правилата за спам, измамнички практики и измами. Авторот на каналот, Џош, го сподели известувањето на X, со коментар дека нарекувањето на Firefox „спам“ е „многу валкан начин да се ослободите од […]",
-      "url": "https://smartportal.mk/novosti/veb-i-bezbednost/youtube-link-do-firefox-oznacen-kako-spam/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/04/zulfugar-karimov-UlPhH_frGCo-unsplash-150x150.webp",
-      "date": "Fri, 27 Nov 2026 10:27:40 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Valve го објави Proton 11.0-3 со 15 нови игри што работат на Linux и бројни поправки",
-      "description": "Valve го објави Proton 11.0-3, нова верзија од стабилната серија на алатката што овозможува Windows игрите од Steam да работат на Linux, SteamOS и Steam Deck. Proton 11 е стабилен уште од 11.0-1 во јули, а листата на промени во новата верзија е доста долга, со околу 95 ставки. Valve наведува 15 игри кои отсега […]",
-      "url": "https://smartportal.mk/novosti/gejming/valve-go-objavi-proton-11-0-3/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/11/august-2022-brazil-photo-illustration-Depositphotos_599728786_XL-150x150.webp",
-      "date": "Fri, 27 Nov 2026 10:09:13 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Торвалдс остро „искара“ одржувач на Linux што испрати 41.197 линии код во завршната фаза",
-      "description": "Линус Торвалдс, креаторот на Linux, остро го искара Тед Цо, одржувачот на системот на датотеки ext4, откако тој во вторник побара во јадрото да влезат 94 промени со вкупно 41.197 нови линии код. Проблемот, според Торвалдс, е времето, бидејќи Linux 7.4 е веќе во фазата на пробни верзии („rc“), кога кодот треба да се „смирува“, […]",
-      "url": "https://smartportal.mk/novosti/softver-prog/torvalds-iskara-odrzuvac-mnogu-linii-kod/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/10/LinuxCon_Europe_Linus_Torvalds_03-150x150.webp",
-      "date": "Thu, 26 Nov 2026 12:44:16 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Firefox доби копче за брзо бришење на историјата и избор кои страници одат преку VPN",
-      "description": "Mozilla го објави Firefox 161, а меѓу новостите се две функции поврзани со приватноста, кои ги најави уште во октомври. Тоа се копчето „🔥“ за брзо бришење на податоците од прелистувањето и правила со кои се избира кои страници автоматски се отвораат преку вградениот VPN, а кои без него. Копчето 🔥 досега постоеше во приватниот […]",
-      "url": "https://smartportal.mk/novosti/softver-prog/firefox-kopce-brisenje-istorija/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/11/Fire-Button-2048x1152.png-150x150.webp",
-      "date": "Thu, 26 Nov 2026 12:23:57 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Новиот Pop!_OS носи теми на еден клик, поддршка за таблети за цртање и автоматски ажурирања",
-      "description": "Американската компанија System76, која продава лаптопи и компјутери со Linux, го објави Pop!_OS 26.04 LTS, новата верзија со долгорочна поддршка на својата дистрибуција. Таа се заснова на Ubuntu 26.04 LTS, која излезе во април и доаѓа со COSMIC, десктопот што компанијата сама го развива. Главната новина се Constellations, готови теми кои со еден клик ги […]",
-      "url": "https://smartportal.mk/novosti/operativni-sistemi/pop-os-26-04/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/11/8sjSMljpgYn2bbU4_poptheme.jpg-150x150.webp",
-      "date": "Thu, 26 Nov 2026 11:46:24 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Canonical подготвува нова алатка за пребарување и апликации во Ubuntu со вештачка интелигенција само по избор",
-      "description": "Canonical откри повеќе детали за новиот начин на работа со Ubuntu системот за десктоп, кој на прв поглед изгледа како „launcher“ за брзо пребарување на датотеки и стартување апликации, слично на Spotlight на Mac. Дидие Рош од тимот за Ubuntu десктопот објасни на форумот на Ubuntu дека целта е едно место, прилагодено на тастатура и […]",
-      "url": "https://smartportal.mk/novosti/operativni-sistemi/canonical-nova-alatka-prebaruvanje-i-aplikacii-so-vi/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/11/warty_launcher-150x150.webp",
-      "date": "Thu, 26 Nov 2026 11:17:28 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "WhatsApp воведува закажување на пораките што може да се испратат и до 14 дена подоцна",
-      "description": "WhatsApp почна да ја воведува можноста за закажување на пораките, функција што според објавата на компанијата е меѓу најбараните од корисниците. Пораката се пишува „кога ќе се сетите“, а се испраќа подоцна, од 10 минути до 14 дена однапред и тоа во разговорите еден на еден и во групите. WhatsApp ги дава и очекуваните примери: […]",
-      "url": "https://smartportal.mk/novosti/softver-prog/whatsapp-zakazani-poraki/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/11/906869814_1687983666337980_6016121492841745262_n.png-150x150.webp",
-      "date": "Thu, 26 Nov 2026 10:29:19 +0000"
+      "source": "Time.mk - All",
+      "title": "Нови правила за истраги, притвор и замрзнување имот во предлог-законот за кривична постапка | Deutsche Welle",
+      "description": "",
+      "url": "https://time.mk/c/631b0140dc/novi-pravila-za-istragi-pritvor-i-zamrznuvanje-imot-vo-predlog-zakonot-za-krivicna-postapka.html",
+      "image": "https://static.dw.com/image/51473704_301.jpg",
+      "date": "Mon, 30 Nov 2026 13:02:49 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Приведен синот на Борис Кондарко за нападот врз работници на „Комунална хигиена“ – објави заменик-министерот за внатрешни | 360 степени",
+      "title": "Покривот на болницата во Штип ќе биде целосно саниран до 20 декември, за новата зграда се бара изведувач | Скопје1",
       "description": "",
-      "url": "https://time.mk/c/31359ee387/priveden-sinot-na-boris-kondarko-za-napadot-vrz-rabotnici-na-komunalna-higiena-objavi-zamenik-ministerot-za-vnatresni.html",
-      "image": "https://360stepeni.mk/wp-content/uploads/2026/11/FB_IMG_1795995904761.jpg",
-      "date": "Sun, 29 Nov 2026 23:56:27 +0000"
+      "url": "https://time.mk/c/67452f9d94/pokrivot-na-bolnicata-vo-stip-ke-bide-celosno-saniran-do-20-dekemvri-za-novata-zgrada-se-bara-izveduvac.html",
+      "image": "https://fls-a0a6331f-aa52-4911-bb98-f749c6b695c6.laravel.cloud/88652/conversions/text-max.jpg",
+      "date": "Mon, 30 Nov 2026 13:52:38 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Снегот остави десетици села без струја – патиштата сега се проодни, но се препорачува внимателно возење | Слободен Печат",
+      "title": "Намалени цените на дизелот, бензините остануваат со иста цена | Независен",
       "description": "",
-      "url": "https://time.mk/c/80d85779a4/snegot-ostavi-desetici-sela-bez-struja-patistata-sega-se-proodni-no-se-preporacuva-vnimatelno-vozenje.html",
-      "image": "https://www.slobodenpecat.mk/wp-content/uploads/2026/11/sneg-na-patishtata-300x169.jpg",
-      "date": "Sun, 29 Nov 2026 17:12:24 +0000"
+      "url": "https://time.mk/c/e610b25d4b/namaleni-cenite-na-dizelot-benzinite-ostanuvaat-so-ista-cena.html",
+      "image": "https://nezavisen.mk/wp-content/uploads/2026/01/benzinska1.jpg",
+      "date": "Mon, 30 Nov 2026 14:39:00 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Шпанија оди во десно, завршува осумгодишното владеење на социјалистот Санчез | Независен",
+      "title": "Ограничување на социјалните мрежи за деца под 15 години, предлог-законот не доби поддршка во Собраниската комисија | Фактор",
       "description": "",
-      "url": "https://time.mk/c/9535f70654/spanija-odi-vo-desno-zavrsuva-osumgodisnoto-vladeenje-na-socijalistot-sancez.html",
-      "image": "https://nezavisen.mk/wp-content/uploads/2026/11/izbori-spanioja.png",
-      "date": "Sun, 29 Nov 2026 23:28:23 +0000"
+      "url": "https://time.mk/c/b23b038e20/ogranicuvanje-na-socijalnite-mrezi-za-deca-pod-15-godini-predlog-zakonot-ne-dobi-poddrska-vo-sobraniskata-komisija.html",
+      "image": "https://faktor.mk/media/main/2026/11/20261130141751.jpg",
+      "date": "Mon, 30 Nov 2026 13:18:41 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Револтирани сопственици на земјиште се закануваат дека ќе ја блокираат изградбата на автопатот Скопје – Блаце | Слободен Печат",
+      "title": "Со нов закон ќе се регулира статусот на младинските работници, Велковски најави подобри услови и професионален развој | Нова Македонија",
       "description": "",
-      "url": "https://time.mk/c/60a60707c7/revoltirani-sopstvenici-na-zemjiste-se-zakanuvaat-deka-ke-ja-blokiraat-izgradbata-na-avtopatot-skopje-blace.html",
-      "image": "https://360stepeni.mk/wp-content/uploads/2026/11/protest-od-soptsvenici-na-zemjiste-na-patot-kon-Blace.jpg",
-      "date": "Sun, 29 Nov 2026 22:18:19 +0000"
+      "url": "https://time.mk/c/eca5b0e33d/so-nov-zakon-ke-se-regulira-statusot-na-mladinskite-rabotnici-velkovski-najavi-podobri-uslovi-i-profesionalen-razvoj.html",
+      "image": "https://novamakedonija.com.mk/wp-content/uploads/2026/10/gjoko-velkovski-1-150x150.jpg",
+      "date": "Mon, 30 Nov 2026 15:08:45 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Зајкова: Граѓаните да не плаќаат непотребни провизии за сопствените пари | Скопје1",
+      "title": "Два политички земјотреса во Европа: Шпанија сврте надесно, Србија избра студенти | Трн",
       "description": "",
-      "url": "https://time.mk/c/abf80183b9/zajkova-gragjanite-da-ne-plakaat-nepotrebni-provizii-za-sopstvenite-pari.html",
-      "image": "https://360stepeni.mk/wp-content/uploads/2026/11/Monika-Zajkova.jpg",
-      "date": "Sun, 29 Nov 2026 17:40:49 +0000"
+      "url": "https://time.mk/c/5a935560cd/dva-politicki-zemjotresa-vo-evropa-spanija-svrte-nadesno-srbija-izbra-studenti.html",
+      "image": "https://trn.mk/wp-content/uploads/2026/11/14484344.jpg",
+      "date": "Mon, 30 Nov 2026 11:03:05 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Лалиња покрај 63-те јавори во Кочани во спомен на загинатите во „Пулс“ | Слободен Печат",
+      "title": "Мукаетов: Алкалоид годинава очекува продажба од 360 милиони евра | Press24",
       "description": "",
-      "url": "https://time.mk/c/04fdf7beae/lalinja-pokraj-63-te-javori-vo-kocani-vo-spomen-na-zaginatite-vo-puls.html",
-      "image": "https://www.slobodenpecat.mk/wp-content/uploads/2025/05/kocani-kochani-e1747298557289-300x167.jpg",
-      "date": "Sun, 29 Nov 2026 21:26:18 +0000"
+      "url": "https://time.mk/c/30a3697624/mukaetov-alkaloid-godinava-ocekuva-prodazba-od-360-milioni-evra.html",
+      "image": "http://press24.mk/wp-content/uploads/ndb-featured/86205.jpg",
+      "date": "Mon, 30 Nov 2026 14:56:47 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Невработеноста кај младите во ЕУ е трипати повисока отколку кај повозрасните | Радио МОФ",
+      "title": "Алта банка без купувач, утре поевтина за 2,3 милиони евра | Вечер Прес",
       "description": "",
-      "url": "https://time.mk/c/632d7dec75/nevrabotenosta-kaj-mladite-vo-eu-e-tripati-povisoka-otkolku-kaj-povozrasnite.html",
-      "image": "https://www.radiomof.mk/wp-content/uploads/2021/05/rabota-od-doma-702x336.jpg",
-      "date": "Sun, 29 Nov 2026 16:14:27 +0000"
+      "url": "https://time.mk/c/bdc1d8e570/alta-banka-bez-kupuvac-utre-poevtina-za-2-3-milioni-evra.html",
+      "image": "https://www.vecer.press/wp-content/uploads/2026/11/alta-banka-6.jpg",
+      "date": "Mon, 30 Nov 2026 14:21:18 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Граѓаните бараат спас кај Народниот правобранител: Поднесени десетици пријави за враќање брзи кредити | Фактор",
+      "title": "Свиреше во панк група, беше силен активист и министер: Кој е Лука Месец наследникот на Зоран Јанковиќ во Љубљана | Независен",
       "description": "",
-      "url": "https://time.mk/c/4509ad0065/gragjanite-baraat-spas-kaj-narodniot-pravobranitel-podneseni-desetici-prijavi-za-vrakanje-brzi-krediti.html",
-      "image": "https://faktor.mk/media/main/2022/10/20221010064737.jpg",
-      "date": "Sun, 29 Nov 2026 14:30:23 +0000"
+      "url": "https://time.mk/c/4dd0a6cef2/svirese-vo-pank-grupa-bese-silen-aktivist-i-minister-koj-e-luka-mesec-naslednikot-na-zoran-jankovik-vo-ljubljana.html",
+      "image": "https://nezavisen.mk/wp-content/uploads/2026/11/Luka-Mesec-1024x771.jpg",
+      "date": "Mon, 30 Nov 2026 10:15:14 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "По 20 години Љубљана доби нов градоначалник | Независен",
+      "title": "Воз прегазил 14-годишно девојче во Белград — загинало на самото место | Слободен Печат",
       "description": "",
-      "url": "https://time.mk/c/68fccb8925/po-20-godini-ljubljana-dobi-nov-gradonacalnik.html",
-      "image": "https://nezavisen.mk/wp-content/uploads/2026/11/luka-mesec-desno-nov-gradonacalnik-na-ljubljana.png",
-      "date": "Sun, 29 Nov 2026 23:54:19 +0000"
+      "url": "https://time.mk/c/182121a72e/voz-pregazil-14-godisno-devojce-vo-belgrad-zaginalo-na-samoto-mesto.html",
+      "image": "https://www.slobodenpecat.mk/wp-content/uploads/2026/09/Градски-воз-4-300x225.jpg",
+      "date": "Mon, 30 Nov 2026 10:40:44 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "ВИДЕО | Снежното невреме го погоди Балканот – села без струја и вода, заглавени патници и затворени автопати | Слободен Печат",
+      "title": "Санчез поднесе оставка како лидер на социјалистите по изборниот пораз во Шпанија | Bloomberg Adria",
       "description": "",
-      "url": "https://time.mk/c/35aac11828/video-sneznoto-nevreme-go-pogodi-balkanot-sela-bez-struja-i-voda-zaglaveni-patnici-i-zatvoreni-avtopati.html",
-      "image": "https://www.slobodenpecat.mk/wp-content/uploads/2026/11/sneg-bugarija-guzvi-300x181.jpg",
-      "date": "Sun, 29 Nov 2026 18:14:18 +0000"
+      "url": "https://time.mk/c/d9bfb897df/sancez-podnese-ostavka-kako-lider-na-socijalistite-po-izborniot-poraz-vo-spanija.html",
+      "image": "https://mk.bloombergadria.com/data/images/2026-11-30/121652_476946849_f.jpg?timestamp=1795993200",
+      "date": "Mon, 30 Nov 2026 13:33:04 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Гласачите во Швајцарија дадоа зелено светло за полесен извоз на оружје: Што носат измените? | Вечер Прес",
+      "title": "ВИДЕО | Редици и хаос се создадоа на руско-естонската граница пред затворањето на премините | Слободен Печат",
       "description": "",
-      "url": "https://time.mk/c/b21e8e0a60/glasacite-vo-svajcarija-dadoa-zeleno-svetlo-za-polesen-izvoz-na-oruzje-sto-nosat-izmenite.html",
-      "image": "https://www.vecer.press/wp-content/uploads/2026/11/svajcarija-pexels-stephen-leonardi-587681991-18558698-696x522-1.jpg",
-      "date": "Sun, 29 Nov 2026 17:44:20 +0000"
+      "url": "https://time.mk/c/856b3b43af/video-redici-i-haos-se-sozdadoa-na-rusko-estonskata-granica-pred-zatvoranjeto-na-preminite.html",
+      "image": "https://www.slobodenpecat.mk/wp-content/uploads/2026/11/14485409-300x194.jpg",
+      "date": "Mon, 30 Nov 2026 14:58:35 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Нетанјаху и Ајзенкот не постигнаа договор за формирање влада | Независен",
+      "title": "ФОТО | Ѓорѓиевски се сретна со двајцата нападнати комуналци: Тоа се наши херои на кои им должиме почит, а не насилство | Слободен Печат",
       "description": "",
-      "url": "https://time.mk/c/4df1010381/netanjahu-i-ajzenkot-ne-postignaa-dogovor-za-formiranje-vlada.html",
-      "image": "https://nezavisen.mk/wp-content/uploads/2024/03/netanjahu.jpg",
-      "date": "Sun, 29 Nov 2026 14:42:26 +0000"
+      "url": "https://time.mk/c/a73513a37a/foto-gjorgjievski-se-sretna-so-dvajcata-napadnati-komunalci-toa-se-nasi-heroi-na-koi-im-dolzime-pocit-a-ne-nasilstvo.html",
+      "image": "https://www.slobodenpecat.mk/wp-content/uploads/2026/11/gorgievski-napadnati-300x241.jpg",
+      "date": "Mon, 30 Nov 2026 13:02:49 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "(ГАЛЕРИЈА) Снегот ги привлече скопјани на Водно | Фокус",
+      "title": "Од денес до 6 декември бесплатно одлагање кабаст отпад на пет локации во Општина Гази Баба | Трн",
       "description": "",
-      "url": "https://time.mk/c/0e3834bc1e/galerija-snegot-gi-privlece-skopjani-na-vodno.html",
-      "image": "https://fokus.mk/wp-content/uploads/2026/11/sneg-vodno-10-1170x527.jpeg",
-      "date": "Sun, 29 Nov 2026 13:08:23 +0000"
+      "url": "https://time.mk/c/1a89d11fb1/od-denes-do-6-dekemvri-besplatno-odlaganje-kabast-otpad-na-pet-lokacii-vo-opstina-gazi-baba.html",
+      "image": "https://trn.mk/wp-content/uploads/2026/11/jkp-gazi-baba.jpg",
+      "date": "Mon, 30 Nov 2026 14:42:43 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "(Видео) Ѓорѓиевски видео од Скопје: Нема поголема чест од тоа да им служиш на скопјани | iNFOMAX",
+      "title": "Агресивни жени ги нападнаа сопрузите – ќе заработат пријави | Фокус",
       "description": "",
-      "url": "https://time.mk/c/b5c21748a2/video-gjorgjievski-video-od-skopje-nema-pogolema-cest-od-toa-da-im-sluzis-na-skopjani.html",
-      "image": "https://infomax.mk/wp-content/uploads/2026/11/skopje-video-orce.jpg",
-      "date": "Sun, 29 Nov 2026 21:40:27 +0000"
+      "url": "https://time.mk/c/c2258039ae/agresivni-zeni-gi-napadnaa-sopruzite-ke-zarabotat-prijavi.html",
+      "image": "https://fokus.mk/wp-content/uploads/2026/11/images-27.jpg",
+      "date": "Mon, 30 Nov 2026 12:58:46 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Поставиле албанско знаме на полициско возило во Тетово, носел пиштол со пет куршуми во Куманово – МВР регистрираше 13 инциденти на Денот на албанското знаме | Слободен Печат",
+      "title": "Група гостиварци истепале деца пред кафеана — полицијата поднесе кривична пријава | Слободен Печат",
       "description": "",
-      "url": "https://time.mk/c/c3a563ae8e/postavile-albansko-zname-na-policisko-vozilo-vo-tetovo-nosel-pistol-so-pet-kursumi-vo-kumanovo-mvr-registrirase-13-incidenti-na-denot-na-albanskoto-zname.html",
-      "image": "https://www.slobodenpecat.mk/wp-content/uploads/2026/03/policija-kola-4-300x247.png",
-      "date": "Sun, 29 Nov 2026 15:42:19 +0000"
+      "url": "https://time.mk/c/110a97a54e/grupa-gostivarci-istepale-deca-pred-kafeana-policijata-podnese-krivicna-prijava.html",
+      "image": "https://www.slobodenpecat.mk/wp-content/uploads/2026/08/policija-ilustracija-nokje-300x177.png",
+      "date": "Mon, 30 Nov 2026 14:07:07 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Епидемија на семејно насилство – битки за живот зад затворени врати! | Вечер Прес",
+      "title": "НЕ РАБОТИ ОТИ НЕ Е РЕНОВИРАН ШЕЛТЕР–ЦЕНТАРОТ ЗА ЖРТВИ НА СЕМЕЈНО НАСИЛСТВО ВО БИТОЛА | Сакам да кажам",
       "description": "",
-      "url": "https://time.mk/c/46546dca80/epidemija-na-semejno-nasilstvo-bitki-za-zivot-zad-zatvoreni-vrati.html",
-      "image": "https://www.vecer.press/wp-content/uploads/2026/11/adobestock_73154055-1-1536x864-1.jpeg",
-      "date": "Sun, 29 Nov 2026 14:08:57 +0000"
+      "url": "https://time.mk/c/0d4c6ec2a7/ne-raboti-oti-ne-e-renoviran-selter-centarot-za-zrtvi-na-semejno-nasilstvo-vo-bitola.html",
+      "image": "https://sdk.mk/wp-content/uploads/2026/11/nitu-edna-povekje-81828912.jpg",
+      "date": "Mon, 30 Nov 2026 14:34:50 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "ПОЧНА УРЕДУВАЊЕТО НА КОМПЛЕКСОТ ТЕРМАЛНИ ИЗВОРИ Л’ЏИ, СО ПРОЕКТ ОД 380.000 ЕВРА ШТИПСКО НОВО СЕЛО ЌЕ СТАНЕ НАСЕЛБА-МУЗЕЈ | Сакам да кажам",
+      "title": "Пелистер, планина на моликата и на Пелистерски Очи | Вечер Прес",
       "description": "",
-      "url": "https://time.mk/c/e45dae6ec8/pocna-ureduvanjeto-na-kompleksot-termalni-izvori-l-dzi-so-proekt-od-380-000-evra-stipsko-novo-selo-ke-stane-naselba-muzej.html",
-      "image": "",
-      "date": "Sun, 29 Nov 2026 10:08:33 +0000"
+      "url": "https://time.mk/c/6dbfaa74d4/pelister-planina-na-molikata-i-na-pelisterski-oci.html",
+      "image": "https://www.vecer.press/wp-content/uploads/2026/11/78-godini-np-pelister-3.jpg",
+      "date": "Mon, 30 Nov 2026 13:44:46 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Во Кочани завршен настан од обуката за фудбалски тренери KNVB WorldCoaches | 24 Вести",
+      "title": "Доверба што трае, уметност што ги надминува границите: Динерс Клуб Македонија и Милчо Манчевски | Црнобело",
       "description": "",
-      "url": "https://time.mk/c/8a0e7573c8/vo-kocani-zavrsen-nastan-od-obukata-za-fudbalski-treneri-knvb-worldcoaches.html",
-      "image": "",
-      "date": "Sun, 29 Nov 2026 15:00:46 +0000"
+      "url": "https://time.mk/c/58f6d7d693/doverba-sto-trae-umetnost-sto-gi-nadminuva-granicite-diners-klub-makedonija-i-milco-mancevski.html",
+      "image": "https://www.crnobelo.com/images/stories/2026/11/1041/doverba-sto-trae-umetnost-sto-gi-nadminuva-granicite-diners-klub-makedonija-i-milco-mancevski-povekje.jpg",
+      "date": "Mon, 30 Nov 2026 12:46:47 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "По успесите во Токио, Каиро и Белград, „Сестра, брат и шахта“ на Манчевски денеска ја има македонската премиера | Независен",
+      "title": "Каролина Гочева со модна доминација, Тамара Чуприна во Бахреин: Што прават македонските ѕвезди деновиве? | Црнобело",
       "description": "",
-      "url": "https://time.mk/c/6396621768/po-uspesite-vo-tokio-kairo-i-belgrad-sestra-brat-i-sahta-na-mancevski-deneska-ja-ima-makedonskata-premiera.html",
-      "image": "https://nezavisen.mk/wp-content/uploads/2026/11/poster-brat-sestra-sahta.jpg",
-      "date": "Fri, 27 Nov 2026 09:50:27 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Time.mk - All",
-      "title": "ВИДЕО | Вечер за паметење – 80 години Славе Димитров! Емоции, солзи и песни што вечно траат | Слободен Печат",
-      "description": "",
-      "url": "https://time.mk/c/4f0acf67ea/video-vecer-za-pametenje-80-godini-slave-dimitrov-emocii-solzi-i-pesni-sto-vecno-traat.html",
-      "image": "https://www.slobodenpecat.mk/wp-content/uploads/2026/11/slave-dimitrov-karolina-dac-tamara-Foto-Printskrin-Instagram-300x155.jpg",
-      "date": "Sun, 29 Nov 2026 10:50:20 +0000"
+      "url": "https://time.mk/c/47712a9b3a/karolina-goceva-so-modna-dominacija-tamara-cuprina-vo-bahrein-sto-pravat-makedonskite-zvezdi-denovive.html",
+      "image": "https://www.crnobelo.com/images/stories/2026/11/1009/karolina-gocheva-so-modna-dominacija-tamara-chuprina-vo-bahrein-shto-pravat-makedonskite-dzvezdi-denovive-01povekje.jpg",
+      "date": "Mon, 30 Nov 2026 11:43:12 +0000"
     }
   ],
   "de": [
@@ -458,182 +458,227 @@
     {
       "category": "eng",
       "source": "Lifehacker",
-      "title": "This Kindle Scribe Is 30% for Early Cyber Monday",
-      "description": "This refurbished 2024 Kindle Scribe pairs a large, paper-like screen with a free Premium Pen.",
-      "url": "https://lifehacker.com/tech/kindle-scribe-early-cyber-monday-2026-sale?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01M87FBY5AP5YAENNJ44277KNX/hero-image.png",
-      "date": "Sun, 29 Nov 2026 17:36:18 +0000"
+      "title": "These Bose QuietComfort Headphones Are 45% Off for Cyber Monday—Their Lowest Price Ever",
+      "description": "Bose’s second-generation QuietComfort Headphones are $200 for Cyber Monday.",
+      "url": "https://lifehacker.com/tech/bose-quietcomfort-headphones-cyber-monday-2026-sale?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01M6N5D7AS05KHSMVQFAJHZTQ5/hero-image.jpg",
+      "date": "Mon, 30 Nov 2026 14:51:26 +0000"
     },
     {
       "category": "eng",
       "source": "Lifehacker",
-      "title": "Nothing's First Over-Ear Headphones Are $130 Off for Early Cyber Monday",
-      "description": "A distinctive over-ear design meets hybrid noise cancellation and deep EQ control for a record-low $169.",
-      "url": "https://lifehacker.com/tech/nothing-headphones-1-early-cyber-monday-2026-sale?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01KH5Z04CJFC9NQZK72FYMXXN5/hero-image.png",
-      "date": "Sun, 29 Nov 2026 17:34:06 +0000"
+      "title": "The Garmin Instinct 3 Is 44% Off for Cyber Monday",
+      "description": "This rugged GPS smartwatch has a built-in flashlight, multi-band GPS, and 18-day battery life, and it's almost half off for Cyber Monday.",
+      "url": "https://lifehacker.com/tech/garmin-instinct-3-cyber-monday-2026-sale?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01M7NAJV6WH99SXSWRRY1KXJ1M/hero-image.jpg",
+      "date": "Mon, 30 Nov 2026 14:49:56 +0000"
     },
     {
       "category": "eng",
       "source": "Lifehacker",
-      "title": "These Stylish Meta Oakley Smart Glasses Are $120 Off for Early Cyber Monday",
-      "description": "These smart glasses sport a 12MP camera, open-ear audio, and an all-day battery.",
-      "url": "https://lifehacker.com/tech/oakley-meta-smart-glasses-early-cyber-monday-2026-sale?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01M878QMK5D3PSNKCH3KAB89TX/hero-image.jpg",
-      "date": "Sun, 29 Nov 2026 17:31:37 +0000"
+      "title": "This Vizio Soundbar Comes With Wireless Surround Speakers, and It's Nearly 50% Off for Cyber Monday",
+      "description": "Take advantage of Cyber Monday to add Dolby Atmos, rear-channel audio, stronger bass, and louder dialogue to your TV setup for less than $80.",
+      "url": "https://lifehacker.com/tech/vizio-soundbar-wireless-surround-speakers-cyber-monday-2026-sale?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01M78NKJCQPQNQV7QB0GBJ1GC4/hero-image.jpg",
+      "date": "Mon, 30 Nov 2026 14:47:43 +0000"
     },
     {
       "category": "eng",
       "source": "Lifehacker",
-      "title": "These Amazon Fire TV Soundbars Are up to 44% Off for Early Cyber Monday",
-      "description": "The entire Fire TV Soundbar lineup is discounted, with prices starting at $74.99 for the entry-level bar.",
-      "url": "https://lifehacker.com/tech/fire-tv-soundbars-early-cyber-monday-2026-sale?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01M3P28VJ3BJQRCAGHAXMJT48P/hero-image.jpg",
-      "date": "Sun, 29 Nov 2026 17:20:37 +0000"
+      "title": "These Are the Best Cyber Monday Deals on Soundbars From Sony, Bose, Samsung, and LG",
+      "description": "Take advantage of Cyber Monday to save up to $700 on your home audio upgrade.",
+      "url": "https://lifehacker.com/tech/sony-bose-samsung-lg-soundbar-cyber-monday-2026-sale?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01M79VSH0XC9AB4W5AB7KP24Y1/hero-image.jpg",
+      "date": "Mon, 30 Nov 2026 14:43:29 +0000"
     },
     {
       "category": "eng",
       "source": "Lifehacker",
-      "title": "A Good Robot Vacuum Is Hard to Find, and This Eufy Is Over 40% Off for Early Cyber Monday",
-      "description": "You don't need to wait until Cyber Monday to save 40%.",
-      "url": "https://lifehacker.com/tech/eufy-e25-robot-vacuum-mop-early-cyber-monday-2026-sale?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01M6HBEGDVZRMN2WJV0QZJSQC5/hero-image.jpg",
-      "date": "Sun, 29 Nov 2026 17:18:55 +0000"
+      "title": "These TP-Link Routers Are up to $100 Off for Cyber Monday",
+      "description": "From a $45 travel router to Wi-Fi 7 models for larger homes, these Cyber Monday discounts cover a range of networking needs.",
+      "url": "https://lifehacker.com/tech/tp-link-wi-fi-routers-amazon-cyber-monday-2026-sale?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01M79R32V2PD14M1EF25S5C3E3/hero-image.jpg",
+      "date": "Mon, 30 Nov 2026 14:40:42 +0000"
     },
     {
       "category": "eng",
       "source": "Lifehacker",
-      "title": "Travel Routers Turn Public Wifi Into Your Own Private Network, and This TP-Link Is Under $100 for Early Cyber Monday",
-      "description": "The TP-Link Roam 7 is on sale for under $100 for Cyber Monday.",
-      "url": "https://lifehacker.com/tech/tp-link-travel-router-early-cyber-monday-2026-sale?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01KQ7S3NAS4Y3HNSNSZCWWGSA0/hero-image.jpg",
-      "date": "Sun, 29 Nov 2026 17:17:04 +0000"
+      "title": "You Can Get One of These Pocket E-Readers for As Little As $55 for Cyber Monday",
+      "description": "The Xteink X4 Classic and the Xteink X3 are both down to record-low prices for Cyber Monday.",
+      "url": "https://lifehacker.com/tech/xteink-x4-classic-x3-e-reader-cyber-monday-2026-sale?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01M7N98JFG4H9XE03TDQM5RB2W/hero-image.png",
+      "date": "Mon, 30 Nov 2026 14:38:00 +0000"
     },
     {
       "category": "eng",
       "source": "Lifehacker",
-      "title": "These Big Screen Hisense Mini-LED TVs Are up to 47% Off for Early Cyber Monday",
-      "description": "The entire Hisense U8QG Mini-LED TV lineup is discounted ahead of Black Friday, with prices starting at $800.",
-      "url": "https://lifehacker.com/tech/hisense-mini-led-u8qgtv-early-cyber-monday-2026-sale?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01M2FHGPC7XPSB2V0974ZMAGKX/hero-image.jpg",
-      "date": "Sun, 29 Nov 2026 17:14:51 +0000"
+      "title": "The Garmin Forerunner 265 Is $150 Off for Cyber Monday",
+      "description": "Our Senior Health Editor says this Garmin transformed her runs. It's on sale for Cyber Monday.",
+      "url": "https://lifehacker.com/tech/garmin-forerunner-265-cyber-monday-2026-sale?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01M7TM1KBHP5CKMGR4D5RVCWFN/hero-image.jpg",
+      "date": "Mon, 30 Nov 2026 14:34:42 +0000"
     },
     {
       "category": "eng",
       "source": "Lifehacker",
-      "title": "This Low-Profile Roborock Vacuum and Mop Is $500 Off for Early Cyber Monday",
-      "description": "The Roborock Qrevo Edge 2 is down to $799.99 from $1,299.99.",
-      "url": "https://lifehacker.com/tech/roborock-qrevo-edge-2-early-cyber-monday-sale-2026?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01M6R48XZP2EMMEAJMRZP38PZN/hero-image.jpg",
-      "date": "Sun, 29 Nov 2026 17:13:18 +0000"
+      "title": "The Best Cyber Monday Deals on Smart Home Tech From Eufy, Blink, Arlo and More",
+      "description": "Take advantage of Cyber Monday to save up to $700 on security cameras, smart locks, robot vacuums, and other smart home devices.",
+      "url": "https://lifehacker.com/tech/best-smart-home-tech-cyber-monday-2026-sale?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01M7SBGPZSYBXVKSASNJ9E7MQ5/hero-image.jpg",
+      "date": "Mon, 30 Nov 2026 14:32:07 +0000"
     },
     {
       "category": "eng",
       "source": "Lifehacker",
-      "title": "This Netgear Wi-Fi 7 Mesh System Is $100 Off Before Cyber Monday",
-      "description": "Amazon has dropped the price of the two-pack Netgear Orbi 770 Wi-Fi 7 Mesh System to $449.99 from $549.99 during Cyber Monday.",
-      "url": "https://lifehacker.com/tech/netgear-orbi-770-wi-fi-7-mesh-system-early-cyber-monday-sale-2026?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01M6JM3EWKE5FK14YVXPNC0ETJ/hero-image.jpg",
-      "date": "Sun, 29 Nov 2026 17:10:49 +0000"
+      "title": "These Beats Solo 4 Headphones Are 50% Off at Walmart for Cyber Monday",
+      "description": "For Cyber Monday, you can get 50-hour battery life, Apple and Android support, and wired lossless audio for just $99.",
+      "url": "https://lifehacker.com/tech/beats-solo-4-headphones-walmart-cyber-monday-2026-sale?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01M78P4V49B289VT4HX72EYC0S/hero-image.jpg",
+      "date": "Mon, 30 Nov 2026 14:28:26 +0000"
     },
     {
       "category": "eng",
       "source": "Lifehacker",
-      "title": "These M5 MacBook Air Laptops Are up to $300 Off Ahead of Cyber Monday",
-      "description": "Both the 13-inch and 15-inch models are discounted.",
-      "url": "https://lifehacker.com/tech/m5-macbook-air-sales-early-cyber-monday-2026?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01KNHXW090TGXDQ96AQW67PM69/hero-image.jpg",
-      "date": "Sun, 29 Nov 2026 17:08:47 +0000"
+      "title": "This Apple Watch Is a Lifehacker 'Gift of the Year' Winner, and It's $50 Off for Cyber Monday",
+      "description": "The best Apple Watch for most people is $50 off for Cyber Monday.",
+      "url": "https://lifehacker.com/tech/apple-watch-se-3-cyber-monday-2026-sale?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01M7TAR3VWXV4NWW2QPGHD2AJ9/hero-image.png",
+      "date": "Mon, 30 Nov 2026 14:25:08 +0000"
     },
     {
       "category": "eng",
       "source": "Lifehacker",
-      "title": "The Sonos Arc Ultra Soundbar Is $250 Off Ahead of Cyber Monday",
-      "description": "PCMag named it the best soundbar of 2024, and it's now down to a record-low $849 from $1,099.",
-      "url": "https://lifehacker.com/tech/sonos-arc-ultra-soundbar-sale-early-cyber-monday-2026?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01KSM6PMPYARQZZAGF24D5D94Q/hero-image.png",
-      "date": "Sun, 29 Nov 2026 17:07:30 +0000"
+      "title": "The Best Cyber Monday 2026 Gaming Deals on Laptops, Consoles, Handhelds, and Accessories",
+      "description": "With gaming prices going up, you should take advantage of Cyber Monday to save as much money as you can.",
+      "url": "https://lifehacker.com/entertainment/best-gaming-laptops-consoles-games-cyber-monday-2026-sale?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01M87DP3RA52NTXH3NVTKDPXAN/hero-image.png",
+      "date": "Mon, 30 Nov 2026 14:22:44 +0000"
     },
     {
       "category": "eng",
       "source": "Lifehacker",
-      "title": "This 65-Inch Samsung Mini-LED TV Is $200 Off Ahead of Cyber Monday",
-      "description": "This 65-inch Samsung with 4K gaming is under $500.",
-      "url": "https://lifehacker.com/tech/samsung-mini-led-m80h-tv-early-cyber-monday-sale-2026?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01M7X8C8H7B2S02G69NDFAZMKR/hero-image.jpg",
-      "date": "Sun, 29 Nov 2026 17:03:09 +0000"
+      "title": "Black Friday and Cyber Monday 2026 Live Blog: The Best Deals on Apple Devices, TVs, Fitness Tech, and More",
+      "description": "One of the best times of the year to spend your money is here, with deals on many tech products that we've handpicked for you.",
+      "url": "https://lifehacker.com/tech/black-friday-cyber-monday-live-blog-11-30-2026?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01M84W32G30BPA948419GTNNYB/hero-image.jpg",
+      "date": "Mon, 30 Nov 2026 14:22:34 +0000"
     },
     {
       "category": "eng",
       "source": "Lifehacker",
-      "title": "The Oura Ring 5 Is $100 Off Ahead of Cyber Monday Sales",
-      "description": "Oura’s slimmer smart ring is lasts up to nine days per charge.",
-      "url": "https://lifehacker.com/tech/oura-ring-5-early-cyber-monday-sale-2026?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01M84VGQCJJ9MCXGV0JDG7YD9N/hero-image.jpg",
-      "date": "Sun, 29 Nov 2026 17:01:21 +0000"
+      "title": "If You Love GTA VI, There's One Movie You Need to Watch Next",
+      "description": "If you’ve been immersed in the incredibly detailed, crime-friendly state of Leonida, there’s one movie that’s a perfect match.",
+      "url": "https://lifehacker.com/entertainment/movies-like-grand-theft-auto-vi?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01M8F0D6GXWVYCSWA1CQPE8F83/hero-image.jpg",
+      "date": "Mon, 30 Nov 2026 14:19:27 +0000"
     },
     {
       "category": "eng",
       "source": "Lifehacker",
-      "title": "These Signature Sony Headphones Are Under $200 Ahead of Cyber Monday",
-      "description": "Get these still amazing 2022 flagship headphones for 50% off.",
-      "url": "https://lifehacker.com/tech/sony-wh-1000xm5-headphones-early-cyber-monday-2026?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01J5R8K2SBTJDTSYWN3F1QS498/hero-image.png",
-      "date": "Sun, 29 Nov 2026 16:56:29 +0000"
+      "title": "Cyber Monday 2026 TV Deals: Save up to $1,300 on LG, Samsung, Sony, Hisense, and More",
+      "description": "Most of the discounted TVs for Cyber Monday are 2026 models, with OLED panels from LG, Samsung, and Sony, and brighter mini-LED options from Hisense, TCL, and Toshiba.",
+      "url": "https://lifehacker.com/tech/best-smart-tvs-cyber-monday-2026-sale?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01M7MFHMMZWF64PKVWQ9ECVJW2/hero-image.jpg",
+      "date": "Mon, 30 Nov 2026 14:03:35 +0000"
     },
     {
       "category": "eng",
       "source": "Lifehacker",
-      "title": "This Apple Watch Ultra 4 Is $100 Off Right Now for Early Cyber Monday",
-      "description": "Apple’s rugged GPS + Cellular 49mm Black Titanium model is now down to $699.99.",
-      "url": "https://lifehacker.com/tech/apple-watch-ultra-4-early-cyber-monday-sale-2026?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01M6HB7AA8MECSW2VH3PXMW33B/hero-image.jpg",
-      "date": "Sun, 29 Nov 2026 16:54:25 +0000"
+      "title": "10 Shows Like 'Dig' You Should Watch Next",
+      "description": "Here are other quirky shows that take high-concept comedy and add some high stakes.",
+      "url": "https://lifehacker.com/entertainment/shows-like-dig?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01M87PNNYB2HG2JHVZW712TY9V/hero-image.jpg",
+      "date": "Mon, 30 Nov 2026 14:00:00 +0000"
     },
     {
       "category": "eng",
       "source": "Lifehacker",
-      "title": "The Best Headphones of 2026 Are Over $110 Off Ahead of Cyber Monday",
-      "description": "The Sony XM6 are still the best premium headphones for audio and ANC in 2026 and drop to a record-low price for Cyber Monday.",
-      "url": "https://lifehacker.com/tech/sony-wh-1000xm6-headphones-early-cyber-monday-sale-2026?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01KAXWWJFKER5JD91DVQ2WFGG4/hero-image.png",
-      "date": "Sun, 29 Nov 2026 16:52:48 +0000"
+      "title": "Upgrade Your Monitor With LG, Samsung, and ASUS Gaming Monitors up to 42% Off for Cyber Monday",
+      "description": "From an Odyssey G6 to the 45-inch LG Ultragear, these gaming monitors have steep Cyber Monday discounts.",
+      "url": "https://lifehacker.com/tech/lg-samsung-asus-oled-gaming-monitors-cyber-monday-2026-sale?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01M77HD46ZT0PTC4091V94BXDR/hero-image.jpg",
+      "date": "Mon, 30 Nov 2026 13:54:28 +0000"
     },
     {
       "category": "eng",
       "source": "Lifehacker",
-      "title": "These Noise-Canceling Skullcandy Headphones Are 50% Off Ahead of Cyber Monday",
-      "description": "These noise-canceling headphones deliver adjustable, bass-heavy sound and up to 50 hours of battery life. They’re down to $119.99, a $120 discount.",
-      "url": "https://lifehacker.com/tech/skullcandy-crusher-anc-headphones-early-cyber-monday-sale-2026?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01M7R2N18XB5KXB1Q92V6Y0C18/hero-image.jpg",
-      "date": "Sun, 29 Nov 2026 16:50:59 +0000"
+      "title": "Apple's AirPods Pro 3 Are $100 Off for Cyber Monday",
+      "description": "You can save $100 on Apple's newest AirPods Pro with this Cyber Monday deal.",
+      "url": "https://lifehacker.com/tech/apple-airpods-pro-3-cyber-monday-2026-sale?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01M84WA1T2EYSKTTXXDX9T7SHQ/hero-image.png",
+      "date": "Mon, 30 Nov 2026 13:52:21 +0000"
     },
     {
       "category": "eng",
       "source": "Lifehacker",
-      "title": "If You Want a New Soundbar System, This Samsung Early Cyber Monday Sale Might Be the Best Time",
-      "description": "The Samsung HW-Q990H soundbar system is down to $1,497.99 from $1,997.99.",
-      "url": "https://lifehacker.com/tech/samsung-q990h-soundbar-early-cyber-monday-2026-sale?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01KQYD8DVAC4XBMMPHXT0ABRET/hero-image.jpg",
-      "date": "Sun, 29 Nov 2026 16:49:10 +0000"
+      "title": "The Best Cyber Monday Headphone Deals: Save up to $160 From Bose, Sony, and Apple",
+      "description": "Cyber Monday is bringing discounts from Sony's flagship noise-canceling headphones to budget-friendly JBL and Soundcore models, with prices starting at just $38.",
+      "url": "https://lifehacker.com/tech/best-heaphones-cyber-monday-2026-sale?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01M7PTTA2PHGKW8XYT5HS5HHY3/hero-image.jpg",
+      "date": "Mon, 30 Nov 2026 13:50:06 +0000"
     },
     {
       "category": "eng",
       "source": "Lifehacker",
-      "title": "These XGIMI Projectors Are up to 40% Off Ahead of Cyber Monday",
-      "description": "This is a great opportunity to get an XGIMI projector starting at just $179.",
-      "url": "https://lifehacker.com/ad/tech/xgimi-projectors-early-cyber-monday-sale-2026?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01M7NT3REAXAWWZPK5TGGB6VM5/hero-image.png",
-      "date": "Sun, 29 Nov 2026 16:45:52 +0000"
+      "title": "The Best Tech Deals From Sam's Club's Cyber Monday Sale on TVs, Laptops, and More",
+      "description": "I rounded up my favorite tech deals from Sam's Club's Cyber Monday sale.",
+      "url": "https://lifehacker.com/tech/best-tech-sams-club-cyber-monday-2026-sale?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01M7ND1S7D6DD3JHNYFNX4EFJR/hero-image.png",
+      "date": "Mon, 30 Nov 2026 13:39:26 +0000"
     },
     {
       "category": "eng",
       "source": "Lifehacker",
-      "title": "These Adjustable Dumbbells Are a Lifehacker 'Gift of the Year' Winner, and They're $60 Off for Early Cyber Monday",
-      "description": "This is as much \"bang for you buck\" as it gets.",
-      "url": "https://lifehacker.com/health/powerblock-adjustable-dumbbells-early-cyber-monday-deal-2026?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01M7TAFAFY6YTGMYJ5CY2YDTEY/hero-image.jpg",
-      "date": "Sun, 29 Nov 2026 16:42:55 +0000"
+      "title": "These Garmin Watches Are up to 44% Off for Cyber Monday",
+      "description": "You can save hundreds on some of Garmin's best watches for Cyber Monday.",
+      "url": "https://lifehacker.com/health/best-garmin-watches-cyber-monday-2026-sale?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01M7QVJMJPX2RSJNSPHWBYB0AE/hero-image.jpg",
+      "date": "Mon, 30 Nov 2026 13:32:52 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "PCWorld",
+      "title": "Here’s the ultimate cheap Cyber Monday VPN + antivirus + password manager combo",
+      "description": "I shop for all tech during Cyber Monday—not just gadgets and gear but software, too. Now is the best time to save money, especially on necessary (but not fun) stuff. Like security software. Right now, you can get subscriptions for top-notch antivirus, password manager, and VPN services for up to 81 percent off. If you’re looking for robust yet simple apps to upgrade your free options, I’d pick these as the best cheap DIY deal combo: Antivirus : 1-year ESET Home Security Essential 2027 (2 devices",
+      "url": "https://www.pcworld.com/article/3300530/heres-the-ultimate-cheap-cyber-monday-vpn-antivirus-password-manager-combo.html",
+      "image": "https://www.pcworld.com/wp-content/uploads/2025/06/internet-4521076_1920-1.jpg?quality=50&strip=all",
+      "date": "Mon, 30 Nov 2026 15:01:54 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "PCWorld",
+      "title": "Score Anker’s 100W USB-C cables for just $5 each during Cyber Monday",
+      "description": "NOW JUST $10 Anker 100W USB-C-Cable (2-Pack) View Deal A good USB-C cable is one of the best investments you can make for day-to-day convenience. You always have something to charge—at minimum your phone—and an old USB-C cable can take hours to charge while a good one might take less than an hour. Right now, you can grab two 100W cables for just $9.99 at Amazon , close to the lowest price they’ve been all year. These are Anker cables, so you know they’re the real deal. At 100W, they can bring mo",
+      "url": "https://www.pcworld.com/article/3297555/score-ankers-100w-usb-c-cables-for-just-5-each-during-cyber-monday.html",
+      "image": "https://www.pcworld.com/wp-content/uploads/2026/11/3297555-0-74392100-1795634837-Anker-100W-USB-C-cable.jpg?quality=50&strip=all",
+      "date": "Mon, 30 Nov 2026 14:58:18 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "PCWorld",
+      "title": "Cyber Monday’s best gaming monitor deal: Alienware’s next-gen ultrawide OLED for $650",
+      "description": "Cyber Monday deal — $150 off Alienware 34-inch OLED 280Hz — $650 SEE DEAL Cyber Monday is looming over on us, like a retail Cthulhu swallowing up all your Thanksgiving leftovers. There are tons of great gaming monitor deals to be found , but here’s the best one I’ve seen yet: Alienware’s latest, fastest 34-inch OLED gaming ultrawide for just $649.99 . That’s $150 off the regular price, and about as good as it gets for an OLED in this price range. But other deals are for older OLED panels — the A",
+      "url": "https://www.pcworld.com/article/3296021/cyber-mondays-best-gaming-monitor-deal-alienwares-next-gen-ultrawide-oled-for-650.html",
+      "image": "https://www.pcworld.com/wp-content/uploads/2026/11/3296021-0-12809000-1795540419-alienware-aw3426dw-5.jpeg?quality=50&strip=all",
+      "date": "Mon, 30 Nov 2026 14:52:16 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "PCWorld",
+      "title": "Best Cyber Monday monitor deals: The perfect PC upgrade for 2026",
+      "description": "Trying to find good deals on laptops, desktops, or gaming hardware this year has been kind of like trying to find a safe topic of conversation around a Thanksgiving dinner table: borderline impossible. Fortunately, monitors don’t rely on big memory and storage, and panels are only getting cheaper. So this Cyber Monday is a great time to hunt for a new monitor. We’ve been reviewing monitors for decades at PCWorld, so we don’t just look at the bottom-line price when making a recommendation. We tak",
+      "url": "https://www.pcworld.com/article/1383757/best-cyber-monday-monitor-deals-2026.html",
+      "image": "https://www.pcworld.com/wp-content/uploads/2026/11/1383757-0-60444900-1794921336-Monitor-deal-roundup.png",
+      "date": "Mon, 30 Nov 2026 14:47:27 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "PCWorld",
+      "title": "Best Cyber Monday mini PC deals: Save big on tiny computers",
+      "description": "We blinked and Cyber Monday deals have already kicked off! We’ve been scouring the web for the most impressive mini PC discounts around. We love a good mini PC because they take up so little space (sometimes you can even mount it to the back of a monitor), they’re powerful, and they’re quite affordable for the performance, especially in this cursed year for PC hardware. Plus, you can typically upgrade a mini PC’s RAM and storage if you ever outgrow it. But finding the right deals can be tricky a",
+      "url": "https://www.pcworld.com/article/2971789/best-cyber-monday-mini-pc-deals-2026.html",
+      "image": "https://www.pcworld.com/wp-content/uploads/2026/11/2971789-0-95552800-1794929209-Beelink-EQR6-mini-PC-promo-on-background.jpg?quality=50&strip=all",
+      "date": "Mon, 30 Nov 2026 14:29:14 +0000"
     },
     {
       "category": "eng",
@@ -642,88 +687,43 @@
       "description": "It’s officially Cyber Monday, which means it’s time for Amazon tech deals. Of course, there’s always the ever-present issue of sifting through the clutter to find the deals that are truly worthwhile. This is where PCWorld’s tech experts come in. Our guide to the best Amazon Cyber Monday tech deals will point you to the best bargains in all the most popular tech categories. Deals at a glance Top tech deals on Amazon Under $25: Amazon Fire TV Stick 4K , now $19.99, was $59.99 (lowest price ever) B",
       "url": "https://www.pcworld.com/article/1384292/best-cyber-monday-amazon-tech-deals-2026.html",
       "image": "https://www.pcworld.com/wp-content/uploads/2026/11/1384292-0-64544400-1794921573-Amazon-logo-orange-smile-on-black-background.jpg?quality=50&strip=all",
-      "date": "Sun, 29 Nov 2026 22:18:07 +0000"
+      "date": "Mon, 30 Nov 2026 14:26:24 +0000"
     },
     {
       "category": "eng",
       "source": "PCWorld",
-      "title": "Cancel Microsoft 365 and get the same apps for life for a one-time payment of $100",
-      "description": "TL;DR: Get Word, Excel, PowerPoint, and OneNote with a lifetime license to Microsoft Office 2024 for $99.97 (reg. $149.99). Microsoft 365 charges you every year for the same couple of apps. If you want to own them outright, get a Microsoft Office 2024 Home lifetime license. Black Friday pricing is still active, so you can pick up one of these licenses for only $99.97 (reg. $149.99). One payment gets you Word, Excel, PowerPoint, and OneNote 2024 on a single Mac or PC. Because these apps install d",
-      "url": "https://www.pcworld.com/article/3297653/cancel-microsoft-365-and-get-the-same-apps-for-life-for-a-one-time-payment-of-100.html",
-      "image": "https://www.pcworld.com/wp-content/uploads/2026/11/3297653-0-62503500-1795939281-mso-2024-x-win-11-pro-4.jpg?quality=50&strip=all",
-      "date": "Sun, 29 Nov 2026 08:00:00 +0000"
+      "title": "I’m a desk fidgeter. These 5 fidget toys keep me sane while I work",
+      "description": "I don’t know about you, but I have trouble sitting still. My personal combination of over-caffeinated autism and ADHD means I need to keep my hands busy during the workday to avoid chewing my fingers to bloody stumps or getting distracted by the latest notifications. In other words, I fidget — and it’s bad. Fortunately, I have a bunch of accessories, toys, and gadgets to help with that. I’ve invested in quite a few over the years and some stand out more than others. Here are some of my favorites",
+      "url": "https://www.pcworld.com/article/2622256/im-a-desk-fidgeter-these-fidget-toys-help-keep-me-sane-while-i-work.html",
+      "image": "https://www.pcworld.com/wp-content/uploads/2025/06/Two-hands-cupping-a-collection-of-desk-fidget-toys.jpg?quality=50&strip=all",
+      "date": "Mon, 30 Nov 2026 14:00:00 +0000"
     },
     {
       "category": "eng",
       "source": "PCWorld",
-      "title": "This Black Friday deal is still live: Get Microsoft Office and Windows 11 Pro for life for $29",
-      "description": "TL;DR: Get Microsoft Office and Windows 11 Pro together for life for just $28.97 (reg. $418.99) for Black Friday. Between Microsoft 365 and Windows 10, you have a subscription you’re stuck paying for indefinitely and an operating system that only barely works. If you want an easy way to upgrade, Black Friday pricing is still live for the Ultimate Microsoft bundle with lifetime licenses for Microsoft Office and Windows 11 Pro together for just $28.97 (reg. $418.99). The Microsoft Office license g",
-      "url": "https://www.pcworld.com/article/3297674/this-black-friday-deal-is-still-live-get-microsoft-office-and-windows-11-pro-for-life-for-29.html",
-      "image": "https://www.pcworld.com/wp-content/uploads/2026/11/3297674-0-01785900-1795939231-ultimate-mso-x-win-1.jpg?quality=50&strip=all",
-      "date": "Sun, 29 Nov 2026 08:00:00 +0000"
+      "title": "Today’s best laptop deals: Save big on work, school, home use, and gaming",
+      "description": "If you’re looking for an affordable Windows machine under $500 , a blazing fast gaming beast for those intense matches, or a portable 2-in-1 for school or work, you’ve got plenty of great choices right now. By the way, it’s Cyber Monday today! Make sure to check out our complete Cyber Monday coverage to see all the best discounts happening right now. Why you should trust us: It’s in our name! PCWorld prides itself on laptop experience and expertise. We’ve been covering PCs since 1983, and we now",
+      "url": "https://www.pcworld.com/article/550968/best-laptop-deals-3.html",
+      "image": "https://www.pcworld.com/wp-content/uploads/2026/11/550968-0-12974800-1794920137-bf-laptop-deals-pcw.jpg?quality=50&strip=all",
+      "date": "Mon, 30 Nov 2026 13:11:52 +0000"
     },
     {
       "category": "eng",
       "source": "PCWorld",
-      "title": "Best Black Friday Chromebook deals: Real bargains are rare, but we found them",
-      "description": "Black Friday deals have arrived — and stayed! I’ve collected the best deals on Chromebooks for years, and I’m here once again to dig out the best Chromebook deals for Black Friday and the days afterward. I’m going to warn you, though — this job is harder than ever. You’re probably aware of how laptop prices have skyrocketed because of the shortages of memory and storage, and unfortunately those trends are affecting Chromebooks as well. There are deals, but they’re tougher to find. I’m going to c",
-      "url": "https://www.pcworld.com/article/1377179/best-black-friday-chromebook-deals-2026.html",
-      "image": "https://www.pcworld.com/wp-content/uploads/2026/11/1377179-0-71975700-1794921596-Chromebook-deals-pcworld.png",
-      "date": "Sat, 28 Nov 2026 21:50:37 +0000"
+      "title": "Hackers had a field day in November. Here are 5 ways to protect yourself",
+      "description": "As someone who keeps tabs on recent hacks, I’m glad I never made a drinking game of it. This November would have put me in the hospital. The sheer number of major services and institutions who were victims is staggering—the list even includes sensitive U.S. government agencies. Welcome to Safe Mode, your weekly report for pressing security and privacy news—and what steps to take next. Want this newsletter to come directly to your inbox? Sign up on our website ! Here’s a sampling of the madness: ",
+      "url": "https://www.pcworld.com/article/3300916/hackers-had-a-field-day-in-november-here-are-5-ways-to-protect-yourself.html",
+      "image": "https://www.pcworld.com/wp-content/uploads/2026/09/3217415-0-64710300-1788350460-Security-antivirus-malware-password-scam-hacker-fraud-jigsaw-puzzle-illustration.jpg?quality=50&strip=all",
+      "date": "Mon, 30 Nov 2026 13:00:00 +0000"
     },
     {
       "category": "eng",
       "source": "PCWorld",
-      "title": "Best Black Friday Thunderbolt dock deals: Your laptop deserves more ports",
-      "description": "Black Friday deals on Thunderbolt docks and USB-C laptop docking stations are still here, even a day later! I’ve been writing about, reviewing, and publishing deals on Thunderbolt docks for years. I love them! They’re fantastic additions to your desktop. I will say that dock deals can be harder to find now, as inflation has pushed some prices higher. Still, there are still solid discounts to be had — and, interestingly, some of them are from the vendors’ own sites, themselves. I’ve listed the be",
-      "url": "https://www.pcworld.com/article/2133475/best-black-friday-thunderbolt-dock-deals-2026.html",
-      "image": "https://www.pcworld.com/wp-content/uploads/2026/11/2133475-0-92622700-1794921623-Belkin-Thunderbolt-4-Hub-Connect.jpg?quality=50&strip=all",
-      "date": "Sat, 28 Nov 2026 21:43:51 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "PCWorld",
-      "title": "Missed Black Friday? Office 2024 Pro Plus and Windows 11 Pro are still $44.97 together.",
-      "description": "TL;DR: Drop the Microsoft 365 bill and get lifetime licenses for Office 2024 Professional Plus and Windows 11 Pro for $44.97 (reg. $448.99). A new PC build or a fresh Windows install usually means paying for an operating system and an Office suite separately. One way to handle both is a Microsoft Office 2024 Professional Plus and Windows 11 Pro lifetime license bundle . Black Friday pricing has been extended, and the pair is still $44.97 (reg. $448.99) with no coupon needed. Office 2024 Professi",
-      "url": "https://www.pcworld.com/article/3297611/missed-black-friday-office-2024-pro-plus-and-windows-11-pro-are-still-44-97-together.html",
-      "image": "https://www.pcworld.com/wp-content/uploads/2026/11/3297611-0-20489200-1795852856-mso-pro-plus-2024-x-win-11-pro.png",
-      "date": "Sat, 28 Nov 2026 08:00:00 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "PCWorld",
-      "title": "Black Friday is your chance to get a $1,499.99 HP EliteBook for $430",
-      "description": "TL;DR: Get a refurbished HP EliteBook 830 G8 business laptop and a free one-month Surfshark VPN plan for $429.99 (reg. $1,499.99). A new business laptop can easily cost more than $1,000. If you’d rather spend less, check out this refurbished HP EliteBook 830 G8 . Black Friday is over, but this laptop is still on sale for $429.99 (reg. $1,499.99). This EliteBook has an 11th Gen Intel Core i7 that boosts up to 4.8GHz, fast enough for video calls and a full row of browser tabs. With 8GB of RAM, eve",
-      "url": "https://www.pcworld.com/article/3297629/black-friday-is-your-chance-to-get-a-1499-99-hp-elitebook-for-430.html",
-      "image": "https://www.pcworld.com/wp-content/uploads/2026/11/3297629-0-69043700-1795852829-HP-EliteBook-830-ed.jpg?quality=50&strip=all",
-      "date": "Sat, 28 Nov 2026 08:00:00 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "PCWorld",
-      "title": "Major Adobe Creative Cloud deals land for Black Friday",
-      "description": "As any subscriber knows, the price of an Adobe subscription means that you’ll leap at any opportunity for savings. Black Friday offers two that I’ve found, with two discounted subscriptions that will save you about 50 percent off on each. Adobe officially charges $239.88 annually for its Adobe Creative Cloud Photography (1TB) plan, which includes Lightroom and Photoshop for the equivalent of $19.99 per month. A Newegg Black Friday deal costs $119.99 for the same Photography (1TB) bundle , a nice",
-      "url": "https://www.pcworld.com/article/3300532/major-adobe-creative-cloud-deals-land-for-black-friday.html",
-      "image": "https://www.pcworld.com/wp-content/uploads/2026/02/Adobe-Creative-Cloud-apps-2.jpg?quality=50&strip=all",
-      "date": "Fri, 27 Nov 2026 20:05:54 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "PCWorld",
-      "title": "Need Microsoft 365? These Black Friday bundles help you save big",
-      "description": "Many of us are essentially hooked into a Microsoft 365 subscription, paying a yearly fee to keep accessing Word, Excel, and PowerPoint. For Black Friday, several software bundles lower the subscription price, and add an additional software package as well. In 2019 (!), independent testing showed that Windows’ own Microsoft Defender was good enough to protect your PC . In 2026, Microsoft now says the same . But that isn’t stopping antimalware company ESET from including its solution inside a Micr",
-      "url": "https://www.pcworld.com/article/3300509/need-microsoft-365-these-black-friday-bundles-help-you-save-big.html",
-      "image": "https://www.pcworld.com/wp-content/uploads/2026/11/3300509-0-20466700-1795809170-ms365-ikoner.png",
-      "date": "Fri, 27 Nov 2026 19:52:40 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "PCWorld",
-      "title": "Here’s the ultimate cheap Black Friday VPN + antivirus + password manager combo",
-      "description": "I shop for all tech during Black Friday—not just gadgets and gear but software, too. Now is the best time to save money, especially on necessary (but not fun) stuff. Like security software. Right now, you can get subscriptions for top-notch antivirus, password manager, and VPN services for up to 81 percent off. If you’re looking for robust yet simple apps to upgrade your free options, I’d pick these as the best cheap DIY deal combo: Antivirus : 1-year ESET Home Security Essential 2027 (2 devices",
-      "url": "https://www.pcworld.com/article/3300530/heres-the-ultimate-cheap-black-friday-vpn-antivirus-password-manager-combo.html",
-      "image": "https://www.pcworld.com/wp-content/uploads/2025/06/internet-4521076_1920-1.jpg?quality=50&strip=all",
-      "date": "Fri, 27 Nov 2026 19:47:28 +0000"
+      "title": "This free AI tool makes tackling your to-do list a breeze",
+      "description": "“Clean the house” seems like a reasonable thing to put on your to-do list. But you’ll probably end up kicking yourself as these types of big, multi-step items don’t tell you where to start or what order to tackle the related tasks in. Before long, you’re writing to-do lists for your to-do lists and couching more to-do lists under those until it resembles something Mandelbrot himself created. Instead of creating an infinitely recurring to-do list, I’d recommend checking out Goblin Tools . This fr",
+      "url": "https://www.pcworld.com/article/3294770/this-free-ai-tool-makes-tackling-your-to-do-list-a-breeze.html",
+      "image": "https://www.pcworld.com/wp-content/uploads/2026/11/3294770-0-67136400-1796038236-Goblin-Tools.png",
+      "date": "Mon, 30 Nov 2026 11:30:00 +0000"
     }
   ],
   "starwars": [
@@ -811,6 +811,15 @@
     {
       "category": "starwars",
       "source": "Star Wars Union",
+      "title": "Neues zur Disney-Entscheidung gegen George Lucas‘ Sequel-Konzepte",
+      "description": "Einer neuen, unautorisierte Bob-Iger-Biografie zufolge, konnte der damalige Disney-Chef mit Lucas' Vorstellungen nichts anfangen.",
+      "url": "https://starwars-union.de/neues-zur-disney-entscheidung-gegen-george-lucas-sequel-konzepte/",
+      "image": "https://swuimagestorage.s3.eu-central-1.amazonaws.com/2026/11/Bob-Iger-Mickey-Maus.jpg",
+      "date": "Mon, 30 Nov 2026 13:48:40 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Star Wars Union",
       "title": "Star Wars für die Ohren: Die Hörspiele der 90er Jahre",
       "description": "Er war in den 90ern der amerikanische Oliver Döring: John Whitman lieferte beste Star-Wars-Kost für Audioliebhaber.",
       "url": "https://starwars-union.de/star-wars-fuer-die-ohren-die-hoerspiele-der-90er-jahre/",
@@ -891,12 +900,57 @@
     },
     {
       "category": "starwars",
-      "source": "Star Wars Union",
-      "title": "Zeitreise 1978: Das phänomenale erste Jahr des Kriegs der Sterne",
-      "description": "Ein Jahr nach Star Wars blickte 20th Century Fox zurück auf einen unfassbaren Erfolg.",
-      "url": "https://starwars-union.de/zeitreise-1978-das-phaenomenale-erste-jahr-des-kriegs-der-sterne/",
-      "image": "https://swuimagestorage.s3.eu-central-1.amazonaws.com/2026/11/Star-Wars-1978.jpg",
-      "date": "Tue, 10 Nov 2026 11:40:22 +0000"
+      "source": "Jedi News",
+      "title": "IndyCast Episode 373",
+      "description": "Join the whip-cracking crew for the latest adventure-filled episode of The IndyCast! The post IndyCast Episode 373 appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/podcasts/articles/indycast-episode-373/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2017/02/indy-cast-300x201.jpg",
+      "date": "Mon, 30 Nov 2026 07:33:10 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Jedi News",
+      "title": "This Weeks Publications – 30th November 2026",
+      "description": "Welcome to week 48 of 2026 and our list detailing what new publications to expect from a galaxy far, far away. The post This Weeks Publications – 30th November 2026 appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/literature/articles/this-weeks-publications-30th-november-2026/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2026/11/TFoKR5-FI-300x201.jpg",
+      "date": "Mon, 30 Nov 2026 05:01:34 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Jedi News",
+      "title": "Star Wars: The Clone Wars Full Episode MARATHON | First 3 Eps From Season 1! | ‪Star Wars Kids‬",
+      "description": "The Jedi heroes Yoda, Anakin, Obi-Wan, and newcomer Ahsoka fight against the evil Separatists led by Count Dooku, the assassin Asajj Ventress, and the mechanical General Grievous. Stream Star Wars: The Clone Wars on Disney+. The post Star Wars: The Clone Wars Full Episode MARATHON | First 3 Eps From Season 1! | ‪Star Wars Kids‬ appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/film-music-tv/articles/star-wars-the-clone-wars-full-episode-marathon-first-3-eps-from-season-1-star-wars-kids/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2026/11/maxresdefault-47-300x169.jpg",
+      "date": "Mon, 30 Nov 2026 00:30:32 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Jedi News",
+      "title": "Kevin Smith Rewrote Star Wars Marvel Crossover Based On Fan Comments",
+      "description": "Based on fans comments to David Marquez’s artwork, which depicted Daredevil in the background behind Ben Kenobi, Kevin Smith rewrote the sixth and final part of the Star Wars Marvel Crossover to have Daredevil face off against Darth Vader. The post Kevin Smith Rewrote Star Wars Marvel Crossover Based On Fan Comments appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/literature/articles/kevin-smith-rewrote-star-wars-marvel-crossover-based-on-fan-comments/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2026/11/Star-Wars-Marvel-Hope-Assembles-Daredevil-Nov26-300x201.jpg",
+      "date": "Sun, 29 Nov 2026 17:48:37 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Jedi News",
+      "title": "Bounty of Star Wars Guests Attending Tokyo Comic Con 2026",
+      "description": "Tokyo Comic Con takes place between December 11th and December 13th, 2026, at Makuhari Messe with Star Wars guests attending including Giancarlo Esposito, Mads Mikkelsen, Daniel Logan, Ewan McGregor and Mary Elizabeth Winstead. The post Bounty of Star Wars Guests Attending Tokyo Comic Con 2026 appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/events/articles/bounty-of-star-wars-guests-attending-tokyo-comic-con-2026/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2026/11/Tokyo-Comic-Con-Nov26-300x201.jpg",
+      "date": "Sun, 29 Nov 2026 17:17:39 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Jedi News",
+      "title": "Shadow of Malevolence | Star Wars: The Clone Wars S1 E3 | Full Episode | ‪Star Wars Kids‬",
+      "description": "With the help of his Padawan Ahsoka and Jedi Master Plo Koon, Anakin utilizes new long-range Y-wing bombers to lead a bold strike on General Grievous’ warship the Malevolence and its destructive weapon. Stream Star Wars: The Clone Wars on Disney+. The post Shadow of Malevolence | Star Wars: The Clone Wars S1 E3 | Full Episode | ‪Star Wars Kids‬ appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/film-music-tv/articles/shadow-of-malevolence-star-wars-the-clone-wars-s1-e3-full-episode-star-wars-kids-2/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2026/11/maxresdefault-46-300x169.jpg",
+      "date": "Sun, 29 Nov 2026 00:29:23 +0000"
     },
     {
       "category": "starwars",
@@ -942,63 +996,18 @@
       "url": "https://www.jedinews.com/collecting/articles/save-38-off-the-saga-vault-season-one-companion-book-through-december-1st/",
       "image": "https://www.jedinews.com/wp-content/uploads/2026/11/The-Saga-Museum-Vault-Season-One-Book-Nov26-300x201.jpg",
       "date": "Sat, 28 Nov 2026 13:50:47 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "Shawn Levy Shares New Behind the Scenes Photo from Star Wars: Starfighter",
-      "description": "Director Shawn Levy has taken to Instagram to share his thanks for \"all the collaborators and friends along the way. True partners onscreen and off.\", with the first photo featuring Ryan Gosling on the set of Star Wars: Starfighter. The post Shawn Levy Shares New Behind the Scenes Photo from Star Wars: Starfighter appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/film-music-tv/articles/shawn-levy-shares-new-behind-the-scenes-photo-from-star-wars-starfighter/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/11/Shawn-Levy-Ryan-Gosling-Star-Wars-Starfighter-Nov26-300x201.jpg",
-      "date": "Sat, 28 Nov 2026 13:17:01 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "The Mandalorian and Grogu is Among 20 Finalists for Best Visual Effects at the Academy Awards",
-      "description": "Congratulations to ILM who have been shortlisted amongst the twenty finalists for the Best Visual Effects award at the 99th Academy Awards for Star Wars: The Mandalorian and Grogu. The post The Mandalorian and Grogu is Among 20 Finalists for Best Visual Effects at the Academy Awards appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/events/articles/the-mandalorian-and-grogu-is-among-20-finalists-for-best-visual-effects-at-the-academy-awards/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/09/the-making-of-the-mandalorian-and-grogu-rotta-the-hutt-03-Sept26-300x150.jpeg",
-      "date": "Sat, 28 Nov 2026 12:45:19 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "Jake Lloyd Joins Instagram!",
-      "description": "Jake Lloyd, Anakin Skywalker in Star Wars: The Phantom Menace, has joined Instagram; so head over and show him so love by following him. The post Jake Lloyd Joins Instagram! appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/film-music-tv/articles/jake-lloyd-joins-instagram/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/11/Jake-Lloyd-Instagram-Nov26-300x201.jpg",
-      "date": "Sat, 28 Nov 2026 12:12:40 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "The Virtual Cantina Network Strikes Back at the World Famous Whisky a Go Go for Boonta Eve V",
-      "description": "Boonta Eve V: The Virtual Cantina Network Strikes Back lands at the world famous Whisky a Go Go for the biggest fan event of the year, kicking off Star Wars Celebration Los Angeles, on Wednesday, March 31st, 2027, on the Sunset Strip from 2pm to 10pm. The post The Virtual Cantina Network Strikes Back at the World Famous Whisky a Go Go for Boonta Eve V appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/events/articles/the-virtual-cantina-network-strikes-back-at-the-world-famous-whisky-a-go-go-for-boonta-eve-v/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/11/VCN-Strikes-Back-Nov26-300x201.jpg",
-      "date": "Sat, 28 Nov 2026 11:38:10 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "Star Wars Comic Previews: December 2, 2026",
-      "description": "An early look inside the pages of the Marvel Comics and Dark Horse Comics Star Wars titles for release on December 2, 2026. The post Star Wars Comic Previews: December 2, 2026 appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/literature/articles/star-wars-comic-previews-december-2-2026/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/11/TFoKR5-FI-300x201.jpg",
-      "date": "Sat, 28 Nov 2026 10:01:14 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "R2-D2 Breaks Into a MILLION Pieces 💥 Can C-3PO Rebuild Him? | LEGO Star Wars | Star Wars Kids",
-      "description": "R2-D2 is awesome, but a rainbow, LEGO R2-D2? The coolest of all time! Join creator Chris Burton, a.k.a. Half-Asleep Chris, as he constructs incredible LEGO Star Wars props like rainbow droids, a Jawa junkyard, and a giant C-3PO! The post R2-D2 Breaks Into a MILLION Pieces 💥 Can C-3PO Rebuild Him? | LEGO Star Wars | Star Wars Kids appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/film-music-tv/articles/r2-d2-breaks-into-a-million-pieces-%f0%9f%92%a5-can-c-3po-rebuild-him-lego-star-wars-star-wars-kids/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/11/maxresdefault-43-300x169.jpg",
-      "date": "Sat, 28 Nov 2026 02:54:13 +0000"
     }
   ],
   "youtube": [
+    {
+      "category": "youtube",
+      "source": "Hood Informatik",
+      "title": "Schon mal von der IMSI gehört ? #informatik #imsi #privacy #cybersecurity",
+      "description": "",
+      "url": "https://www.youtube.com/shorts/kPG5HLUHgRY",
+      "image": "https://i.ytimg.com/vi/kPG5HLUHgRY/hqdefault.jpg",
+      "date": "2026-11-30T13:58:57+00:00"
+    },
     {
       "category": "youtube",
       "source": "Hood Informatik",
@@ -1079,15 +1088,6 @@
       "url": "https://www.youtube.com/shorts/Y1m6F9TUGVE",
       "image": "https://i.ytimg.com/vi/Y1m6F9TUGVE/hqdefault.jpg",
       "date": "2026-11-20T18:00:04+00:00"
-    },
-    {
-      "category": "youtube",
-      "source": "Hood Informatik",
-      "title": "Habt ihr schon von Artex gehört ?! #informatik #cybersecurity #llm #code #news #eu",
-      "description": "",
-      "url": "https://www.youtube.com/shorts/9LfoVx0-dbs",
-      "image": "https://i.ytimg.com/vi/9LfoVx0-dbs/hqdefault.jpg",
-      "date": "2026-11-19T19:00:01+00:00"
     },
     {
       "category": "youtube",
