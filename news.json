@@ -1,278 +1,287 @@
 {
-  "updated": "2026-12-01T05:59:30.007565+00:00",
+  "updated": "2026-12-02T02:02:33.951677+00:00",
   "mkd": [
     {
       "category": "mkd",
       "source": "SmartPortal",
-      "title": "Нова алатка за Android измами имитира апликации на 182 банки и 38 крипто платформи",
-      "description": "Компанијата за сајбер безбедност CloudSEK објави детали за комерцијален пакет за Android измами што се продава под името Godfather Tech. Според истражувачите, пакетот има лажни екрани за 182 банки од 56 земји и територии, како и за 38 крипто берзи, паричници и апликации за плаќање. CloudSEK дошле до кодот и алатките преку отворена папка на […]",
-      "url": "https://smartportal.mk/novosti/veb-i-bezbednost/nova-alatka-android-izmami-banki-i-kripto/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/11/february-18-2020-brazil-in-Depositphotos_345565432_XL-150x150.webp",
-      "date": "Mon, 30 Nov 2026 12:40:10 +0000"
+      "title": "Sonic Fighters доаѓаат во Скопје со трибјут на Foo Fighters",
+      "description": "Скопската публика на 19 декември ќе има можност да биде дел од вистинска рок-вечер посветена на еден од најпознатите американски рок-бендови. Во клубот „Станица 26“, со почеток во 20 часот, ќе настапи српскиот состав Sonic Fighters, кој пред публиката ќе ги оживее најголемите хитови на Foo Fighters. Како еден од првите трибјут бендови на Foo […]",
+      "url": "https://smartportal.mk/novosti/nastani/sonic-fighters-doagjaat-vo-skopje/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/underfest-foo-fighters-poster-150x150.webp",
+      "date": "Tue, 01 Dec 2026 13:56:20 +0000"
     },
     {
       "category": "mkd",
       "source": "SmartPortal",
-      "title": "Развивачите на Linux објаснија зошто грешките откриени со вештачка интелигенција не се чуваат во тајност",
-      "description": "Упатствата за пријавување безбедносни пропусти во Linux јадрото се ажурирани, а во фокусот повторно се грешките откриени со вештачка интелигенција. Измените ги напиша развивачот Вили Таро (Willy Tarreau), ги прегледаа Грег Кроа-Хартман и Јохан Ховолд, а Линус Торвалдс ги спои во недела, непосредно пред објавата на Linux 7.4-rc5. Правилото „ако сте користеле помош од вештачка […]",
-      "url": "https://smartportal.mk/novosti/softver-prog/zosto-greskite-vo-linux-otkrieni-so-ai-se-javni/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/11/web-application-development-business-technology-Depositphotos_595813616_XL-150x150.webp",
-      "date": "Mon, 30 Nov 2026 11:56:04 +0000"
+      "title": "Amazon ги претстави Quick Docs, Sheets и Slides, канцелариски апликации наменети за заедничка работа на луѓе и агенти",
+      "description": "Amazon Web Services (AWS) на својата конференција re:Invent ги претстави Quick Docs, Quick Sheets и Quick Slides, апликации за документи, табели и презентации. Тие се дел од AWS Quick, платформата на Amazon за работа со вештачка интелигенција наменета за компаниите, па Amazon со ова директно влегува на теренот на Microsoft 365 и Google Workspace, кои […]",
+      "url": "https://smartportal.mk/novosti/softver-prog/amazon-quick-docs-sheets-slides/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/july-2024-paraguay-photo-illustration-Depositphotos_733803582_XL-150x150.webp",
+      "date": "Tue, 01 Dec 2026 13:45:51 +0000"
     },
     {
       "category": "mkd",
       "source": "SmartPortal",
-      "title": "Развојната верзија на Wine доби изворна поддршка за Mac компјутерите со Apple чипови",
-      "description": "Проектот Wine, кој овозможува Windows апликации да работат на Linux и macOS, ја објави развојната верзија 11.23. Првата ставка во листата на новости е поддршката за „ARM64 macOS“, односно за Mac компјутерите со Apple чипови од M серијата. Тоа значи дека самиот Wine сега може да работи изворно на овие процесори. Досега на нив работеше […]",
-      "url": "https://smartportal.mk/novosti/softver-prog/wine-razvojna-verzija-izvorna-poddrska-mac/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/11/WINE-logo.webp",
-      "date": "Mon, 30 Nov 2026 10:51:27 +0000"
+      "title": "Apple склучи договори со BBC, CNN и други медиуми за вестите во одговорите на Siri AI",
+      "description": "Apple објави дека склучиле комерцијални договори со голем број издавачи на вести, чии текстови ќе ги користи Siri AI кога одговара на прашања. Според компанијата, вака одговорите ќе бидат поажурни и поточни. Според Apple, Siri AI ќе ги користи и постарите текстови и вестите во реално време од избрани медиуми кога одговара на општи прашања. […]",
+      "url": "https://smartportal.mk/novosti/kompanii-institucii/apple-dogovor-mediumi-za-siri-ai/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/11/siri-ai-apple-150x150.webp",
+      "date": "Tue, 01 Dec 2026 12:54:49 +0000"
     },
     {
       "category": "mkd",
       "source": "SmartPortal",
-      "title": "Zen е бесплатен блокатор на реклами со отворен код за сите апликации на компјутерот",
-      "description": "Блокаторите на реклами најчесто работат како додатоци во прелистувачот, а Zen е проект со отворен код кој рекламите и скриптите за следење ги блокира во целиот систем, на Windows, macOS и Linux. Проектот деновиве го пренесе и профилот GitHub Projects на X, а не треба да се меша со прелистувачот Zen Browser. Zen на компјутерот […]",
-      "url": "https://smartportal.mk/novosti/softver-prog/zen-besplaten-blokator-na-reklami/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/11/zen-block-ads-1-150x150.webp",
-      "date": "Mon, 30 Nov 2026 10:31:03 +0000"
+      "title": "OpenMouse Desktop е бесплатна апликација со отворен код наместо апликациите на Logitech, Razer и SteelSeries",
+      "description": "Проектот OpenMouse ја објави првата стабилна верзија на OpenMouse Desktop, бесплатна апликација со отворен код за подесување на гејминг глувчиња. Наместо посебна програма за секој производител, како Logitech G HUB, Razer Synapse или SteelSeries GG, OpenMouse нуди еден ист изглед за глувчиња од различни брендови. OpenMouse најпрво стана позната како веб апликација што работи преку […]",
+      "url": "https://smartportal.mk/novosti/softver-prog/openmouse-desktop/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/openmouse-ss-1-150x150.webp",
+      "date": "Tue, 01 Dec 2026 12:40:11 +0000"
     },
     {
       "category": "mkd",
       "source": "SmartPortal",
-      "title": "WhatsApp ќе овозможи купување „eSIM“ за патување во апликацијата и тестира пораки за еднократно читање",
-      "description": "WhatsApp најави дека корисниците наскоро ќе можат да купат и инсталираат „eSIM“ со мобилен интернет за патувања во странство, без да ја напуштат апликацијата. Според објавата на компанијата, за тоа ќе бидат потребни „неколку допири“, а по пристигнувањето во странство WhatsApp продолжува да се користи со истиот телефонски број, без барање локална SIM картичка на […]",
-      "url": "https://smartportal.mk/novosti/softver-prog/whatsapp-ke-ovozmozi-esim/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/11/sankt-petersburg-russia-january-24-Depositphotos_181580026_XL-150x150.webp",
-      "date": "Mon, 30 Nov 2026 10:16:59 +0000"
+      "title": "Бесплатна неофицијална алатка ги враќа Android апликациите и Google Play продавницата во Windows 11",
+      "description": "Microsoft минатата година ја прекина поддршката за Windows Subsystem for Android (WSA), делот од Windows 11 преку кој можеа да се користат Android апликации. Полскиот програмер Марек Весоловски сега ја враќа оваа можност со WSA-Next, бесплатен проект со отворен код што ги носи Android 15 и Google Play продавницата. Алатката го задржува Windows делот од […]",
+      "url": "https://smartportal.mk/novosti/operativni-sistemi/besplatna-neoficijalna-alatka-android-aplikacii-google-play-windows-11/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/wsa-next-1-150x150.webp",
+      "date": "Tue, 01 Dec 2026 12:19:30 +0000"
     },
     {
       "category": "mkd",
       "source": "SmartPortal",
-      "title": "Apple, Samsung и Xiaomi планираат да испорачаат помалку телефони во 2027 година поради скапата меморија",
-      "description": "Повеќето големи производители на телефони планираат следната година да испорачаат помалку уреди, а главната причина е скапата меморија. Ова го објави кинескиот медиум Jiemian, кој се повикува на извори од синџирот на снабдување. Најмногу кратат Xiaomi и vivo. Xiaomi, според Jiemian, целта ја спушта од околу 120 милиони телефони за 2026 на околу 90 милиони […]",
-      "url": "https://smartportal.mk/novosti/smartfoni/apple-samsung-xiaomi-planiraat-pomalku-telefoni-vo-2027/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/11/set-four-black-different-smartphones-Depositphotos_372442680_XL-150x150.webp",
-      "date": "Mon, 30 Nov 2026 09:55:20 +0000"
+      "title": "Cursor станува Grok Build, а SpaceXSI ги обединува сите свои производи под брендот Grok",
+      "description": "SpaceXSI (SpaceX Super Intelligence), компанијата за вештачка интелигенција во рамките на SpaceX која досега ја спомнувавме како SpaceXAI, објави дека апликацијата за програмирање Cursor од понеделник го носи името Grok Build. Cursor станува десктоп апликацијата на Grok Build, а досегашниот Grok Build за терминалите сега работи со системот на Cursor за управување со агентите и […]",
+      "url": "https://smartportal.mk/novosti/softver-prog/cursor-stanuva-grok-build/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/grok-build-1-150x150.webp",
+      "date": "Tue, 01 Dec 2026 12:00:41 +0000"
     },
     {
       "category": "mkd",
       "source": "SmartPortal",
-      "title": "„Милионски тендер“ за македонски средношколци: Новата генерација не сака привилегирани во јавните набавки",
-      "description": "Тендерите би требало да ги добиваат компаниите со најдобрите понуди, а не оние со најголемите административни капацитети. Но, колку мали компании воопшто добиваат шанса да се натпреваруваат со големите? Колку деловни можности пропуштаат поради сложените процедури, обемната документација или едноставно затоа што никој навреме не ги информирал за нив? Може ли вештачката интелигенција да го […]",
-      "url": "https://smartportal.mk/novosti/kompanii-institucii/milionski-tender-makedonski-srednoskolci/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/11/brainster-milionski-tender-1-150x150.webp",
-      "date": "Mon, 30 Nov 2026 09:18:10 +0000"
+      "title": "Amazon го претстави eero Enterprise, Wi-Fi систем за компании што веќе работи во 12 нивни логистички центри",
+      "description": "Панос Панај, кој во Amazon ги води уредите и Alexa, вчера на X го најави eero Enterprise, кој е достапен од истиот ден. Станува збор за мрежен систем наменет за средни и големи компании, синџири продавници и фирми што одржуваат мрежи за други. Панај го опиша лансирањето како „голем чекор напред за eero“. eero, чиј […]",
+      "url": "https://smartportal.mk/novosti/uredi/amazon-go-pretstavi-eero-enterprise/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/eero-enterprise-1-150x150.webp",
+      "date": "Tue, 01 Dec 2026 11:12:27 +0000"
     },
     {
       "category": "mkd",
       "source": "SmartPortal",
-      "title": "Google Play ќе ги прикажува адресите и телефонските броеви на самостојните програмери што заработуваат од апликациите",
-      "description": "Google ги менува правилата за програмерите на Google Play, па сите активни сметки мора да изјават дали се „трговци“ според законите на Европскиот економски простор (ЕЕП) и Велика Британија. Според страницата за поддршка на Google Play, изјавата е задолжителна до 1 февруари 2027 година, без разлика во кои земји се достапни апликациите. Трговец е секој […]",
-      "url": "https://smartportal.mk/novosti/softver-prog/google-play-adresi-tel-broevi-programeri/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/11/assam-india-april-2021-playstore-Depositphotos_534105822_XL-150x150.webp",
-      "date": "Fri, 27 Nov 2026 13:42:44 +0000"
+      "title": "CapCut стигна во ChatGPT како додаток што создава и уредува видеа преку разговор",
+      "description": "CapCut, апликацијата за уредување видеа на ByteDance, компанијата зад TikTok, објави дека нивниот додаток сега е достапен во ChatGPT. Според CapCut, со него видеата може да се генерираат со вештачка интелигенција и да се уредуваат преку разговор, со пристап до нивната библиотека со шаблони и други материјали. Корисникот опишува идеја или прикачува свои снимки, а […]",
+      "url": "https://smartportal.mk/novosti/ai/capcut-vo-chatgpt/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/capcut-chatgpt-1-150x150.webp",
+      "date": "Tue, 01 Dec 2026 10:45:16 +0000"
     },
     {
       "category": "mkd",
       "source": "SmartPortal",
-      "title": "Новите автомобили во ЕУ нема да може да се запалат ако возачот долго игнорира дефект",
-      "description": "Во недела, 29 ноември, почнуваат да важат европските Euro 7 правила за емисиите, според кои новите автомобили сами ги следат своите издувни гасови. Ако возачот подолго ги игнорира предупредувањата за дефект, автомобилот на крајот нема да може повторно да се запали додека не се поправи. Регулативата за Euro 7 прво важи за новите модели автомобили […]",
-      "url": "https://smartportal.mk/novosti/avtomobili/novi-eu-avtomobili-euro-7/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/11/engine-malfunction-warning-light-control-Depositphotos_124809342_XL-150x150.webp",
-      "date": "Fri, 27 Nov 2026 11:02:30 +0000"
+      "title": "Видео од наградениот концепт „Fluid AI“ покажува каков интерфејс со вештачка интелигенција замислува Samsung",
+      "description": "Изминатиот викенд на социјалните мрежи се рашири кратко видео од нов интерфејс на Samsung, објавено под насловот „Samsung One UI 10 – Fluid AI Design“. Сепак, според познатиот извор на неофицијални информации Ice Universe, не станува збор за „протекување“ од следната верзија на One UI, туку за видео од концепт што Samsung веќе го наградил. […]",
+      "url": "https://smartportal.mk/novosti/operativni-sistemi/video-samsung-fluid-ai/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/fluid-ai-concept-1-150x150.webp",
+      "date": "Tue, 01 Dec 2026 10:26:12 +0000"
     },
     {
       "category": "mkd",
       "source": "SmartPortal",
-      "title": "Tech Conference 2026 собра над 160 технолошки лидери",
-      "description": "Скопје, 26 ноември 2026 година – Над 160 технолошки лидери, ИТ-директори, AI експерти и претставници на бизнис-заедницата учествуваа на Tech Conference 2026: Shaping the Era of Agentic AI, што се одржа на 25 ноември во хотелот „Скопје Мериот“, во организација на Семос Едукација и CTO Professionals Club Macedonia. Конференцијата обедини меѓународни и регионални експерти од […]",
-      "url": "https://smartportal.mk/novosti/nastani/tech-conference-2026/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/11/Media-4-150x150.webp",
-      "date": "Fri, 27 Nov 2026 10:42:37 +0000"
+      "title": "Германската агенција BSI ги проверува гласините дека „AI“ компанија го пробила RSA шифрирањето",
+      "description": "Германската федерална канцеларија за информациска безбедност (BSI) проверува тврдење дека е пробиено шифрирањето „RSA-2048“, кое го штити голем дел од интернетот, од банкарството до веб страниците. Од агенцијата за Reuters изјавиле дека нивните експерти за криптографија интензивно ја проверуваат работата, а според Reuters нема да даваат дополнителна проценка додека проверката не заврши. Гласината ја прошири […]",
+      "url": "https://smartportal.mk/novosti/veb-i-bezbednost/bsi-proveruva-glasini-probivanje-rsa/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/key-icon-represents-digital-security-Depositphotos_651925680_XL.webp",
+      "date": "Tue, 01 Dec 2026 09:53:35 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Временска прогноза за 1 декември: Утрински мраз, локална магла и сончево попладне | Точка",
+      "title": "На предлог на ВМРО-ДПМНЕ се повлечени предложените измени на Законот за животната средина од дневниот ред во Собранието | 360 степени",
       "description": "",
-      "url": "https://time.mk/c/64d42dc7c1/vremenska-prognoza-za-1-dekemvri-utrinski-mraz-lokalna-magla-i-soncevo-popladne.html",
-      "image": "https://tocka.com.mk/images/content/golemi/2026-12/QArBD-tocka-vremenska-skopje.jpg",
-      "date": "Tue, 01 Dec 2026 05:10:19 +0000"
+      "url": "https://time.mk/c/ce7b1c01cb/na-predlog-na-vmro-dpmne-se-povleceni-predlozenite-izmeni-na-zakonot-za-zivotnata-sredina-od-dnevniot-red-vo-sobranieto.html",
+      "image": "https://360stepeni.mk/wp-content/uploads/2026/12/Screenshot-2026-12-01-at-23-14-36-Sobranie-na-Republika-Severna-Makedonija-Media.png",
+      "date": "Tue, 01 Dec 2026 22:24:27 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Загаден воздух во Скопје: како да ги заштитите децата и себеси во деновите со загаден воздух | Трн",
+      "title": "(Фотогалерија) „Немаме резервни бели дробови“ – протест против „Усје“ | Фокус",
       "description": "",
-      "url": "https://time.mk/c/ca8082d434/zagaden-vozduh-vo-skopje-kako-da-gi-zastitite-decata-i-sebesi-vo-denovite-so-zagaden-vozduh.html",
-      "image": "https://trn.mk/wp-content/uploads/2025/12/whatsapp-image-2025-12-17-at-20.21.22_f29cf0f8-1.jpg",
-      "date": "Tue, 01 Dec 2026 05:42:18 +0000"
+      "url": "https://time.mk/c/5e64442eb2/fotogalerija-nemame-rezervni-beli-drobovi-protest-protiv-usje.html",
+      "image": "https://fokus.mk/wp-content/uploads/2026/12/10.png",
+      "date": "Tue, 01 Dec 2026 19:10:45 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Започнува сезона на грип: кој може да се вакцинира бесплатно и како да закаже термин | Трн",
+      "title": "„Прв дом“ – реална шанса за младите или уште едно големо ветување? | 24 Вести",
       "description": "",
-      "url": "https://time.mk/c/aa0dbba8a9/zapocnuva-sezona-na-grip-koj-moze-da-se-vakcinira-besplatno-i-kako-da-zakaze-termin.html",
-      "image": "https://trn.mk/wp-content/uploads/2025/11/pexels-polina-tankilevitch-3873191.jpg",
-      "date": "Tue, 01 Dec 2026 05:22:19 +0000"
+      "url": "https://time.mk/c/d23b0a2ab4/prv-dom-realna-sansa-za-mladite-ili-uste-edno-golemo-vetuvanje.html",
+      "image": "https://res.cloudinary.com/dlkdvlfyo/image/upload/v1796152123/zzfe3ewycv5fpyyu97xb.jpg",
+      "date": "Tue, 01 Dec 2026 19:10:45 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "ХИВ повторно расте во Македонија: 52 нови случаи за десет месеци, повеќе отколку во целата мината година | Трн",
+      "title": "Забелешките од Софија за акцискиот план “под лупа” во Скопје, потоа разговори за уставни измени | 24 Вести",
       "description": "",
-      "url": "https://time.mk/c/c2d3a7c950/hiv-povtorno-raste-vo-makedonija-52-novi-slucai-za-deset-meseci-poveke-otkolku-vo-celata-minata-godina.html",
-      "image": "https://trn.mk/wp-content/uploads/2024/12/hiv.jpg",
-      "date": "Tue, 01 Dec 2026 05:02:17 +0000"
+      "url": "https://time.mk/c/ea83caa728/zabeleskite-od-sofija-za-akciskiot-plan-pod-lupa-vo-skopje-potoa-razgovori-za-ustavni-izmeni.html",
+      "image": "https://res.cloudinary.com/dlkdvlfyo/image/upload/v1796151464/plkdt7xc7vzayuyfbann.jpg",
+      "date": "Tue, 01 Dec 2026 18:58:46 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Сиљановска за забелешките од ЕК за (не)употребата на уставното име: Не сум робот, па само да се потсетувам дека мора да го кажам | 360 степени",
+      "title": "По драмата во Собранието повлечен предлог-законот за животната средина | Независен",
       "description": "",
-      "url": "https://time.mk/c/aa215c1065/siljanovska-za-zabeleskite-od-ek-za-ne-upotrebata-na-ustavnoto-ime-ne-sum-robot-pa-samo-da-se-potsetuvam-deka-mora-da-go-kazam.html",
-      "image": "https://360stepeni.mk/wp-content/uploads/2026/11/012-1.jpg",
-      "date": "Mon, 30 Nov 2026 20:00:35 +0000"
+      "url": "https://time.mk/c/410965dfe2/po-dramata-vo-sobranieto-povlecen-predlog-zakonot-za-zivotnata-sredina.html",
+      "image": "https://nezavisen.mk/wp-content/uploads/2026/11/Sobranie-sednica-pratenici-VMRO-4-bg.jpg",
+      "date": "Tue, 01 Dec 2026 21:06:42 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Младите во Македонија го напуштаат родителскиот дом речиси четири и пол години подоцна од врсниците во ЕУ | Трн",
+      "title": "Нов прирачник преку драма и игра на улоги ги учи децата како да не бидат неми сведоци на булинг | Трн",
       "description": "",
-      "url": "https://time.mk/c/c1f21a8e81/mladite-vo-makedonija-go-napustaat-roditelskiot-dom-recisi-cetiri-i-pol-godini-podocna-od-vrsnicite-vo-eu.html",
-      "image": "https://trn.mk/wp-content/uploads/2026/11/fudbal-pica-pivo.jpg",
-      "date": "Mon, 30 Nov 2026 20:10:29 +0000"
+      "url": "https://time.mk/c/b26ff959ea/nov-priracnik-preku-drama-i-igra-na-ulogi-gi-uci-decata-kako-da-ne-bidat-nemi-svedoci-na-buling.html",
+      "image": "https://trn.mk/wp-content/uploads/2026/12/buling.jpg",
+      "date": "Tue, 01 Dec 2026 20:23:05 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Онлајн потрошувачката во САД на кибер понеделник може да достигне рекордни 15,7 милијарди долари | Независен",
+      "title": "„Зад секоја од овие бројки стои лична приказна, амбиција и можност за успех“: Мукаетов за младите кои ја градат својата кариера во „Алкалоид“ | Скопје инфо",
       "description": "",
-      "url": "https://time.mk/c/b330a46641/onlajn-potrosuvackata-vo-sad-na-kiber-ponedelnik-moze-da-dostigne-rekordni-15-7-milijardi-dolari.html",
-      "image": "https://nezavisen.mk/wp-content/uploads/2022/11/black-friday-crn-petok-vo-sad-2.jpg",
-      "date": "Mon, 30 Nov 2026 21:10:22 +0000"
+      "url": "https://time.mk/c/3d78a40f26/zad-sekoja-od-ovie-brojki-stoi-licna-prikazna-ambicija-i-moznost-za-uspeh-mukaetov-za-mladite-koi-ja-gradat-svojata-kariera-vo-alkaloid.html",
+      "image": "https://skopjeinfo.mk/sites/default/files/styles/large/public/article/teaser-images/2026/dekemvri/image-266053.jpeg?itok=16HKcG0V",
+      "date": "Tue, 01 Dec 2026 20:01:12 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "ПРЕЗЕМАЊЕ НА РАКОВОДСТВОТО И ИСТОРИСКИОТ РАСТ НА АЛКАЛОИД: ПАТОТ ОД СОМНЕЖ ДО ГЛОБАЛЕН УСПЕХ | Пулс24",
+      "title": "ВО СЕКТОРОТ ОБРАЗОВАНИЕ ИМА 816 СЛОБОДНИ МЕСТА, ЗА ГРАДЕЖНИШТВОТО 719 … | Економија и Бизнис",
       "description": "",
-      "url": "https://time.mk/c/b416837636/prezemanje-na-rakovodstvoto-i-istoriskiot-rast-na-alkaloid-patot-od-somnez-do-globalen-uspeh.html",
-      "image": "https://puls24.mk/wp-content/uploads/2026/11/Screenshot_10-768x487.jpg",
-      "date": "Mon, 30 Nov 2026 22:58:17 +0000"
+      "url": "https://time.mk/c/f9ba098553/vo-sektorot-obrazovanie-ima-816-slobodni-mesta-za-gradeznistvoto-719.html",
+      "image": "https://ekonomijaibiznis.mk/wp-content/uploads/2026/02/marketvlezkasa-1024x643.jpg",
+      "date": "Tue, 01 Dec 2026 17:14:32 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Трет ден протести во Тирана: Оштетен влезот кај седиштето на полицијата | Точка",
+      "title": "Кипар доби зелено светло од Европската комисија за влез во Шенген | Слободен Печат",
       "description": "",
-      "url": "https://time.mk/c/d46bd066da/tret-den-protesti-vo-tirana-osteten-vlezot-kaj-sedisteto-na-policijata.html",
-      "image": "https://tocka.com.mk/images/content/golemi/2026-12/nPTb2-tir-in2.jpg",
-      "date": "Tue, 01 Dec 2026 05:10:19 +0000"
+      "url": "https://time.mk/c/e0c97c28d1/kipar-dobi-zeleno-svetlo-od-evropskata-komisija-za-vlez-vo-sengen.html",
+      "image": "https://www.slobodenpecat.mk/wp-content/uploads/2023/04/Larnaca-Cyprus-Port-300x194.jpg",
+      "date": "Tue, 01 Dec 2026 18:52:45 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Еди Рама за албанскиот јазик во Македонија: Еднаков е на македонскиот и во уставот е, не сакам да верувам дека премиерот има поинаква идеја | Фокус",
+      "title": "Дачиќ влегува во трката за претседател на Србија | Слободен Печат",
       "description": "",
-      "url": "https://time.mk/c/6d38fefcc0/edi-rama-za-albanskiot-jazik-vo-makedonija-ednakov-e-na-makedonskiot-i-vo-ustavot-e-ne-sakam-da-veruvam-deka-premierot-ima-poinakva-ideja.html",
-      "image": "https://fokus.mk/wp-content/uploads/2026/11/edi-rama.png",
-      "date": "Mon, 30 Nov 2026 21:46:19 +0000"
+      "url": "https://time.mk/c/0480802387/dacik-vleguva-vo-trkata-za-pretsedatel-na-srbija.html",
+      "image": "https://www.slobodenpecat.mk/wp-content/uploads/2022/07/w_55905798-e1779701251474-300x172.jpg",
+      "date": "Tue, 01 Dec 2026 21:30:38 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Одложено првото погубување со стрелачки вод во американската војска по Втората светска војна | Макфакс",
+      "title": "Феихо ја почнува политичката офанзива: Сеута и Мелиља прв приоритет, Мароко прв предизвик | Трн",
       "description": "",
-      "url": "https://time.mk/r/NONE/69be0cd53a/odlozeno-prvoto-pogubuvanje-so-strelacki-vod-vo-amerikanskata-vojska-po-vtorata-svetska-vojna.html?src=rss",
-      "image": "https://time.mk/r/NONE/69be0cd53a/images/thumb/69be0cd53a.jpg",
-      "date": "Tue, 01 Dec 2026 05:24:25 +0000"
+      "url": "https://time.mk/c/44542971cc/feiho-ja-pocnuva-politickata-ofanziva-seuta-i-melilja-prv-prioritet-maroko-prv-predizvik.html",
+      "image": "https://trn.mk/wp-content/uploads/2026/11/14484344.jpg",
+      "date": "Tue, 01 Dec 2026 20:23:05 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "[ВИДЕО] Зеленски со командантот на НАТО и претставници на ЕУ разговараше за безбедносни гаранции | Точка",
+      "title": "Вишиот суд во Белград го продолжи притворот за Давор Мацура и двајца вработени во „Алта банка“ | Вечер Прес",
       "description": "",
-      "url": "https://time.mk/c/295c3b6e19/video-zelenski-so-komandantot-na-nato-i-pretstavnici-na-eu-razgovarase-za-bezbednosni-garancii.html",
-      "image": "https://tocka.com.mk/images/content/golemi/2026-12/8uqoT-zel-cover.jpg",
-      "date": "Tue, 01 Dec 2026 05:10:19 +0000"
+      "url": "https://time.mk/c/d0a8556cb3/visiot-sud-vo-belgrad-go-prodolzi-pritvorot-za-davor-macura-i-dvajca-vraboteni-vo-alta-banka.html",
+      "image": "https://www.vecer.press/wp-content/uploads/2026/12/alta-banka-video-screen-696x436-1.jpg",
+      "date": "Tue, 01 Dec 2026 19:50:45 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Почнува пријавувањето за најубаво украсени новогодишни објекти | Проверено",
+      "title": "ВМРО-ДПМНЕ: Левица четири години беше власт во Градот Скопје, наместо да критикуваат да кажат што направија за скопјани и за воздухот кој го дишат | Макфакс",
       "description": "",
-      "url": "https://time.mk/c/747c522f8d/pocnuva-prijavuvanjeto-za-najubavo-ukraseni-novogodisni-objekti.html",
-      "image": "https://provereno.mk/wp-content/uploads/2026/11/Screenshot-2026-11-30-223237-300x169.png",
-      "date": "Tue, 01 Dec 2026 05:34:21 +0000"
+      "url": "https://time.mk/c/cd4ac7e2f0/vmro-dpmne-levica-cetiri-godini-bese-vlast-vo-gradot-skopje-namesto-da-kritikuvaat-da-kazat-sto-napravija-za-skopjani-i-za-vozduhot-koj-go-disat.html",
+      "image": "https://makfax.com.mk/wp-content/uploads/2023/01/VMRO-DPMNE-sedishte.jpg",
+      "date": "Tue, 01 Dec 2026 14:48:35 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "ТИТАН Усје: Не ги надминуваме дозволените емисии и не го загадуваме воздухот во Скопје | Трн",
+      "title": "Во среда пет часа ќе нема струја на улица во центарот на Скопје | Слободен Печат",
       "description": "",
-      "url": "https://time.mk/c/3de482a9fd/titan-usje-ne-gi-nadminuvame-dozvolenite-emisii-i-ne-go-zagaduvame-vozduhot-vo-skopje.html",
-      "image": "https://trn.mk/wp-content/uploads/2026/07/titan-usje-3.jpg",
-      "date": "Mon, 30 Nov 2026 20:02:40 +0000"
+      "url": "https://time.mk/c/15c7749616/vo-sreda-pet-casa-ke-nema-struja-na-ulica-vo-centarot-na-skopje.html",
+      "image": "https://www.slobodenpecat.mk/wp-content/uploads/2026/02/pexels-markusspiske-218445-300x200.jpg",
+      "date": "Tue, 01 Dec 2026 19:32:45 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Серија напади врз мажи од нивни сопруги и партнерки – партиите и невладините молчат | Охрид1",
+      "title": "Осуммина се примени на Токсикологија поради вдишување чад во пожарот во Кисела Вода, меѓу нив и тригодишно дете | 360 степени",
       "description": "",
-      "url": "https://time.mk/c/60be9db9c5/serija-napadi-vrz-mazi-od-nivni-soprugi-i-partnerki-partiite-i-nevladinite-molcat.html",
-      "image": "https://ohrid1.com/wp-content/uploads/2022/08/nasilstvo.jpg",
-      "date": "Mon, 30 Nov 2026 20:56:40 +0000"
+      "url": "https://time.mk/c/debaa29a4a/osummina-se-primeni-na-toksikologija-poradi-vdisuvanje-cad-vo-pozarot-vo-kisela-voda-megju-niv-i-trigodisno-dete.html",
+      "image": "https://360stepeni.mk/wp-content/uploads/2026/12/Pozhar-zgrada-doktorka-scaled.jpg",
+      "date": "Tue, 01 Dec 2026 21:28:24 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Институциите го расчистуваат случајот со претепувањето на лицата вработени во „Комунална хигиена“ | 24 Вести",
+      "title": "Кривична за тетовец – сопругата призна дека 14 години континуирано ја тепал | Фокус",
       "description": "",
-      "url": "https://time.mk/c/eb235ca66d/instituciite-go-rascistuvaat-slucajot-so-pretepuvanjeto-na-licata-vraboteni-vo-komunalna-higiena.html",
-      "image": "https://res.cloudinary.com/dlkdvlfyo/image/upload/v1796052190/kxizjf8353t01jrqxszo.jpg",
-      "date": "Mon, 30 Nov 2026 16:12:33 +0000"
+      "url": "https://time.mk/c/4b9dac31eb/krivicna-za-tetovec-soprugata-prizna-deka-14-godini-kontinuirano-ja-tepal.html",
+      "image": "https://fokus.mk/wp-content/uploads/2026/12/tepanje-zena.jpg",
+      "date": "Tue, 01 Dec 2026 13:52:33 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "ДВЕ ЛЕГЕНДИ ЗА ИМЕТО НА ПЕЛИСТЕР: ЕДНАТА ОД ГРЧКИОТ ЗБОР „ПЕРИСТЕРИ“, А ВТОРАТА СЕ ПОВРЗУВА СО ПЕТ-ИГЛЕСТИОТ БОР, во Битола одбележана годишнина од прогласувањето на Пелистер за Национален парк | Економија и Бизнис",
+      "title": "56 случаи на ХИВ годинава – меѓу нив и млади лица | 24 Вести",
       "description": "",
-      "url": "https://time.mk/c/d6d747919e/dve-legendi-za-imeto-na-pelister-ednata-od-grckiot-zbor-peristeri-a-vtorata-se-povrzuva-so-pet-iglestiot-bor-vo-bitola-odbelezana-godisnina-od-proglasuvanjeto-na-pelister-za-nacionalen-park.html",
-      "image": "https://ekonomijaibiznis.mk/wp-content/uploads/2026/11/pelister-1024x768.webp",
-      "date": "Mon, 30 Nov 2026 19:30:35 +0000"
+      "url": "https://time.mk/c/dba183d8d8/56-slucai-na-hiv-godinava-megju-niv-i-mladi-lica.html",
+      "image": "https://res.cloudinary.com/dlkdvlfyo/image/upload/v1796151860/cyg32a2agvp3zn1affcc.jpg",
+      "date": "Tue, 01 Dec 2026 19:06:45 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "НЕ РАБОТИ ОТИ НЕ Е РЕНОВИРАН ШЕЛТЕР–ЦЕНТАРОТ ЗА ЖРТВИ НА СЕМЕЈНО НАСИЛСТВО ВО БИТОЛА | Сакам да кажам",
+      "title": "Прилепски „Комуналец“ купил 16.000 селски метли, градот изгледа ќе „светне“ пред Нова година | Слободен Печат",
       "description": "",
-      "url": "https://time.mk/c/0a07138d47/ne-raboti-oti-ne-e-renoviran-selter-centarot-za-zrtvi-na-semejno-nasilstvo-vo-bitola.html",
-      "image": "https://sdk.mk/wp-content/uploads/2026/11/nitu-edna-povekje-81828912.jpg",
-      "date": "Mon, 30 Nov 2026 14:34:50 +0000"
+      "url": "https://time.mk/c/4144cffe23/prilepski-komunalec-kupil-16-000-selski-metli-gradot-izgleda-ke-svetne-pred-nova-godina.html",
+      "image": "https://www.slobodenpecat.mk/wp-content/uploads/2026/12/selski-metli-300x206.jpg",
+      "date": "Tue, 01 Dec 2026 21:38:44 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Од паунот во Стоби до „Света Софија“: Како денарот стана водич низ Македонија | Точка",
+      "title": "Првпат ја забележал на реклама за кафе, поради неа целосно си го променил животот, а заедно биле 54 години — љубовната приказна на Мајкл Кејн и Шакира Бакш | Слободен Печат",
       "description": "",
-      "url": "https://time.mk/c/1ff56f013f/od-paunot-vo-stobi-do-sveta-sofija-kako-denarot-stana-vodic-niz-makedonija.html",
-      "image": "https://tocka.com.mk/images/content/golemi/2026-12/vjQhy-denar-cover.jpg",
-      "date": "Tue, 01 Dec 2026 05:14:18 +0000"
+      "url": "https://time.mk/c/07e5f28ac3/prvpat-ja-zabelezal-na-reklama-za-kafe-poradi-nea-celosno-si-go-promenil-zivotot-a-zaedno-bile-54-godini-ljubovnata-prikazna-na-majkl-kejn-i-sakira-baks.html",
+      "image": "https://www.slobodenpecat.mk/wp-content/uploads/2026/12/2373792-300x208.jpg",
+      "date": "Tue, 01 Dec 2026 21:46:16 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Во светот на бајките: Дарко Димитров со емотивна фотографија со својот татко Славе по концертот за неговиот 80. роденден | Слободен Печат",
+      "title": "Гласот на „Летај галебе“ повторно пред скопската публика – Верица Ристевска се враќа на сцената | Во Бело",
       "description": "",
-      "url": "https://time.mk/c/0e4f43292b/vo-svetot-na-bajkite-darko-dimitrov-so-emotivna-fotografija-so-svojot-tatko-slave-po-koncertot-za-negoviot-80-rodenden.html",
-      "image": "https://www.slobodenpecat.mk/wp-content/uploads/2026/08/Darko-Dimitrov-2-300x185.jpg",
-      "date": "Mon, 30 Nov 2026 16:46:23 +0000"
+      "url": "https://time.mk/c/061326ce75/glasot-na-letaj-galebe-povtorno-pred-skopskata-publika-verica-ristevska-se-vraka-na-scenata.html",
+      "image": "https://vobelo.mk/wp-content/uploads/2026/12/vericza-300x298.jpg",
+      "date": "Tue, 01 Dec 2026 19:58:46 +0000"
     }
   ],
   "de": [
+    {
+      "category": "de",
+      "source": "Tarnkappe",
+      "title": "Cyberpunk 2077 war voller Bugs, bei GTA 6 sind es nur Schönheitsfehler?",
+      "description": "GTA 6 kämpft trotz des Milliardenbudgets mit vielen Bugs und schlechter KI-Umsetzung. Spieler berichten von defekten PS5- und Xbox-Konsolen. Der Artikel Cyberpunk 2077 war voller Bugs, bei GTA 6 sind es nur Schönheitsfehler? erschien zuerst auf TARNKAPPE.INFO",
+      "url": "https://tarnkappe.info/kommentar/automatiscgta-6-cyberpunk-2077-bugs-spielepresseher-entwurf-336585.html",
+      "image": "https://cdn.tarnkappe.info/wp-content/uploads/GTA6-cyberpunk-2077-mit-bugs.png",
+      "date": "Tue, 01 Dec 2026 08:17:49 +0000"
+    },
     {
       "category": "de",
       "source": "Tarnkappe",
@@ -443,290 +452,299 @@
       "url": "https://tarnkappe.info/artikel/softwareentwicklung/mornye-spotiflac-mobile-webdav-navidrome-336101.html",
       "image": "https://cdn.tarnkappe.info/wp-content/uploads/Mornye-Artikelbild.png",
       "date": "Thu, 19 Nov 2026 07:55:19 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "GEEKOM Mini-PC Black-Friday-Angebote – Bis zu 50 % Rabatt! Große Ersparnisse bei den Top-Angeboten! (Werbung)",
-      "description": "GEEKOM Black Friday 2026: Bis zu 50 % Rabatt auf Mini-PCs! Entdecke die Angebote für den IT13 Max und A5 Pro mit exklusiven Gutscheincodes. Der Artikel GEEKOM Mini-PC Black-Friday-Angebote – Bis zu 50 % Rabatt! Große Ersparnisse bei den Top-Angeboten! (Werbung) erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/werbung/geekom-mini-pc-black-friday-angebote-bis-zu-50-rabatt-grosse-ersparnisse-bei-den-top-angeboten-werbung-336102.html",
-      "image": "https://cdn.tarnkappe.info/wp-content/uploads/GEEKOM_Black_Friday_2026.jpg",
-      "date": "Wed, 18 Nov 2026 17:15:41 +0000"
     }
   ],
   "eng": [
     {
       "category": "eng",
-      "source": "Lifehacker",
-      "title": "10 Privacy Hacks Every Chrome User Should Know",
-      "description": "Google Chrome is not known for privacy, but you can tweak settings to make it better.",
-      "url": "https://lifehacker.com/tech/10-privacy-hacks-every-chrome-user-should-know?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01M8MQ9M6PCC5GJDBTTPSYBCA2/hero-image.jpg",
-      "date": "Mon, 30 Nov 2026 23:00:00 +0000"
+      "source": "Gizmodo",
+      "title": "Billionaire Warren Buffett Dies at 96",
+      "description": "\"Warren Buffett was one of a kind,\" wrote former Apple CEO Tim Cook.",
+      "url": "https://gizmodo.com/billionaire-warren-buffett-dies-at-96-2000847786",
+      "image": "https://gizmodo.com/app/uploads/2026/12/warren-buffett-1280x865.jpg",
+      "date": "Wed, 02 Dec 2026 01:36:15 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "House Passes Permitting Reform Bill Thanks to 46 Democrat Defectors",
+      "description": "President Trump has signaled that he will sign it with gusto.",
+      "url": "https://gizmodo.com/house-passes-permitting-reform-bill-thanks-to-46-democrat-defectors-2000847781",
+      "image": "https://gizmodo.com/app/uploads/2026/12/oil-well-with-pylons-1280x853.jpg",
+      "date": "Wed, 02 Dec 2026 00:46:25 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Bob Iger Had Thoughts on What Was Wrong With ‘The Avengers’",
+      "description": "In a new book, emails reveal the former Disney CEO had some criticisms of the Marvel film.",
+      "url": "https://gizmodo.com/bob-iger-had-thoughts-on-what-was-wrong-with-the-avengers-2000847672",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Avengers-2012-1280x853.jpg",
+      "date": "Tue, 01 Dec 2026 23:00:07 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Marco Rubio Wants a Probe into Whether Nvidia Chips Got Diverted to China",
+      "description": "Little Marco, big accusation.",
+      "url": "https://gizmodo.com/marco-rubio-wants-a-probe-into-whether-nvidia-chips-got-diverted-to-china-2000847635",
+      "image": "https://gizmodo.com/app/uploads/2025/12/marco-rubio-oct.-14-2025-1280x853.jpg",
+      "date": "Tue, 01 Dec 2026 22:51:16 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Things Are Getting Worse for Another Trump-Linked Crypto Company",
+      "description": "AI Financial's regulatory filings got a lot more detailed right after a reporter started asking questions.",
+      "url": "https://gizmodo.com/things-are-getting-worse-for-another-trump-linked-crypto-company-2000847653",
+      "image": "https://gizmodo.com/app/uploads/2026/01/Trump-Crypto-Gains-1280x853.jpg",
+      "date": "Tue, 01 Dec 2026 22:42:37 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "John Wayne’s Name Will Be Stripped From California Airport",
+      "description": "The actor's racist comments in the 1970s were cited as a main reason for the name change.",
+      "url": "https://gizmodo.com/john-waynes-name-will-be-stripped-from-california-airport-2000847673",
+      "image": "https://gizmodo.com/app/uploads/2026/12/john-wayne-statue-1280x853.jpg",
+      "date": "Tue, 01 Dec 2026 22:30:22 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "The Super El Niño May Have Another Nasty Side Effect: A Deadly Mushroom Bloom in California",
+      "description": "Certain Amanita mushrooms like the death cap are both dangerous and hard to tell apart from edible wild mushrooms.",
+      "url": "https://gizmodo.com/the-super-el-nino-may-have-another-nasty-side-effect-a-deadly-mushroom-bloom-in-california-2000847506",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Death-cap-mushroom-1280x853.jpg",
+      "date": "Tue, 01 Dec 2026 22:15:15 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "OpenAI Struggles to Close Funding Round as Investors Grow Skeptical of AI",
+      "description": "OpenAI is burning through cash and worrying investors, reports claim.",
+      "url": "https://gizmodo.com/openai-struggles-to-close-funding-round-as-investors-grow-skeptical-of-ai-2000847597",
+      "image": "https://gizmodo.com/app/uploads/2026/09/GettyImages-2292626872-1280x853.jpg",
+      "date": "Tue, 01 Dec 2026 22:00:11 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "De-extinction Startup Adds 2 New Puppies to Its ‘Dire Wolf’ Pack",
+      "description": "The company has now birthed a total of five canines that share genetic traits with the extinct dire wolf.",
+      "url": "https://gizmodo.com/de-extinction-startup-adds-2-new-puppies-to-its-dire-wolf-pack-2000847487",
+      "image": "https://gizmodo.com/app/uploads/2026/12/dire-wolf-pups-1280x853.jpg",
+      "date": "Tue, 01 Dec 2026 21:50:19 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Why Michael Caine’s Ebenezer Scrooge Is the Best Ever",
+      "description": "‘The Muppet Christmas Carol’ is special for a lot of reasons—but the human actor at its core is a big reason it’s become a classic.",
+      "url": "https://gizmodo.com/why-michael-caines-ebenezer-scrooge-is-the-best-ever-2000847640",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Scrooge-1280x853.jpg",
+      "date": "Tue, 01 Dec 2026 21:30:22 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Archeologists Discover Life-Size Roman Statue Buried in Ancient City of Perge",
+      "description": "The marble statue dates back approximately 1,800 years.",
+      "url": "https://gizmodo.com/archeologists-discover-life-size-roman-statue-buried-in-ancient-city-of-perge-2000847593",
+      "image": "https://gizmodo.com/app/uploads/2026/12/roman_statue-1280x853.jpeg",
+      "date": "Tue, 01 Dec 2026 21:20:12 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "The US Finally Has a New Uranium Enrichment Plant on the Way—and It Uses Lasers",
+      "description": "The initiative will boost U.S. nuclear fuel supply in a time of growing demand, the NRC said.",
+      "url": "https://gizmodo.com/the-us-finally-has-a-new-uranium-enrichment-plant-on-the-way-and-it-uses-lasers-2000847529",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Paducah-uranium-plant-hexaflouride-cylinders-1280x853.jpg",
+      "date": "Tue, 01 Dec 2026 21:05:55 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Did Jensen Huang Actually Have an Affair With a Suspected Chinese Spy?",
+      "description": "Most media reports discuss it as if it were an established fact, but the Nvidia CEO has carefully hedged his public remarks.",
+      "url": "https://gizmodo.com/did-jensen-huang-actually-have-an-affair-with-a-suspected-chinese-spy-2000847637",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Huang-1280x853.jpg",
+      "date": "Tue, 01 Dec 2026 21:00:46 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "‘Slopaganda’ is Oxford Dictionaries’ 2026 Word of the Year",
+      "description": "We're always saying this.",
+      "url": "https://gizmodo.com/slopaganda-is-oxford-dictionaries-2026-word-of-the-year-2000847536",
+      "image": "https://gizmodo.com/app/uploads/2026/12/GettyImages-1384930584-1280x853.jpg",
+      "date": "Tue, 01 Dec 2026 20:30:07 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Whoop Wants to Count Your Reps for You",
+      "description": "The company's new feature, MotionTrace, uses AI tech to automatically detect and log strength workouts.",
+      "url": "https://gizmodo.com/whoop-strength-training-motiontrace-feature-2000847607",
+      "image": "https://gizmodo.com/app/uploads/2026/12/WHOOP-5-1280x854.jpg",
+      "date": "Tue, 01 Dec 2026 20:20:05 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "‘Star Wars’ Revealed More Details About Ryan Gosling’s Character",
+      "description": "We know a bit more about 'Star Wars: Starfighter' character Kade Auberon, his ship, companion, and more.",
+      "url": "https://gizmodo.com/star-wars-revealed-more-details-about-ryan-goslings-character-2000847551",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Ryan-Gosling-Star-Wars-Starfighter-2-1280x853.jpg",
+      "date": "Tue, 01 Dec 2026 20:15:37 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Missed Cyber Monday? CyberGhost Is Still 88% Off at $1.59 a Month",
+      "description": "28 months of VPN protection for less than a dinner for two.",
+      "url": "https://gizmodo.com/missed-cyber-monday-cyberghost-is-still-88-off-at-1-59-a-month-2000847411",
+      "image": "https://gizmodo.com/app/uploads/2026/10/CyberGhost-VPN-China-1280x853.jpg",
+      "date": "Tue, 01 Dec 2026 20:00:14 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "That’s Not Natalie Harp With President Trump. But Is It AI?",
+      "description": "Photos appearing to show Donald Trump and a woman kissing are circulating on social media.",
+      "url": "https://gizmodo.com/thats-not-natalie-harp-with-president-trump-but-is-it-ai-2000847453",
+      "image": "https://gizmodo.com/app/uploads/2026/12/trump-natalie-harp-1920-1280x853.jpg",
+      "date": "Tue, 01 Dec 2026 19:45:44 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Ancient Structures Beneath Antarctica May Be Guiding Warm Water Toward a Key Glacier",
+      "description": "The continent's geological past could hold clues to its changing environment.",
+      "url": "https://gizmodo.com/ancient-structures-beneath-antarctica-may-be-guiding-warm-water-toward-a-key-glacier-2000847380",
+      "image": "https://gizmodo.com/app/uploads/2026/09/mount-herschel-antarctica-beauty-shot-1280x853.jpg",
+      "date": "Tue, 01 Dec 2026 19:35:38 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Spyware From an Italian Surveillance Firm Sat on Apple’s App Store for Months",
+      "description": "The more powerful Android version had to be sideloaded from phishing sites.",
+      "url": "https://gizmodo.com/spyware-from-an-italian-surveillance-firm-sat-on-apples-app-store-for-months-2000847468",
+      "image": "https://gizmodo.com/app/uploads/2025/04/red-iphone-14-1280x853.jpg",
+      "date": "Tue, 01 Dec 2026 19:15:01 +0000"
     },
     {
       "category": "eng",
       "source": "Lifehacker",
-      "title": "10 Privacy Hacks Every Firefox User Should Know",
-      "description": "Firefox is a top browser when it comes to privacy, but there are still settings and features you can tweak to make it better.",
-      "url": "https://lifehacker.com/tech/10-privacy-hacks-every-firefox-user-should-know?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01M883ACR5Z2T31X7P7GD67D04/hero-image.jpg",
-      "date": "Mon, 30 Nov 2026 22:30:00 +0000"
+      "title": "Seven Things That Surprised Me About Apple's New Health App",
+      "description": "Here's when we'll get the new Health app, and what's actually in the Longevity tab.",
+      "url": "https://lifehacker.com/health/things-that-surprised-me-about-apples-new-health-app?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01M2R2DHXQB19Y97Y9T8Z8CTXG/hero-image.jpg",
+      "date": "Tue, 01 Dec 2026 22:30:48 +0000"
     },
     {
       "category": "eng",
       "source": "Lifehacker",
-      "title": "This Reolink Video Doorbell Is 40% Off for Cyber Monday",
-      "description": "Many other Reolink subscription-free cameras, floodlight cameras, and video doorbell cameras are also discounted.",
-      "url": "https://lifehacker.com/ad/tech/reolink-video-doorbell-deal-cyber-monday-2026?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01M8Q8FHTZ0WW16C6FS7N22F7D/hero-image.jpg",
-      "date": "Mon, 30 Nov 2026 22:20:45 +0000"
+      "title": "These M5 MacBook Air Laptops Are Still up to $400 Off After Cyber Monday",
+      "description": "These Cyber Monday deals are still live.",
+      "url": "https://lifehacker.com/tech/last-chance-m5-macbook-air-sales-cyber-monday-2026?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01KNHXW090TGXDQ96AQW67PM69/hero-image.jpg",
+      "date": "Tue, 01 Dec 2026 22:27:27 +0000"
     },
     {
       "category": "eng",
       "source": "Lifehacker",
-      "title": "The Sonos Beam Gen 2 Soundbar Is $160 Off for Cyber Monday",
-      "description": "This compact Dolby Atmos soundbar is down to $339 and delivers immersive home-theater sound.",
-      "url": "https://lifehacker.com/tech/sonos-beam-gen-2-soundbar-sale-cyber-monday-2026?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01M8Q0S36MHSAQKVBSX31S2ECG/hero-image.jpg",
-      "date": "Mon, 30 Nov 2026 21:30:00 +0000"
+      "title": "The Best Last-Minute Tech Deals From Amazon’s Cyber Monday Sale",
+      "description": "These Cyber Monday deals on headphones, TVs, laptops, and more are still active.",
+      "url": "https://lifehacker.com/tech/last-chance-best-amazon-tech-cyber-monday-2026-sale?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01M7K7D4ERVWD2SSDT2FDF9B6V/hero-image.png",
+      "date": "Tue, 01 Dec 2026 22:00:39 +0000"
     },
     {
       "category": "eng",
       "source": "Lifehacker",
-      "title": "My Favorite Bone-Conduction Headphones Are $55 Off for Cyber Monday",
-      "description": "The Shokz OpenRun Pro 2 are the best bone-conduction headphones on sale for Cyber Monday.",
-      "url": "https://lifehacker.com/tech/shokz-openrun-bch-headphones-sale-cyber-monday-2026?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01JQ7AWR9W2E0VSB4T4WZA406X/hero-image.png",
-      "date": "Mon, 30 Nov 2026 21:00:00 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "Apple Just Launched the First New Product (RED) Devices in Years",
-      "description": "The company has revived the branding ahead of World AIDS Day.",
-      "url": "https://lifehacker.com/tech/apple-just-launched-these-new-red-devices?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01M8Q1CTH93HKSF03YB00Y92G6/hero-image.png",
-      "date": "Mon, 30 Nov 2026 20:30:00 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "This Kindle Colorsoft Is Over 40% Off During Cyber Monday",
-      "description": "Amazon's first color e-reader is waterproof, and this version comes with no ads.",
-      "url": "https://lifehacker.com/tech/kindle-colorsoft-amazon-cyber-monday-2026?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01JSHGRYKSYYSJ4010QWY5S396/hero-image.jpg",
-      "date": "Mon, 30 Nov 2026 20:00:00 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "Get a Head Start on the New Year With the Best Smartwatches and Fitness Trackers on Sale for Cyber Monday",
-      "description": "Watches and trackers from Apple, Oura, and Garmin are up to $200 off for Cyber Monday.",
-      "url": "https://lifehacker.com/health/best-smartwatch-fitness-trackers-cyber-monday-2026?utm_medium=RSS",
+      "title": "These Are the Best Smartwatches and Fitness Trackers Still on Sale After Cyber Monday",
+      "description": "Watches and trackers from Apple, Oura, and Garmin are still up to $200 off after Cyber Monday.",
+      "url": "https://lifehacker.com/health/last-chance-smartwatch-fitness-trackers-cyber-monday-2026?utm_medium=RSS",
       "image": "https://lifehacker.com/imagery/articles/01M7MZEVP80B0E84B5TRZD5CN9/hero-image.jpg",
-      "date": "Mon, 30 Nov 2026 19:30:00 +0000"
+      "date": "Tue, 01 Dec 2026 20:00:00 +0000"
     },
     {
       "category": "eng",
       "source": "Lifehacker",
-      "title": "10 Menu Bar Hacks Every Mac User Should Know",
-      "description": "Use these hacks to declutter and organize your menu bar.",
-      "url": "https://lifehacker.com/tech/10-menu-bar-hacks-every-mac-user-should-know?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01M8PNRY251CFRHHNTGCKEYWDX/hero-image.jpg",
-      "date": "Mon, 30 Nov 2026 18:30:00 +0000"
+      "title": "Amazon Prime Members Can Get Two Free E-Books in December",
+      "description": "Choose from a list of titles hand-picked by Amazon editors.",
+      "url": "https://lifehacker.com/free-kindle-books-december-2026?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01HN0ZP8S1KSR9CY579D4F5JF6/hero-image.png",
+      "date": "Tue, 01 Dec 2026 19:00:00 +0000"
     },
     {
       "category": "eng",
       "source": "Lifehacker",
-      "title": "10 Shows Like 'All Her Fault' You Should Watch Next",
-      "description": "More juicy mysteries filled with dark family secrets.",
-      "url": "https://lifehacker.com/entertainment/best-shows-like-all-her-fault?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01M8PH6Y3H47N2FP7AASCPR51J/hero-image.jpg",
-      "date": "Mon, 30 Nov 2026 18:00:00 +0000"
+      "title": "The Best DeWalt Tools Still on Sale for up to 60% Off After Cyber Monday",
+      "description": "Knock out your holiday DIY projects for less with these Cyber Monday DeWalt tool sales.",
+      "url": "https://lifehacker.com/home/last-chance-best-dewalt-tools-cyber-monday-2026-sale?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01M7S82VGRB1BY00YBMBJWRQZS/hero-image.png",
+      "date": "Tue, 01 Dec 2026 18:51:44 +0000"
     },
     {
       "category": "eng",
       "source": "Lifehacker",
-      "title": "Microsoft Is Killing 'To Do,' so Try These Five Alternatives",
-      "description": "Microsoft To Do is going away, but there are plenty of great alternatives out there.",
-      "url": "https://lifehacker.com/tech/microsoft-is-killing-to-do-so-try-these-five-alternatives?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01M8PHJ8R6MYB949HMVYDQ071B/hero-image.jpg",
-      "date": "Mon, 30 Nov 2026 17:30:00 +0000"
+      "title": "The Best Tools Still on Sale at Home Depot for up to 57% Off After Cyber Monday",
+      "description": "Take advantage of Cyber Monday for your DIY projects and holiday home improvement gifts.",
+      "url": "https://lifehacker.com/home/last-chance-best-home-depot-tools-cyber-monday-2026-sale?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01M7VR5Q7DY7FEJ13S271Z5YRA/hero-image.png",
+      "date": "Tue, 01 Dec 2026 18:49:44 +0000"
     },
     {
       "category": "eng",
       "source": "Lifehacker",
-      "title": "These XGIMI Projectors Are up to 40% Off for Cyber Monday",
-      "description": "Cyber Monday is a great opportunity to get an XGIMI projector starting at just $179.",
-      "url": "https://lifehacker.com/ad/tech/xgimi-projectors-cyber-monday-2026-sale?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01M7NT3REAXAWWZPK5TGGB6VM5/hero-image.png",
-      "date": "Mon, 30 Nov 2026 17:18:25 +0000"
+      "title": "You Can Save up to 50% on Milwaukee Tools While These Cyber Monday Deals Are Still Active",
+      "description": "These Cyber Monday deals on Milwaukee tools can help you get your holiday DIY projects done under budget.",
+      "url": "https://lifehacker.com/home/last-chance-best-milwaukee-tools-cyber-monday-2026-sale?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01M7PMMFK64DV66CTV0QJPMEC3/hero-image.png",
+      "date": "Tue, 01 Dec 2026 18:45:31 +0000"
     },
     {
       "category": "eng",
       "source": "Lifehacker",
-      "title": "Our Shopping Editor’s Favorite Travel Headphones From JBL Are 71% Off for Cyber Monday",
-      "description": "These headphones come with a touchscreen transmitter that lets you listen to seatback movies wirelessly.",
-      "url": "https://lifehacker.com/tech/jbl-tour-one-m3-travel-headphones-cyber-monday-2026?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01M8PKRNFHS6C63SHCMRWEZJTB/hero-image.jpg",
-      "date": "Mon, 30 Nov 2026 16:45:00 +0000"
+      "title": "The Best Tech Deals Still Active From Walmart’s Cyber Monday Sale",
+      "description": "Walmart's Cyber Monday sale is still live, with Apple Watches, Beats headphones, soundbars, and more at their lowest prices.",
+      "url": "https://lifehacker.com/tech/last-chance-best-tech-walmart-cyber-monday-2026-sale?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01M790WEPWDJMMY4B6RV1WJYMZ/hero-image.png",
+      "date": "Tue, 01 Dec 2026 18:42:52 +0000"
     },
     {
       "category": "eng",
       "source": "Lifehacker",
-      "title": "Bluesky Is Down",
-      "description": "If Bluesky isn't working for you, you aren't alone.",
-      "url": "https://lifehacker.com/tech/bluesky-is-down-november-2026?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01M8PMWP006PZNPFNA5QM0H4E0/hero-image.jpg",
-      "date": "Mon, 30 Nov 2026 16:37:18 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "Now Is the Best Time to Buy a New Ring Camera, With Prices at 60% Off for Cyber Monday",
-      "description": "You can monitor your front door for under $65 with these Ring cameras.",
-      "url": "https://lifehacker.com/tech/ring-camera-doorbell-cyber-monday-2026-sale?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01M6S0P1ZXJWK84PEED8K51MPX/hero-image.jpg",
-      "date": "Mon, 30 Nov 2026 16:21:27 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "This 65-Inch Samsung OLED TV Is Almost 60% Off for Cyber Monday",
-      "description": "OLED TVs aren't normally priced under $1,000, especially newer models like this one.",
-      "url": "https://lifehacker.com/tech/samsung-65-inch-oled-tv-cyber-monday-2026-sale?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01KHXZZ9797TYDZS36PXWY6QZE/hero-image.jpg",
-      "date": "Mon, 30 Nov 2026 16:18:56 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "These Awesome Hisense TVs Are on Sale for 50% Off for Cyber Monday, Plus Free Delivery",
-      "description": "Cyber Monday sales bring these Hisense TVs to their lowest prices.",
-      "url": "https://lifehacker.com/tech/hisense-mini-led-tv-cyber-monday-2026-sale?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01M31N3509EVEVQWV1B94QC45W/hero-image.jpg",
-      "date": "Mon, 30 Nov 2026 16:15:34 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "These Adjustable Dumbbells Are a Lifehacker 'Gift of the Year' Winner, and They're $60 Off for Cyber Monday",
-      "description": "There's still time to save on this fan favorite home gym solution.",
-      "url": "https://lifehacker.com/health/powerblock-adjustable-dumbbells-cyber-monday-deal-2026?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01M7TAFAFY6YTGMYJ5CY2YDTEY/hero-image.jpg",
-      "date": "Mon, 30 Nov 2026 16:15:00 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "These Are Lifehacker's First-Ever 'Gift of the Year' Award Winners",
-      "description": "We've got picks for the best smartphone, e-reader, fitness tracker, and more for Lifehacker's inaugural Gift of the Year awards.",
-      "url": "https://lifehacker.com/tech/lifehacker-award-winners-gift-of-the-year-2026?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01M4ZZYMWR84B7MQBXNW0TWEDN/hero-image.jpg",
-      "date": "Mon, 30 Nov 2026 16:15:00 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "The Apple Watch Series 11 Is $100 Off at Walmart for Cyber Monday",
-      "description": "Cyber Monday brings the Apple Watch Series 11 down to a near-record-low price.",
-      "url": "https://lifehacker.com/tech/apple-watch-series-11-walmart-cyber-monday-2026-sale?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01M7B1VBCH8CH6SV82RG81WK12/hero-image.jpg",
-      "date": "Mon, 30 Nov 2026 16:13:13 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "PCWorld",
-      "title": "Best Cyber Monday VPN deals: Save big on a privacy essential",
-      "description": "Cyber Monday is here and the discounts are flying — and these discounts from VPN providers look to be among the best ever. What’s more, you can make your purchase now and rest assured you’re getting the best price. Most VPN services start their discounts early and run the same deals through the entirety of the holiday season. We’re seeing some great discounts on our Editors’ Choice picks, including NordVPN, Proton VPN, Surfshark, and more. We’ll continue to track down and highlight the best VPN ",
-      "url": "https://www.pcworld.com/article/2519967/best-cyber-monday-vpn-deals-2026.html",
-      "image": "https://www.pcworld.com/wp-content/uploads/2026/11/2519967-0-15274500-1794873148-vpn-hub.jpg?quality=50&strip=all",
-      "date": "Mon, 30 Nov 2026 21:11:57 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "PCWorld",
-      "title": "Best Cyber Monday mini PC deals: Save big on tiny computers",
-      "description": "We blinked and Cyber Monday deals have already kicked off! We’ve been scouring the web for the most impressive mini PC discounts around. We love a good mini PC because they take up so little space (sometimes you can even mount it to the back of a monitor), they’re powerful, and they’re quite affordable for the performance, especially in this cursed year for PC hardware. Plus, you can typically upgrade a mini PC’s RAM and storage if you ever outgrow it. But finding the right deals can be tricky a",
-      "url": "https://www.pcworld.com/article/2971789/best-cyber-monday-mini-pc-deals-2026.html",
-      "image": "https://www.pcworld.com/wp-content/uploads/2026/11/2971789-0-95552800-1794929209-Beelink-EQR6-mini-PC-promo-on-background.jpg?quality=50&strip=all",
-      "date": "Mon, 30 Nov 2026 21:04:50 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "PCWorld",
-      "title": "Never climb a ladder again—Govee’s permanent outdoor lights are $100 off",
-      "description": "Govee Permanent Oudoor Lights 2 View Deal Look, your neighbors are already setting up their lights, and you’re lagging behind–how about you get to it? With the Govee Permanent Outdoor Lights 2, you’re not only ready for this holiday season, but you’re also getting ahead with next year’s season. Instead of spending $280 on this 100ft string, you’re getting it for $180 this Cyber Monday–the lowest price we’ve seen so far. The best part about them is that you’ve only got to set them up once (no mor",
-      "url": "https://www.pcworld.com/article/3302130/never-climb-a-ladder-again-govees-permanent-outdoor-lights-are-100-off.html",
-      "image": "https://www.pcworld.com/wp-content/uploads/2026/09/3229296-0-39731300-1788883786-Govee-Outdoor-Permanent-Lights-2.jpg?quality=50&strip=all",
-      "date": "Mon, 30 Nov 2026 19:49:45 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "PCWorld",
-      "title": "Norton 360 Deluxe, our favorite antivirus, is a hefty 86% off during Cyber Monday",
-      "description": "Windows Security provides antivirus protection, but it doesn’t always explain itself as well as independent security suites. It also isn’t as comprehensive as some AV apps, as it lacks useful tools like a full password manager and VPN. If you’d prefer an upgrade, now’s the time to do it: During Cyber Monday, you can score a $12 deal on a 1-year subscription for Norton 360 Deluxe on Newegg. The crazy part: This discount undercuts Norton’s own Cyber Monday offer on their site—by more than half. Of",
-      "url": "https://www.pcworld.com/article/3302250/sweet-norton-360-deluxe-is-a-hefty-86-off-during-cyber-monday.html",
-      "image": "https://www.pcworld.com/wp-content/uploads/2026/11/3302250-0-73914100-1796066206-7_ec59b8.png",
-      "date": "Mon, 30 Nov 2026 19:16:39 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "PCWorld",
-      "title": "I hate the Cyber Monday Chromebook deals, except this $246 one",
-      "description": "For whatever reason, most of the Chromebook deals I’m seeing for Cyber Monday stink: They’re about $75 to even $100 more than I’d want to pay. The exception, thankfully, is a one-day-only sale at Amazon, offering a Lenovo midrange Chromebook for $245.99. This is the best deal I’m seeing on a Chromebook you’ll want for Cyber Monday: the Lenovo Chromebook m14, on sale for $245.99 ($44 off at Amazon). Amazon has it for the lowest price all year, dating back to its launch this past spring. When I co",
-      "url": "https://www.pcworld.com/article/3302198/i-hate-the-cyber-monday-chromebook-deals-except-this-246-one.html",
-      "image": "https://www.pcworld.com/wp-content/uploads/2026/11/3302198-0-25832700-1796066207-Lenovo-Chromebook-m14.png",
-      "date": "Mon, 30 Nov 2026 19:16:36 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "PCWorld",
-      "title": "Best Cyber Monday Thunderbolt dock deals: Your laptop deserves more ports",
-      "description": "Cyber Monday deals on Thunderbolt docks and USB-C laptop docking stations are here! I’ve been writing about, reviewing, and publishing deals on Thunderbolt docks for years. I love them! They’re fantastic additions to your desktop. I will say that dock deals can be harder to find now, as inflation has pushed some prices higher. Still, there are still solid discounts to be had — and, interestingly, some of them are from the vendors’ own sites, themselves. I’ve listed the best deals I’ve found on m",
-      "url": "https://www.pcworld.com/article/2133475/best-cyber-monday-thunderbolt-dock-deals-2026.html",
-      "image": "https://www.pcworld.com/wp-content/uploads/2026/11/2133475-0-92622700-1794921623-Belkin-Thunderbolt-4-Hub-Connect.jpg?quality=50&strip=all",
-      "date": "Mon, 30 Nov 2026 18:15:08 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "PCWorld",
-      "title": "Best Cyber Monday Chromebook deals: Real bargains are rare, but we found them",
-      "description": "Cyber Monday deals have arrived! I’ve collected the best deals on Chromebooks for years, and I’m here once again to dig out the best Chromebook deals for Cyber Monday and the days afterward. I’m going to warn you, though — this job is harder than ever. You’re probably aware of how laptop prices have skyrocketed because of the shortages of memory and storage, and unfortunately those trends are affecting Chromebooks as well. There are deals, but they’re tougher to find, especially on Cyber Monday.",
-      "url": "https://www.pcworld.com/article/1377179/best-cyber-monday-chromebook-deals-2026.html",
-      "image": "https://www.pcworld.com/wp-content/uploads/2026/11/1377179-0-71975700-1794921596-Chromebook-deals-pcworld.png",
-      "date": "Mon, 30 Nov 2026 18:11:25 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "PCWorld",
-      "title": "This 240Hz OLED gaming monitor for $280 is a ludicrously good Cyber Monday deal",
-      "description": "Cyber Monday Deal Innocn 27-inch OLED monitor — $280 SEE DEAL As someone who’s had to document a year straight of the consumer PC market’s descent into unaffordable malaise, monitors are a rare bright spot. Take this Innocn deal, for example: At $279.99 on Amazon, this 27-inch, QD-OLED monitor is well below even the cheapest price from a major brand, and that was already falling. This is a $70 discount on the retail price. If you’ve been waiting to buy, now’s the time. With a 27-inch 2560×1440 p",
-      "url": "https://www.pcworld.com/article/3291017/this-240hz-oled-gaming-monitor-for-280-is-a-ludicrously-good-cyber-monday-deal.html",
-      "image": "https://www.pcworld.com/wp-content/uploads/2026/11/3291017-0-75797100-1795108318-image_3d1986.png",
-      "date": "Mon, 30 Nov 2026 17:17:45 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "PCWorld",
-      "title": "7 Cyber Monday streaming deals to avoid (and the better deals I’d grab instead)",
-      "description": "Cyber Monday can be the best time of the year to stock up on streaming services, but it’s also an opportunity to waste money. I track streaming deals pretty closely throughout the year. In many cases, the streaming deals available you get on Cyber Monday aren’t available any other time of year, and can last you until next November. But as with so many other Cyber Monday deals, you also have to be mindful of traps. Some streaming deals are no better (or even worse) than what you can get year-roun",
-      "url": "https://www.pcworld.com/article/3297437/7-cyber-monday-streaming-deals-to-avoid-and-the-better-deals-id-grab-instead.html",
-      "image": "https://www.pcworld.com/wp-content/uploads/2025/11/thcordcuttingphotos-2-2.jpg?quality=50&strip=all",
-      "date": "Mon, 30 Nov 2026 16:35:35 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "PCWorld",
-      "title": "This Acer Copilot+ laptop lasted 17 hours in our tests—and it’s $200 off",
-      "description": "Get the Acer Aspire 14 AI at Amazon View Deal Cyber Monday is here, but like the green flash that precedes a sunset, it’ll be gone as quickly as it came. So if you’ve been looking around for a golden deal in a sea of duds, I’ve got you covered. The Acer Aspire 14 AI is down to $649.99 ($200 off) right now at Amazon, and it lasts days and days and days on battery. The Acer Aspire 14 AI is a midrange laptop, and it’s got a little more oomph than budget machines. It’s also very well-rounded, but we",
-      "url": "https://www.pcworld.com/article/3302016/this-acer-copilot-laptop-lasted-17-hours-in-our-tests-and-its-200-off.html",
-      "image": "https://www.pcworld.com/wp-content/uploads/2026/11/3302016-0-78060600-1796056256-Untitled-Design-35-3.jpg?quality=50&strip=all",
-      "date": "Mon, 30 Nov 2026 16:30:49 +0000"
+      "title": "The Best Tech Deals Still Active From Costco's Cyber Monday Sale",
+      "description": "Cyber Monday is over, but sales are still active on some exclusive tech products.",
+      "url": "https://lifehacker.com/tech/last-chance-best-tech-deals-costco-cyber-monday-2026-sale?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01M7RAXMFEK2DRRKKE38XYM503/hero-image.png",
+      "date": "Tue, 01 Dec 2026 18:38:45 +0000"
     }
   ],
   "starwars": [
+    {
+      "category": "starwars",
+      "source": "Star Wars News Net",
+      "title": "‘Star Wars: Ahsoka’ Season 2 Inside Look Promises a Reflective Journey For Anakin’s Padawan",
+      "description": "The second season of the Disney Plus series Star Wars: Ahsoka has received an in-depth special look ahead of its The post ‘Star Wars: Ahsoka’ Season 2 Inside Look Promises a Reflective Journey For Anakin’s Padawan appeared first on Star Wars News Net .",
+      "url": "https://www.starwarsnewsnet.com/2026/12/star-wars-ahsoka-season-2-inside-look-promises-a-reflective-journey-for-anakins-padawan.html",
+      "image": "https://www.starwarsnewsnet.com/wp-content/uploads/2026/12/Star-Wars-Ahsoka-Season-2-Behind-The-Scenes-1024x683.png",
+      "date": "Tue, 01 Dec 2026 16:57:51 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Star Wars News Net",
+      "title": "‘Star Wars Eclipse’ Studio Quantic Dream Has Laid Off Long-Time Staff Amidst Strikes",
+      "description": "After previous reports of development troubles and previously-issued statements of denial from the studio, Star Wars Eclipse developer Quantic Dream The post ‘Star Wars Eclipse’ Studio Quantic Dream Has Laid Off Long-Time Staff Amidst Strikes appeared first on Star Wars News Net .",
+      "url": "https://www.starwarsnewsnet.com/2026/12/star-wars-eclipse-studio-quantic-dream-has-laid-off-long-time-staff-amidst-strikes.html",
+      "image": "https://www.starwarsnewsnet.com/wp-content/uploads/2021/12/ECLIPSE-YODA-STANDS-IN-AN-EMPTY-JEDI-COUNCIL-ROOM-LOOKING-OUT-THE-WINDOW.jpeg",
+      "date": "Tue, 01 Dec 2026 14:00:19 +0000"
+    },
     {
       "category": "starwars",
       "source": "Star Wars News Net",
@@ -792,21 +810,21 @@
     },
     {
       "category": "starwars",
-      "source": "Star Wars News Net",
-      "title": "Bryce Dallas Howard, Alan Tudyk, Ming-Na Wen, and More Coming To ‘Star Wars’ Celebration 2027",
-      "description": "The guest list for Star Wars Celebration 2027 just keeps growing. After previously adding animation stars from Rebels to the roster, The post Bryce Dallas Howard, Alan Tudyk, Ming-Na Wen, and More Coming To ‘Star Wars’ Celebration 2027 appeared first on Star Wars News Net .",
-      "url": "https://www.starwarsnewsnet.com/2026/11/bryce-dallas-howard-alan-tudyk-ming-na-wen-and-more-coming-to-star-wars-celebration-2027.html",
-      "image": "https://www.starwarsnewsnet.com/wp-content/uploads/2026/11/star-wars-celebration-la-2027-celebrity-guests.jpeg",
-      "date": "Fri, 27 Nov 2026 13:45:34 +0000"
+      "source": "Star Wars Union",
+      "title": "Neue Bilder und Infos zu Ahsoka Season 2",
+      "description": "Ein Onlinemagazin bietet frische Einblicke in die kommende Staffel und da gibt es neben neuen visuellen Eindrücken auch ein paar Interviewaussagen der Beteiligten",
+      "url": "https://starwars-union.de/neue-bilder-und-infos-zu-ahsoka-season-2/",
+      "image": "https://swuimagestorage.s3.eu-central-1.amazonaws.com/2024/09/20230712-ahsoka-s1-trailer-2-199-bg.jpg",
+      "date": "Tue, 01 Dec 2026 19:00:11 +0000"
     },
     {
       "category": "starwars",
-      "source": "Star Wars News Net",
-      "title": "‘Ahsoka’ Season One Junior Novelization by S.T. Bende Announced, Cover Revealed",
-      "description": "With the second season growing ever close, a junior novelization of the first season of Ahsoka has been announced for The post ‘Ahsoka’ Season One Junior Novelization by S.T. Bende Announced, Cover Revealed appeared first on Star Wars News Net .",
-      "url": "https://www.starwarsnewsnet.com/2026/11/ahsoka-season-one-junior-novelization-announced-cover-revealed.html",
-      "image": "https://www.starwarsnewsnet.com/wp-content/uploads/2026/11/Screenshot-2026-11-25-145625-e1795640223235.png",
-      "date": "Fri, 27 Nov 2026 13:40:52 +0000"
+      "source": "Star Wars Union",
+      "title": "Shawn Levy verspricht allerlei Neues in Star Wars: Starfighter",
+      "description": "Gegenüber der Vanity Fair verrät er zwar insgesamt wenig, gibt aber Einblicke in seine Arbeitsweise und die Vorzüge seines Hauptdarstellers.",
+      "url": "https://starwars-union.de/shawn-levy-verspricht-allerlei-neues-in-star-wars-starfighter/",
+      "image": "https://swuimagestorage.s3.eu-central-1.amazonaws.com/2025/04/star-wars-starfighter.jpg",
+      "date": "Tue, 01 Dec 2026 16:32:00 +0000"
     },
     {
       "category": "starwars",
@@ -882,123 +900,114 @@
     },
     {
       "category": "starwars",
-      "source": "Star Wars Union",
-      "title": "Grammy-Nominierungen an zweifacher Front für Star Wars",
-      "description": "Sowohl im Bereich Film als auch Videospiel dürfen sich zwei uns wohlbekannte Komponisten über eine entsprechende Nominierung freuen.",
-      "url": "https://starwars-union.de/grammy-nominierungen-an-zweifacher-front-fuer-star-wars/",
-      "image": "https://swuimagestorage.s3.eu-central-1.amazonaws.com/2026/11/Grammy-Nominierungen-2026-web.jpg",
-      "date": "Tue, 17 Nov 2026 15:39:40 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Star Wars Union",
-      "title": "Zeitreise 1997: Es reicht allmählich",
-      "description": "Vor dem 50. Geburtstag der Saga und anlässlich der ersten Informationen über die geplanten Jubiläumsevents, blicken wir ins Jahr 1997 zurück, als die Special Edition zum 20. Geburtstag nicht universell für Begeisterung sorgte, sondern im Fall eines Kritikers eher mit kulturpessimistischer Resignation betrachtet wurde.",
-      "url": "https://starwars-union.de/zeitreise-1997-es-reicht-allmaehlich/",
-      "image": "https://swuimagestorage.s3.eu-central-1.amazonaws.com/2026/11/Die-grossen-Drei.jpg",
-      "date": "Mon, 16 Nov 2026 12:45:12 +0000"
+      "source": "Jedi News",
+      "title": "LEGO CITY and Marvel Advent Calendars 2026 – Day 1",
+      "description": "We open the first doors of the LEGO CITY (60510) and LEGO Marvel Advent (76340) Calendars for 2026. The post LEGO CITY and Marvel Advent Calendars 2026 – Day 1 appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/collecting/articles/lego-city-and-marvel-advent-calendars-2026-day-1/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2026/11/LEGO-CITY-Marvel-Advent-DAY-1-26-300x201.jpg",
+      "date": "Tue, 01 Dec 2026 14:00:48 +0000"
     },
     {
       "category": "starwars",
       "source": "Jedi News",
-      "title": "Star Wars: Starfighter | Teaser Trailer | In Theaters May 28th, 2027",
-      "description": "Ryan Gosling is Kade Auberon. Experience Star Wars: Starfighter, only in theaters May 28th, 2027. The post Star Wars: Starfighter | Teaser Trailer | In Theaters May 28th, 2027 appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/film-music-tv/articles/star-wars-starfighter-teaser-trailer-in-theaters-may-28th-2027/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/11/maxresdefault-48-300x169.jpg",
-      "date": "Mon, 30 Nov 2026 17:01:56 +0000"
+      "title": "LEGO Icons Dune: Shai-Hulud – Sandworm of Arrakis Set Revealed",
+      "description": "Create a dramatic diorama of a Shai-Hulud, sandworm of Arrakis, exploding through the sand with the LEGO Icons Dune: Shai-Hulud - Sandworm of Arrakis set (11392), available from January 1st, 2027. The post LEGO Icons Dune: Shai-Hulud – Sandworm of Arrakis Set Revealed appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/lego/articles/lego-icons-dune-shai-hulud-sandworm-of-arrakis-set-revealed/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/LEGO-Dune-11392-Featured-Nov26-300x201.jpg",
+      "date": "Tue, 01 Dec 2026 14:00:45 +0000"
     },
     {
       "category": "starwars",
       "source": "Jedi News",
-      "title": "IndyCast Episode 373",
-      "description": "Join the whip-cracking crew for the latest adventure-filled episode of The IndyCast! The post IndyCast Episode 373 appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/podcasts/articles/indycast-episode-373/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2017/02/indy-cast-300x201.jpg",
-      "date": "Mon, 30 Nov 2026 07:33:10 +0000"
+      "title": "Shawn Levy and Ryan Gosling Talk Star Wars: Starfighter",
+      "description": "In an exclusive interview with Vanity Fair, which includes behind the scenes images from Star Wars: Starfighter, director Shawn Levy and star Ryan Gosling talk about the film's development and what they set out to achieve. The post Shawn Levy and Ryan Gosling Talk Star Wars: Starfighter appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/film-music-tv/articles/shawn-levy-and-ryan-gosling-talk-star-wars-starfighter/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2026/11/star-wars-starfighter-teaser-trailer-still-05-Nov26-300x201.jpg",
+      "date": "Tue, 01 Dec 2026 12:34:02 +0000"
     },
     {
       "category": "starwars",
       "source": "Jedi News",
-      "title": "This Weeks Publications – 30th November 2026",
-      "description": "Welcome to week 48 of 2026 and our list detailing what new publications to expect from a galaxy far, far away. The post This Weeks Publications – 30th November 2026 appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/literature/articles/this-weeks-publications-30th-november-2026/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/11/TFoKR5-FI-300x201.jpg",
-      "date": "Mon, 30 Nov 2026 05:01:34 +0000"
+      "title": "LEGO Disney Princess and Friends Advent Calendars 2026 – Day 1",
+      "description": "We open the first doors of the LEGO Disney Princess (43298) and LEGO Friends (42698) Advent Calendars for 2026. The post LEGO Disney Princess and Friends Advent Calendars 2026 – Day 1 appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/collecting/articles/lego-disney-princess-and-friends-advent-calendars-2026-day-1/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2026/11/LEGO-Disney-Friends-Advent-DAY-1-26-300x201.jpg",
+      "date": "Tue, 01 Dec 2026 12:00:22 +0000"
     },
     {
       "category": "starwars",
       "source": "Jedi News",
-      "title": "Star Wars: The Clone Wars Full Episode MARATHON | First 3 Eps From Season 1! | ‪Star Wars Kids‬",
-      "description": "The Jedi heroes Yoda, Anakin, Obi-Wan, and newcomer Ahsoka fight against the evil Separatists led by Count Dooku, the assassin Asajj Ventress, and the mechanical General Grievous. Stream Star Wars: The Clone Wars on Disney+. The post Star Wars: The Clone Wars Full Episode MARATHON | First 3 Eps From Season 1! | ‪Star Wars Kids‬ appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/film-music-tv/articles/star-wars-the-clone-wars-full-episode-marathon-first-3-eps-from-season-1-star-wars-kids/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/11/maxresdefault-47-300x169.jpg",
-      "date": "Mon, 30 Nov 2026 00:30:32 +0000"
+      "title": "Podcast Stardust #1,113: The Clone Wars – “Slaves of the Republic” 0412",
+      "description": "First-generation Star Wars fans, Dennis Keithly and Jay Krebs, host episode 1,113 of Podcast Stardust. The post Podcast Stardust #1,113: The Clone Wars – “Slaves of the Republic” 0412 appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/podcasts/articles/podcast-stardust-1113-the-clone-wars-slaves-of-the-republic-0412/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2020/05/Podcast-Stardust-300x201.jpg",
+      "date": "Tue, 01 Dec 2026 11:13:07 +0000"
     },
     {
       "category": "starwars",
       "source": "Jedi News",
-      "title": "Kevin Smith Rewrote Star Wars Marvel Crossover Based On Fan Comments",
-      "description": "Based on fans comments to David Marquez’s artwork, which depicted Daredevil in the background behind Ben Kenobi, Kevin Smith rewrote the sixth and final part of the Star Wars Marvel Crossover to have Daredevil face off against Darth Vader. The post Kevin Smith Rewrote Star Wars Marvel Crossover Based On Fan Comments appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/literature/articles/kevin-smith-rewrote-star-wars-marvel-crossover-based-on-fan-comments/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/11/Star-Wars-Marvel-Hope-Assembles-Daredevil-Nov26-300x201.jpg",
-      "date": "Sun, 29 Nov 2026 17:48:37 +0000"
+      "title": "New LEGO Cutelings Theme Launches on January 1st, 2027",
+      "description": "The new LEGO Cutelings theme of pretend play animal companions launches on January 1st, 2027 and is likely to be very popular with girls and boys alike. The post New LEGO Cutelings Theme Launches on January 1st, 2027 appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/lego/articles/new-lego-cutelings-theme-launches-on-january-1st-2027/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/LEGO-Cutelings-Featured-Nov26-300x201.jpg",
+      "date": "Tue, 01 Dec 2026 09:00:08 +0000"
     },
     {
       "category": "starwars",
       "source": "Jedi News",
-      "title": "Bounty of Star Wars Guests Attending Tokyo Comic Con 2026",
-      "description": "Tokyo Comic Con takes place between December 11th and December 13th, 2026, at Makuhari Messe with Star Wars guests attending including Giancarlo Esposito, Mads Mikkelsen, Daniel Logan, Ewan McGregor and Mary Elizabeth Winstead. The post Bounty of Star Wars Guests Attending Tokyo Comic Con 2026 appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/events/articles/bounty-of-star-wars-guests-attending-tokyo-comic-con-2026/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/11/Tokyo-Comic-Con-Nov26-300x201.jpg",
-      "date": "Sun, 29 Nov 2026 17:17:39 +0000"
+      "title": "Next Five Guests Announced for Rebel Scum Con IV, July 9th – 11th, 2027",
+      "description": "The next five guests for Rebel Scum Con IV are Steve Blum (Zeb), Tim Donaldson (Jawa), Robin Atkin Downes (Cham Syndulla), Vanessa Marshall (Hera Syndulla/Rook Kast), Rory McCann (Baylan Skoll) taking place between July 9th and 11th, 2027 in Las Colinasis, Texas. The post Next Five Guests Announced for Rebel Scum Con IV, July 9th – 11th, 2027 appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/events/articles/next-five-guests-announced-for-rebel-scum-con-iv-july-9th-11th-2027/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/Next-Five-Guests-Rebel-Scum-Con-IV-Dec26-300x201.jpg",
+      "date": "Tue, 01 Dec 2026 08:26:54 +0000"
     },
     {
       "category": "starwars",
       "source": "Jedi News",
-      "title": "Shadow of Malevolence | Star Wars: The Clone Wars S1 E3 | Full Episode | ‪Star Wars Kids‬",
-      "description": "With the help of his Padawan Ahsoka and Jedi Master Plo Koon, Anakin utilizes new long-range Y-wing bombers to lead a bold strike on General Grievous’ warship the Malevolence and its destructive weapon. Stream Star Wars: The Clone Wars on Disney+. The post Shadow of Malevolence | Star Wars: The Clone Wars S1 E3 | Full Episode | ‪Star Wars Kids‬ appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/film-music-tv/articles/shadow-of-malevolence-star-wars-the-clone-wars-s1-e3-full-episode-star-wars-kids-2/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/11/maxresdefault-46-300x169.jpg",
-      "date": "Sun, 29 Nov 2026 00:29:23 +0000"
+      "title": "New LEGO CITY, LEGO Editions and LEGO Minifigure Collectible Race Car Formula 1 Sets",
+      "description": "\"It's lights out and away we go\" for new LEGO CITY, LEGO Minifigure Collectibles and LEGO Editions Formula 1 sets, available on January 1st, April 1st and March 1st respectively. The post New LEGO CITY, LEGO Editions and LEGO Minifigure Collectible Race Car Formula 1 Sets appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/lego/articles/new-lego-city-lego-editions-and-lego-minifigure-collectible-race-car-formula-1-sets/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/LEGO-F1-43058-Featured-Nov26-300x201.jpg",
+      "date": "Tue, 01 Dec 2026 01:00:30 +0000"
     },
     {
       "category": "starwars",
       "source": "Jedi News",
-      "title": "Bob Iger Hated George Lucas’ Star Wars Sequel Plans",
-      "description": "According to a new book by Robbie Whelan, The House of Mouse: Bob Iger and the War of Succession at Disney, the ex-Disney CEO hated George Lucas’ original plans for the Star Wars sequels and ensured that the company was under no legal obligation to follow through with them. The post Bob Iger Hated George Lucas’ Star Wars Sequel Plans appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/film-music-tv/articles/bob-iger-hated-george-lucas-star-wars-sequel-plans/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/11/George-Lucas-and-Bob-Iger-Nov26-300x201.jpg",
-      "date": "Sat, 28 Nov 2026 18:53:32 +0000"
+      "title": "Enjoy Stuff: Claus and Effect",
+      "description": "Jovial Jay and Shua bring you the latest episode of Enjoy Stuff: A TechnoRetro Podcast. The post Enjoy Stuff: Claus and Effect appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/podcasts/articles/enjoy-stuff-claus-and-effect/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2021/05/RetroZap-Enjoy-Stuff-Techno-Retro-Featured-Image-300x201.jpg",
+      "date": "Tue, 01 Dec 2026 00:22:42 +0000"
     },
     {
       "category": "starwars",
       "source": "Jedi News",
-      "title": "Coffee With Kenobi #871: A Table Full of Thanks: Coffee, Conversation & Gratitude",
-      "description": "Join Dan Zehr and co for episode 871 of Coffee With Kenobi. The post Coffee With Kenobi #871: A Table Full of Thanks: Coffee, Conversation & Gratitude appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/podcasts/articles/coffee-with-kenobi-871-a-table-full-of-thanks-coffee-conversation-gratitude/",
-      "image": "",
-      "date": "Sat, 28 Nov 2026 18:21:28 +0000"
+      "title": "Galaxypalooza II Returns on Saturday, September 18th, 2027",
+      "description": "The excellent Galaxypalooza event, brought to you by Matt Hudson and Luke Bligh of Star Wars Sessions, will return for its second outing on Saturday, September 18th, 2027, at The Mill Arts & Events Centre in Rayleigh, Essex. The post Galaxypalooza II Returns on Saturday, September 18th, 2027 appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/events/articles/galaxypalooza-ii-returns-on-saturday-september-18th-2027/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2026/11/Galaxypalooza-II-Nov26-300x201.jpg",
+      "date": "Mon, 30 Nov 2026 19:00:55 +0000"
     },
     {
       "category": "starwars",
       "source": "Jedi News",
-      "title": "Star Wars/Marvel: Hope Assembles Forbidden Planet Exclusive Variants by Ejikure",
-      "description": "Forbidden Planet have announced exclusive variants of Star Wars/Marvel: Hope Assembles by Ejikure for issue #1 set to be released on January 13th, 2027. The post Star Wars/Marvel: Hope Assembles Forbidden Planet Exclusive Variants by Ejikure appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/literature/articles/star-wars-marvel-hope-assembles-forbidden-planet-exclusive-variants-by-ejikure/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/11/Star-Wars-Hope-Assembles-Ejikure-Featured-Nov26-300x201.jpg",
-      "date": "Sat, 28 Nov 2026 15:18:13 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "Blocks Issue 146 Features LEGO Godzilla, Batmobiles and Campus Creations",
-      "description": "Issue 146 of the monthly Blocks magazine is out now featuring reviews of the latest LEGO releases including the enormous new LEGO Godzilla set, two new Batmobiles and the first ever Dragonball model, plus a look at the new creations installed at the LEGO Campus. The post Blocks Issue 146 Features LEGO Godzilla, Batmobiles and Campus Creations appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/literature/articles/blocks-issue-146-features-lego-godzilla-batmobiles-and-campus-creations/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/11/Blocks-magazine-Issue-146-Featured-Nov26-300x201.jpg",
-      "date": "Sat, 28 Nov 2026 14:46:10 +0000"
+      "title": "Regal Robot Cyber Monday Sale – Last Chance to Save!",
+      "description": "It's the last chance to save in the Regal Robot Cyber Monday sale, with discounts across multiple in-stock Star Wars and Indiana Jones products, plus look out for the new items including the Darth Maul and Indiana Jones Bronze Style Busts. The post Regal Robot Cyber Monday Sale – Last Chance to Save! appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/film-music-tv/articles/regal-robot-cyber-monday-sale-last-chance-to-save/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2026/11/Regal-Robot-Cyber-Monday-01-Nov26-300x201.jpg",
+      "date": "Mon, 30 Nov 2026 18:15:51 +0000"
     }
   ],
   "youtube": [
+    {
+      "category": "youtube",
+      "source": "Hood Informatik",
+      "title": "Der Santa Tracker und seine kuriose Geschichte #santa #christmas #informatik #story #code",
+      "description": "",
+      "url": "https://www.youtube.com/shorts/n5AGZ2WONpo",
+      "image": "https://i.ytimg.com/vi/n5AGZ2WONpo/hqdefault.jpg",
+      "date": "2026-12-01T12:55:11+00:00"
+    },
     {
       "category": "youtube",
       "source": "Hood Informatik",
@@ -1079,15 +1088,6 @@
       "url": "https://www.youtube.com/shorts/XoKZjPLi7Qg",
       "image": "https://i.ytimg.com/vi/XoKZjPLi7Qg/hqdefault.jpg",
       "date": "2026-11-22T17:45:37+00:00"
-    },
-    {
-      "category": "youtube",
-      "source": "Hood Informatik",
-      "title": "Cyberleek hat 209 GB GTA 6 geleakt, aber was hat es damit auf sich ?!",
-      "description": "",
-      "url": "https://www.youtube.com/shorts/Y1m6F9TUGVE",
-      "image": "https://i.ytimg.com/vi/Y1m6F9TUGVE/hqdefault.jpg",
-      "date": "2026-11-20T18:00:04+00:00"
     },
     {
       "category": "youtube",
