@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-04T01:49:21.497716+00:00",
+  "updated": "2026-12-04T13:39:45.251356+00:00",
   "mkd": [
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "Microsoft идната година би можел да му даде на Windows 11 поконзистентен изглед, пишува Windows Central",
+      "description": "Microsoft размислува за освежување на изгледот на Windows 11 следната година, со кое интерфејсот изграден со WinUI би бил поконзистентен, а дел од системот би добил нови анимации и нов дизајн. Ова го пишува Зак Бауден од Windows Central, повикувајќи се на свои извори, а не наведува коментар од Microsoft. Според Бауден, од ова освежување […]",
+      "url": "https://smartportal.mk/novosti/operativni-sistemi/microsoft-windows-11-pokonzistenten-izgleda-idnata-godina/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/11/wallpaper-windows-logo-background-Depositphotos_479630036_L.webp",
+      "date": "Fri, 04 Dec 2026 13:39:41 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "Креаторот на WireGuard почна да ја истражува втората верзија на VPN протоколот со пост-квантно шифрирање",
+      "description": "Џејсон Доненфелд, креаторот на VPN протоколот WireGuard, во средата навечер на поштенската листа на проектот објави дека почнал да истражува надградба на протоколот во WireGuard v2. Повод се, како што пишува, неодамнешните разговори за математички откритија со помош на вештачка интелигенција, кои може да влијаат на безбедноста на шифрирањето. Доненфелд упатува на соопштението на NSA […]",
+      "url": "https://smartportal.mk/novosti/veb-i-bezbednost/kreatorot-na-wireguard-vtora-verzija-vpn-protokol-so-pqc/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/poznan-pol-apr-2021-laptop-Depositphotos_536337348_XL-150x150.webp",
+      "date": "Fri, 04 Dec 2026 10:54:10 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "Sony го претстави UAB-C200, USB-C „конвертор“ што на телефоните и компјутерие го враќа приклучокот за жични слушалки",
+      "description": "Sony го претстави UAB-C200, мал надворешен „DAC“, односно дигитално-аналоген конвертор, кој се поврзува на телефон, таблет или компјутер преку USB-C и има стандарден приклучок од 3,5 мм за жични слушалки. Според компанијата, уредот користи аудио технологија наследена од Walkman. Ваквите додатоци се корисни за телефоните и лаптопите што веќе немаат приклучок за слушалки, но и […]",
+      "url": "https://smartportal.mk/novosti/uredi/sony-uab-c200-usb-c/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/UAB_C200_smartphone_situation-Large-150x150.webp",
+      "date": "Fri, 04 Dec 2026 10:36:29 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "Кина за прв пат прикажа хуманоиден воен робот што соработува со роботски кучиња и волци",
+      "description": "Кина за прв пат јавно прикажа хуманоиден воен робот во природна големина, кој според државните медиуми еден ден би можел да се користи во борба и во заеднички мисии со роботски кучиња и волци. Снимката ја емитуваше воениот канал на државната телевизија CCTV, пренесува The Star. На снимката роботот со кацига и оклоп ползи и […]",
+      "url": "https://smartportal.mk/novosti/tehnologii/kina-prikaza-humanoiden-voen-robot/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/cctv-mil-robot-1-150x150.webp",
+      "date": "Fri, 04 Dec 2026 10:20:06 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "EA ја прикажа Marvel’s Iron Man, игра за еден играч со летање над Чикаго",
+      "description": "Electronic Arts и Motive Studio го објавија првиот официјален „трејлер“ за Marvel’s Iron Man, акциска авантура за еден играч во која Тони Старк лета низ Чикаго и пошироко. Играта излегува во 2027 година за PlayStation 5, Xbox Series X|S и компјутери, а точен датум засега нема. „Трејлерот“ го сподели и профилот на PlayStation со пораката […]",
+      "url": "https://smartportal.mk/novosti/gejming/ea-ja-prikaza-marvels-iron-man/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/HOP_KEY_16by9_4K_3840x2160_767_F1-150x150.webp",
+      "date": "Fri, 04 Dec 2026 09:47:40 +0000"
+    },
     {
       "category": "mkd",
       "source": "SmartPortal",
@@ -48,231 +93,204 @@
     },
     {
       "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Дарио Амодеи предлага закони за вештачката интелигенција, а Anthropic го одложува тренирањето на следниот модел",
-      "description": "Директорот на Anthropic, Дарио Амодеи, во понеделникот објави есеј во кој ги опишува принципите што, според него, треба да ги содржат законите за најнапредните модели на вештачка интелигенција. Тоа е втор дел од есејот од септември, во кој предложи забавување на темпото со кое растат можностите на моделите. Според Амодеи, законите треба да имаат најмалку […]",
-      "url": "https://smartportal.mk/novosti/ai/dario-amodei-predlaga-zakoni-za-ai/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/indonesia-may-30th-2024-photo-Depositphotos_723351282_XL-150x150.webp",
-      "date": "Wed, 02 Dec 2026 14:16:16 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Anthropic објави дека Claude открил теоретски квантен напад врз новите стандарди за шифрирање, без опасност за денешните системи",
-      "description": "По неколку дена гласини дека „AI“ лабораторија го пробила шифрирањето на интернетот, Anthropic објави четири теоретски трудови за криптографијата заснована на „решетки“ („lattices“). Тоа се математички проблеми за кои се смета дека не можат да ги решат ниту квантните компјутери, а врз нив се темелат ML-KEM и ML-DSA, новите пост-квантни стандарди на американскиот NIST. Според […]",
-      "url": "https://smartportal.mk/novosti/ai/anthropic-claude-teoretski-kvanten-napad-vrz-novite-standardi-za-sifriranje/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/quantum-cryptography-redefining-security-power-Depositphotos_854645170_XL-150x150.webp",
-      "date": "Wed, 02 Dec 2026 13:54:19 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Claude доби апликација за Apple Watch со гласовни разговори, достапна и за бесплатните корисници",
-      "description": "Anthropic ја објави првата апликација на Claude за Apple Watch, со која може да се разговара со асистентот директно од рачниот часовник. Апликацијата стигнува со најновата верзија на Claude за iPhone, а според белешките за новата верзија е достапна на сите планови, вклучително и на бесплатниот. Апликацијата е изградена околу гласот. Може да се започне […]",
-      "url": "https://smartportal.mk/novosti/ai/claude-dobi-aplikacija-za-apple-watch/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/IMG_1856-150x150.webp",
-      "date": "Wed, 02 Dec 2026 13:12:00 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Дали навистина е потребно перење на алиштата на 90°C за навистина да бидат чисти?",
-      "description": "Скопје, 02 декември 2026 година – Со генерации, циклусот на вриење се сметаше за неприкосновен „свет грал“ во домашното перење алишта. Нашите баби и дедовци ги вареа чаршафите и пешкирите во големи бакарни котли на шпорет, а првите автоматски машини за перење нудеа програми со висока температура од 90°C како единствена одбрана од микроби, нечистотија […]",
-      "url": "https://smartportal.mk/novosti/uredi/dali-navistina-e-potrebno-perenje-na-90-stepeni/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/WF90H_PC_00_KV-150x150.webp",
-      "date": "Wed, 02 Dec 2026 12:36:50 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Започнуваат пријавувањата за E-commerce Awards 2026 – нов концепт со фокус на иновациите, извонредноста и изборот на купувачите",
-      "description": "Асоцијацијата за е-трговија на Македонија (АЕТСМ) го најавува шестото издание на E-commerce Awards 2026, кое оваа година носи нов концепт, со два типа награди – Customer’s Choice и Excellence & Innovation Awards. Пријавувањата се отворени од 1 до 15 декември 2026 година преку www.ecommerceawards.mk. По пет години препознавање и наградување на најдобрите во македонската е-трговија, […]",
-      "url": "https://smartportal.mk/novosti/kompanii-institucii/zapocnuvaat-prijavuvanjata-za-e-commerce-awards-2026/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/pr-mediumi-16-9-so-fotografija-od-2025@1x-150x150.webp",
-      "date": "Wed, 02 Dec 2026 11:33:09 +0000"
+      "source": "Time.mk - All",
+      "title": "Баџанакот на Тошковски останал надвор од радарот на Антикорупциска | Слободен Печат",
+      "description": "",
+      "url": "https://time.mk/c/3a136a7302/badzanakot-na-toskovski-ostanal-nadvor-od-radarot-na-antikorupciska.html",
+      "image": "https://www.slobodenpecat.mk/wp-content/uploads/2026/11/toskovski-fakultet-za-bezbednost-e1796389986552-300x161.jpg",
+      "date": "Fri, 04 Dec 2026 13:14:17 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Стоилковиќ „преживеа“, мнозинството во Собранието гласаше да продолжи да биде министер | Слободен Печат",
+      "title": "ГАЛЕРИЈА+ВИДЕО | Се одржа првиот женски пленум пред Владата | Слободен Печат",
       "description": "",
-      "url": "https://time.mk/c/bf9f948669/stoilkovik-prezivea-mnozinstvoto-vo-sobranieto-glasase-da-prodolzi-da-bide-minister.html",
-      "image": "https://www.slobodenpecat.mk/wp-content/uploads/2026/07/stoilkovic-300x200.jpg",
-      "date": "Thu, 03 Dec 2026 18:34:38 +0000"
+      "url": "https://time.mk/c/f70749d119/galerija-video-se-odrza-prviot-zenski-plenum-pred-vladata.html",
+      "image": "https://www.slobodenpecat.mk/wp-content/uploads/2026/12/DAD_4160-300x206.jpg",
+      "date": "Fri, 04 Dec 2026 13:18:17 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "„Вреди“ за Меѓународниот ден на лицата со попреченост: За општество без бариери, во кое никој не останува назад | Макфакс",
+      "title": "СВЕТСКИТЕ ЦЕНИ НА ХРАНАТА ПАЃААТ ВТОР МЕСЕЦ, но се за 5,4 отсто повисоки од лани | Фактор",
       "description": "",
-      "url": "https://time.mk/c/7fb1b8a909/vredi-za-megjunarodniot-den-na-licata-so-poprecenost-za-opstestvo-bez-barieri-vo-koe-nikoj-ne-ostanuva-nazad.html",
-      "image": "https://makfax.com.mk/wp-content/uploads/2026/12/disabled-man-writing-on-laptop-depositphotos_37144409_xl.webp",
-      "date": "Thu, 03 Dec 2026 16:44:21 +0000"
+      "url": "https://time.mk/c/ce9b46bf62/svetskite-ceni-na-hranata-pagjaat-vtor-mesec-no-se-za-5-4-otsto-povisoki-od-lani.html",
+      "image": "https://faktor.mk/media/main/2026/12/20261204143436.jpg",
+      "date": "Fri, 04 Dec 2026 13:36:17 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Пратениците не ја прифатија интерпелацијата за работата на министерот Иван Стоилковиќ | 360 степени",
+      "title": "Вреди на чело со Гаши се скри од Стоилковиќ | Слободен Печат",
       "description": "",
-      "url": "https://time.mk/c/1b808e4371/pratenicite-ne-ja-prifatija-interpelacijata-za-rabotata-na-ministerot-ivan-stoilkovik.html",
-      "image": "https://360stepeni.mk/wp-content/uploads/2026/12/Ivan-Stoilkovik-Sobranie.jpg",
-      "date": "Thu, 03 Dec 2026 18:22:28 +0000"
+      "url": "https://time.mk/c/4ee050de6c/vredi-na-celo-so-gasi-se-skri-od-stoilkovik.html",
+      "image": "https://www.slobodenpecat.mk/wp-content/uploads/2026/12/gasi-stoilkovic-300x200.jpg",
+      "date": "Fri, 04 Dec 2026 12:54:20 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Српската напредна партија на Вучиќ нема да учествува на претседателските избори во Србија | 360 степени",
+      "title": "Повеќе од половина згрижувачи се над 50 години, системот се соочува со недостиг од нови семејства | Нова Македонија",
       "description": "",
-      "url": "https://time.mk/c/ddd174aaee/srpskata-napredna-partija-na-vucik-nema-da-ucestvuva-na-pretsedatelskite-izbori-vo-srbija.html",
-      "image": "https://360stepeni.mk/wp-content/uploads/2026/12/Vucik-i-SNS1.jpg",
-      "date": "Thu, 03 Dec 2026 21:22:38 +0000"
+      "url": "https://time.mk/c/e264a3656e/poveke-od-polovina-zgrizuvaci-se-nad-50-godini-sistemot-se-soocuva-so-nedostig-od-novi-semejstva.html",
+      "image": "https://novamakedonija.com.mk/wp-content/uploads/2025/12/deca-1-piksabej-150x150.jpg",
+      "date": "Fri, 04 Dec 2026 12:46:20 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Поминаа изменетите измени на Законот за животна средина — само државните капацитети ќе можат да работат без А-интегрирана дозвола | Слободен Печат",
+      "title": "Поминаа измените, отпаднаа сомнежите околу еколошките дозволи | Deutsche Welle",
       "description": "",
-      "url": "https://time.mk/c/5f28a3c207/pominaa-izmenetite-izmeni-na-zakonot-za-zivotna-sredina-samo-drzavnite-kapaciteti-ke-mozat-da-rabotat-bez-a-integrirana-dozvola.html",
-      "image": "https://www.slobodenpecat.mk/wp-content/uploads/2021/12/ТЕЦ-Неготино-300x150.jpg",
-      "date": "Thu, 03 Dec 2026 22:34:26 +0000"
+      "url": "https://time.mk/c/dc5c014494/pominaa-izmenite-otpadnaa-somnezite-okolu-ekoloskite-dozvoli.html",
+      "image": "https://static.dw.com/image/51266698_301.jpg",
+      "date": "Fri, 04 Dec 2026 10:02:43 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Филипче: Нема поголем доказ за Алта банка од јавните признанија на Славески и Мицкоски | 360 степени",
+      "title": "Маркетинг, дизајн, кориснички сервис: каде ВИ веќе одзема работа според Goldman Sachs | IT.mk",
       "description": "",
-      "url": "https://time.mk/c/931140b34b/filipce-nema-pogolem-dokaz-za-alta-banka-od-javnite-priznanija-na-slaveski-i-mickoski.html",
-      "image": "https://360stepeni.mk/wp-content/uploads/2026/12/Filipche-Venko-SDSM-TV-21-1.jpeg",
-      "date": "Thu, 03 Dec 2026 22:58:17 +0000"
+      "url": "https://time.mk/c/7d49f17749/marketing-dizajn-korisnicki-servis-kade-vi-veke-odzema-rabota-spored-goldman-sachs.html",
+      "image": "https://it.mk/wp-content/uploads/2026/12/itmk-goldman-ai-jobs-featured-clean.png",
+      "date": "Fri, 04 Dec 2026 12:52:17 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Минималната плата во март ќе порасне за околу 3.000 денари | Вечер Прес",
+      "title": "Извозот во Полска скокна за 83 отсто и донесе една петтина од растот на македонскиот извоз | Пари",
       "description": "",
-      "url": "https://time.mk/c/23ace814da/minimalnata-plata-vo-mart-ke-porasne-za-okolu-3-000-denari.html",
-      "image": "https://www.vecer.press/wp-content/uploads/2026/12/1-tekst-minimalna-plata.jpg",
-      "date": "Thu, 03 Dec 2026 14:44:27 +0000"
+      "url": "https://time.mk/c/7c4caf9923/izvozot-vo-polska-skokna-za-83-otsto-i-donese-edna-pettina-od-rastot-na-makedonskiot-izvoz.html",
+      "image": "http://pari.com.mk/wp-content/uploads/2024/07/uvoz-izvoz.jpg",
+      "date": "Fri, 04 Dec 2026 13:14:17 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Единствениот семеен дом на удар на извршителите – поднесена иницијатива за укинување на Законот за извршување | 4NEWS",
+      "title": "МАКЕДОНИЈА ЌЕ ДОБИЕ 70,7 МИЛИОНИ ЕВРА ОД ЕУ Од нив 32,9 милиони евра ќе влезат во буџетот, а остатокот е за инвестиции | +инфо",
       "description": "",
-      "url": "https://time.mk/c/854c1f8ece/edinstveniot-semeen-dom-na-udar-na-izvrsitelite-podnesena-inicijativa-za-ukinuvanje-na-zakonot-za-izvrsuvanje.html",
-      "image": "https://4news.mk/wp-content/uploads/2023/06/izvrsiteli-notari-960x643-1.jpg",
-      "date": "Thu, 03 Dec 2026 20:34:25 +0000"
+      "url": "https://time.mk/c/7aa57d35a2/makedonija-ke-dobie-70-7-milioni-evra-od-eu-od-niv-32-9-milioni-evra-ke-vlezat-vo-budzetot-a-ostatokot-e-za-investicii.html",
+      "image": "https://plusinfo.mk/wp-content/uploads/2026/05/moerschy-money-1005477_1280.jpg",
+      "date": "Fri, 04 Dec 2026 12:54:20 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "ПОДГОРИЦА ПРЕДУПРЕДУВА ДЕКА РАДМАН ГИ НАРУШУВА ДОБРОСОСЕДСКИТЕ ОДНОСИ МЕЃУ ЦРНА ГОРА И ХРВАТСКА Заострува реториката меѓу двете држави | +инфо",
+      "title": "Црна Гора ѝ одговори на Хрватска: Изјавите на Грлиќ Радман ги нарушуваат добрососедските односи | Вечер Прес",
       "description": "",
-      "url": "https://time.mk/c/5b7a2f063f/podgorica-predupreduva-deka-radman-gi-narusuva-dobrososedskite-odnosi-megju-crna-gora-i-hrvatska-zaostruva-retorikata-megju-dvete-drzavi.html",
-      "image": "https://plusinfo.mk/wp-content/uploads/2026/12/rt-ostro-e1796331392579.jpg",
-      "date": "Thu, 03 Dec 2026 20:58:18 +0000"
+      "url": "https://time.mk/c/7e6f796cb2/crna-gora-i-odgovori-na-hrvatska-izjavite-na-grlik-radman-gi-narusuvaat-dobrososedskite-odnosi.html",
+      "image": "https://www.vecer.press/wp-content/uploads/2026/12/zname-hrvatska-crna-gora-ai-foto.jpg",
+      "date": "Fri, 04 Dec 2026 13:02:25 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "„Косово е дел од Србија“ вели кандидатот за српски премиер и додава дека се отворени за изнаоѓање „мирно решение“ | Слободен Печат",
+      "title": "Лажниот разговор меѓу Макрон и Бернам ја храни руската пропаганда | Независен",
       "description": "",
-      "url": "https://time.mk/c/9f4f1356a1/kosovo-e-del-od-srbija-veli-kandidatot-za-srpski-premier-i-dodava-deka-se-otvoreni-za-iznaogjanje-mirno-resenie.html",
-      "image": "https://www.slobodenpecat.mk/wp-content/uploads/2026/10/Screenshot-2026-10-26-144853-300x176.png",
-      "date": "Thu, 03 Dec 2026 22:52:20 +0000"
+      "url": "https://time.mk/c/b9ff04b202/lazniot-razgovor-megju-makron-i-bernam-ja-hrani-ruskata-propaganda.html",
+      "image": "https://nezavisen.mk/wp-content/uploads/2026/12/Emanuel-makron-i-Endi-bernam.jpeg",
+      "date": "Fri, 04 Dec 2026 12:38:19 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Се појави транскрипт од наводен разговор на Макрон и Барнам — Русија порача: „По ова, дијалог нема“ | Слободен Печат",
+      "title": "Мрачна историја на претходните несреќи: Тајните на затворениот град каде што Русија го произведува своето најмоќно оружје | Вечер Прес",
       "description": "",
-      "url": "https://time.mk/c/0fd6037597/se-pojavi-transkript-od-navoden-razgovor-na-makron-i-barnam-rusija-poraca-po-ova-dijalog-nema.html",
-      "image": "https://www.slobodenpecat.mk/wp-content/uploads/2025/08/lavrov6-300x200.jpg",
-      "date": "Thu, 03 Dec 2026 22:14:17 +0000"
+      "url": "https://time.mk/c/078f87090f/mracna-istorija-na-prethodnite-nesreki-tajnite-na-zatvoreniot-grad-kade-sto-rusija-go-proizveduva-svoeto-najmokno-oruzje.html",
+      "image": "https://www.vecer.press/wp-content/uploads/2026/12/nukreus-a.png",
+      "date": "Fri, 04 Dec 2026 13:26:23 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Пет жртви во напад врз трговски центар во Киев – утре Ден на жалост | Вечер Прес",
+      "title": "Ѓорѓиевски: Нулта толеранција за корупцијата – отчет за секој денар, одговорност за секоја злоупотреба | Макфакс",
       "description": "",
-      "url": "https://time.mk/c/0132db9ea7/pet-zrtvi-vo-napad-vrz-trgovski-centar-vo-kiev-utre-den-na-zalost.html",
-      "image": "https://www.vecer.press/wp-content/uploads/2026/12/ievvnap-696x442-1.jpg",
-      "date": "Thu, 03 Dec 2026 16:28:19 +0000"
+      "url": "https://time.mk/c/3fb00a0f6b/gjorgjievski-nulta-tolerancija-za-korupcijata-otcet-za-sekoj-denar-odgovornost-za-sekoja-zloupotreba.html",
+      "image": "https://makfax.com.mk/wp-content/uploads/2026/12/foto-3-1.webp",
+      "date": "Fri, 04 Dec 2026 12:54:20 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Потопла зима, но со повеќе снег во јануари: Прогноза на УХМР | Независен",
+      "title": "Училиштата во Карпош се натпреваруваат кое ќе собере повеќе отпадни батерии | Независен",
       "description": "",
-      "url": "https://time.mk/c/5564f619fa/potopla-zima-no-so-poveke-sneg-vo-januari-prognoza-na-uhmr.html",
-      "image": "https://nezavisen.mk/wp-content/uploads/2022/01/Elka-ukrasena-so-lampioni-na-sneg-2-bg_resize.jpg",
-      "date": "Thu, 03 Dec 2026 15:26:26 +0000"
+      "url": "https://time.mk/r/NONE/039b5ab040/ucilistata-vo-karpos-se-natprevaruvaat-koe-ke-sobere-poveke-otpadni-baterii.html?src=rss",
+      "image": "https://time.mk/r/NONE/039b5ab040/images/thumb/039b5ab040.jpg",
+      "date": "Fri, 04 Dec 2026 08:10:42 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "ПОЦ ќе троши 1,4 МИЛИОНИ ЕВРА ЗА QR-кодови, а влече милионски долгови кон Општината | iNFOMAX",
+      "title": "Спасени двајца холандски државјани заглавени во снегот на Галичица | Скопје1",
       "description": "",
-      "url": "https://time.mk/c/d5bc422f98/poc-ke-trosi-1-4-milioni-evra-za-qr-kodovi-a-vlece-milionski-dolgovi-kon-opstinata.html",
-      "image": "https://infomax.mk/wp-content/uploads/2018/11/poc-parkinzi-centar.jpg",
-      "date": "Thu, 03 Dec 2026 22:54:19 +0000"
+      "url": "https://time.mk/c/5b1a360681/spaseni-dvajca-holandski-drzavjani-zaglaveni-vo-snegot-na-galicica.html",
+      "image": "https://fls-a0a6331f-aa52-4911-bb98-f749c6b695c6.laravel.cloud/88864/conversions/text-max.jpg",
+      "date": "Fri, 04 Dec 2026 13:22:19 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Обвинителството во Битола бара едно, судот одредува друго, стравот кај жртвите останува | Рацин",
+      "title": "„Taskforce“ на терен: Му најдоа „бело“ во голфот | Press24",
       "description": "",
-      "url": "https://time.mk/c/2fa94805f1/obvinitelstvoto-vo-bitola-bara-edno-sudot-odreduva-drugo-stravot-kaj-zrtvite-ostanuva.html",
-      "image": "https://racin.mk/wp-content/uploads/2026/10/osnovniot-i-apelaczioniot-sud-vo-bitola-1600-848x476.jpg?x34684",
-      "date": "Thu, 03 Dec 2026 19:04:22 +0000"
+      "url": "https://time.mk/c/4f8e4d3ccb/taskforce-na-teren-mu-najdoa-belo-vo-golfot.html",
+      "image": "http://press24.mk/wp-content/uploads/ndb-featured/86907.jpeg",
+      "date": "Fri, 04 Dec 2026 12:40:35 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Обвинителството бара да му се одземат возачката дозвола и пасошот на 79-годишникот возач кој усмрти друг на влезот од Скопје | Скопје1",
+      "title": "Соопштение на ОО на СДСМ Охрид | Охрид1",
       "description": "",
-      "url": "https://time.mk/c/cc09d81327/obvinitelstvoto-bara-da-mu-se-odzemat-vozackata-dozvola-i-pasosot-na-79-godisnikot-vozac-koj-usmrti-drug-na-vlezot-od-skopje.html",
-      "image": "https://fls-a0a6331f-aa52-4911-bb98-f749c6b695c6.laravel.cloud/88781/conversions/text-max.jpg",
-      "date": "Thu, 03 Dec 2026 18:48:17 +0000"
+      "url": "https://time.mk/c/4a0d1b6587/soopstenie-na-oo-na-sdsm-ohrid.html",
+      "image": "https://ohrid1.com/wp-content/uploads/2022/02/sdsm-ohrid.jpg",
+      "date": "Fri, 04 Dec 2026 08:50:43 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Градоначалникот Лимани организираше традиционален ручек за лицата со попреченост во Гостивар | Press24",
+      "title": "Заедно за почист и позелен Охрид | Охрид1",
       "description": "",
-      "url": "https://time.mk/c/cf3dd46527/gradonacalnikot-limani-organizirase-tradicionalen-rucek-za-licata-so-poprecenost-vo-gostivar.html",
-      "image": "http://press24.mk/wp-content/uploads/ndb-featured/86758.jpg",
-      "date": "Thu, 03 Dec 2026 18:28:38 +0000"
+      "url": "https://time.mk/c/58611ffead/zaedno-za-pocist-i-pozelen-ohrid.html",
+      "image": "https://setaliste.mk/wp-content/uploads/2026/12/eko-naslovna-150x150.jpg",
+      "date": "Fri, 04 Dec 2026 06:54:25 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Наставниците во Дебар продолжуваат со штрајкот – два месеци без плати и здравствено осигурување | ТВ21",
+      "title": "На 9 декември промоција на монографијата „60 години Факултет за музичка уметност“ | Макфакс",
       "description": "",
-      "url": "https://time.mk/c/7c3b855207/nastavnicite-vo-debar-prodolzuvaat-so-strajkot-dva-meseci-bez-plati-i-zdravstveno-osiguruvanje.html",
-      "image": "https://mk.tv21.tv/wp-content/uploads/2026/12/photo-collage.png-7--1024x576.png",
-      "date": "Thu, 03 Dec 2026 15:12:21 +0000"
+      "url": "https://time.mk/c/97a8236e8c/na-9-dekemvri-promocija-na-monografijata-60-godini-fakultet-za-muzicka-umetnost.html",
+      "image": "https://makfax.com.mk/wp-content/uploads/2026/12/promocija-1.webp",
+      "date": "Fri, 04 Dec 2026 12:14:21 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Сиљановска-Давкова: Вештачката интелигенција не може да ја замени човечката емоција во музиката | Press24",
+      "title": "Културните работници на нов протест, Сулејмани повикува на дијалог | Независен",
       "description": "",
-      "url": "https://time.mk/c/2fd7e32bb7/siljanovska-davkova-vestackata-inteligencija-ne-moze-da-ja-zameni-coveckata-emocija-vo-muzikata.html",
-      "image": "http://press24.mk/wp-content/uploads/ndb-featured/86807.jpeg",
-      "date": "Thu, 03 Dec 2026 22:38:17 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Time.mk - All",
-      "title": "(Фото) Три сали, три локации едновремено: „Синедејс“ го започна јубилејното издание | Макфакс",
-      "description": "",
-      "url": "https://time.mk/c/be39521ef6/foto-tri-sali-tri-lokacii-ednovremeno-sinedejs-go-zapocna-jubilejnoto-izdanie.html",
-      "image": "https://makfax.com.mk/wp-content/uploads/2026/12/20261202-img_5713.webp",
-      "date": "Thu, 03 Dec 2026 09:02:21 +0000"
+      "url": "https://time.mk/c/2840927b69/kulturnite-rabotnici-na-nov-protest-sulejmani-povikuva-na-dijalog.html",
+      "image": "https://nezavisen.mk/wp-content/uploads/2026/12/protest-kultura-kolektiven-bg-1024x600.jpg",
+      "date": "Fri, 04 Dec 2026 13:20:27 +0000"
     }
   ],
   "de": [
+    {
+      "category": "de",
+      "source": "Tarnkappe",
+      "title": "HiAnime-Betreiber: Piratenimperium endet mit zehn Jahren Haft",
+      "description": "HiAnime-Betreiber verurteilt: Ein millionenschweres Piraterie-Geschäft, Geldwäsche und Luxusautos enden mit bis zu zehn Jahren Haft. Der Artikel HiAnime-Betreiber: Piratenimperium endet mit zehn Jahren Haft erschien zuerst auf TARNKAPPE.INFO",
+      "url": "https://tarnkappe.info/artikel/rechtssachen/hianime-betreiber-piratenimperium-zehn-jahre-haft-336672.html",
+      "image": "https://cdn.tarnkappe.info/wpimg/hianime-betreiber-piratenimperium-zehn-jahre-haft",
+      "date": "Fri, 04 Dec 2026 08:47:36 +0000"
+    },
+    {
+      "category": "de",
+      "source": "Tarnkappe",
+      "title": "Illegales IPTV: Bundesweite Razzien gegen millionenschweres Netzwerk",
+      "description": "Illegales IPTV: Razzien in ganz Deutschland gegen ein Netzwerk mit bis zu 28 Millionen Euro Umsatz und 17 Tatverdächtigen. Der Artikel Illegales IPTV: Bundesweite Razzien gegen millionenschweres Netzwerk erschien zuerst auf TARNKAPPE.INFO",
+      "url": "https://tarnkappe.info/artikel/iptv/illegales-iptv-bundesweite-razzien-gegen-millionenschweres-netzwerk-336693.html",
+      "image": "https://cdn.tarnkappe.info/wp-content/uploads/Razzia-illegales-IPTV-Polizeifahrzeug.jpg",
+      "date": "Fri, 04 Dec 2026 08:29:15 +0000"
+    },
     {
       "category": "de",
       "source": "Tarnkappe",
@@ -434,27 +452,45 @@
       "url": "https://tarnkappe.info/artikel/gaming/gta-6-leak-cyberleek-xbox-build-pc-336266.html",
       "image": "https://cdn.tarnkappe.info/wpimg/gta-6-leak-cyberleek-xbox-build-pc",
       "date": "Sun, 22 Nov 2026 13:56:56 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "Degoog: Die Google-Suche ist trotz Sperren zurück!",
-      "description": "Degoog bringt die Google-Suche mit Firefox und 4play zurück. Open WebUI und Hermes sind angebunden, SearXNG bleibt als Reserve erhalten. Der Artikel Degoog: Die Google-Suche ist trotz Sperren zurück! erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/artikel/open-source-kolumne/degoog-google-suche-sperren-336170.html",
-      "image": "https://cdn.tarnkappe.info/wp-content/uploads/DeGoog-Artikelbild.png",
-      "date": "Sun, 22 Nov 2026 05:41:10 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "Reddit Altersverifizierung: 18+-Zugang erfordert Ausweis oder Selfie",
-      "description": "Reddit verlangt den Ausweis oder Selfie für ein 18+-Subreddit. Was Persona mit den persönlichen Daten macht, wirft Datenschutzfragen auf. Der Artikel Reddit Altersverifizierung: 18+-Zugang erfordert Ausweis oder Selfie erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/artikel/it-sicherheit/datenschutz/reddit-altersverifizierung-persona-datenschutz-336241.html",
-      "image": "https://cdn.tarnkappe.info/wp-content/uploads/Reddit-Alterspruefung-Artikelbild-1.png",
-      "date": "Sat, 21 Nov 2026 15:41:33 +0000"
     }
   ],
   "eng": [
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "The Best Board Game Gifts of 2026",
+      "description": "Whether you're buying for an experienced board gamer who'd rather die than play 'Catan' or your kooky aunt who just wants a fun party game to enjoy with her three glasses of rosé, we've got you covered.",
+      "url": "https://gizmodo.com/the-best-board-game-gifts-of-2026-2000848693",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Board-game-gift-guide3-1280x853.jpg",
+      "date": "Fri, 04 Dec 2026 13:00:43 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "‘SpaceGodzilla’ Teased in New ‘Godzilla x Kong: Supernova’ Display",
+      "description": "Plus, David Jonsson and Paul Dano to star in Vietnam War horror movie produced by Scarlett Johansson.",
+      "url": "https://gizmodo.com/spacegodzilla-teased-in-new-godzilla-x-kong-supernova-display-2000848899",
+      "image": "https://gizmodo.com/app/uploads/2026/03/MS0303-godzilla-x-kong-1280x853.jpg",
+      "date": "Fri, 04 Dec 2026 12:00:46 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "J.J. Abrams and Joe Cornish Are Teaming Up on a Magic Castle Movie",
+      "description": "Cornish ('Attack the Block') is penning the script for a film that Abrams' Bad Robot will develop and produce.",
+      "url": "https://gizmodo.com/j-j-abrams-and-joe-cornish-are-teaming-up-on-a-magic-castle-movie-2000848936",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Magic_Castle_Hollywood-1280x853.jpg",
+      "date": "Fri, 04 Dec 2026 11:00:05 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "That Security Clearance Jensen Huang Wasn’t Sure He Had Was a Q Clearance, Likely for Simulated Nuclear Tests",
+      "description": "Sounds pretty memorable to us.",
+      "url": "https://gizmodo.com/the-security-clearance-jensen-huang-wasnt-sure-he-had-was-a-q-clearance-likely-for-simulated-nuclear-tests-2000848974",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Huang-1280x853.jpeg",
+      "date": "Fri, 04 Dec 2026 03:48:39 +0000"
+    },
     {
       "category": "eng",
       "source": "Gizmodo",
@@ -598,42 +634,6 @@
       "url": "https://gizmodo.com/gremlins-3-will-thankfully-bring-back-the-puppets-2000848691",
       "image": "https://gizmodo.com/app/uploads/2026/12/Gizmo_Gremlins-1280x853.jpg",
       "date": "Thu, 03 Dec 2026 18:00:34 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Cloudflare CEO Sparks Massive Crypto Sell-Off With Encryption Warning",
-      "description": "Cloudflare's CEO sparked panic over AI-driven encryption threats, but cryptographers say the danger may be overstated.",
-      "url": "https://gizmodo.com/cloudflare-ceo-sparks-massive-crypto-sell-off-with-encryption-warning-2000848670",
-      "image": "https://gizmodo.com/app/uploads/2025/09/shutterstock_2329796761-e1796318040211-1280x852.jpg",
-      "date": "Thu, 03 Dec 2026 17:40:06 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Archaeologists Find a Neanderthal Tool Factory in France, Complete With 246 Workstations",
-      "description": "For 170,000 years, Neanderthals returned to this slope to make stone tools.",
-      "url": "https://gizmodo.com/archaeologists-find-a-neanderthal-tool-factory-in-france-complete-with-246-workstations-2000848648",
-      "image": "https://gizmodo.com/app/uploads/2026/12/inrap-ruyaulcourt-neanderthal-flint-deposit-1280x853.jpg",
-      "date": "Thu, 03 Dec 2026 17:20:53 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Why Brad Bird Will Never Do Something Like ‘Ray Gunn’ Again",
-      "description": "io9 spoke to the director and his composer, Michael Giacchino, about the animated sci-fi noir film, which hits select theaters on December 4 and Netflix on December 18.",
-      "url": "https://gizmodo.com/why-brad-bird-will-never-do-something-like-ray-gunn-again-2000848292",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Ray-Gunn-Interview-2-1280x853.jpg",
-      "date": "Thu, 03 Dec 2026 17:00:24 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Businesses Selling Exosome Treatments Are Surging—and There’s Little Proof They Work",
-      "description": "No exosome-based products are actually approved by the Food and Drug Administration, but that hasn't stopped a thriving industry from selling them.",
-      "url": "https://gizmodo.com/businesses-selling-exosome-treatments-are-surging-and-theres-little-proof-they-work-2000848594",
-      "image": "https://gizmodo.com/app/uploads/2026/12/exosome-therapy-1280x853.jpg",
-      "date": "Thu, 03 Dec 2026 16:15:46 +0000"
     },
     {
       "category": "eng",
@@ -811,6 +811,15 @@
     {
       "category": "starwars",
       "source": "Star Wars Union",
+      "title": "Es ist amtlich: Zum 50. heißt es wieder Krieg der Sterne",
+      "description": "Das deutsche Plakat zur Wiederveröffentlichung greift zum traditionellen Titel.",
+      "url": "https://starwars-union.de/es-ist-amtlich-zum-50-heisst-es-wieder-krieg-der-sterne/",
+      "image": "https://swuimagestorage.s3.eu-central-1.amazonaws.com/2023/12/Star-Wars-Krieg-der-Sterne.jpg",
+      "date": "Fri, 04 Dec 2026 09:51:48 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Star Wars Union",
       "title": "SWU-Traileranalyse: Starfighter",
       "description": "Wir haben uns den Teaser genau angesehen und teilen unsere Beobachtungen ...",
       "url": "https://starwars-union.de/swu-traileranalyse-starfighter/",
@@ -891,12 +900,66 @@
     },
     {
       "category": "starwars",
-      "source": "Star Wars Union",
-      "title": "Mark Hamill blickt auf 50 Jahre Star Wars zurück",
-      "description": "und auf seine ebenso lange Freundschaft zu Harrison Ford",
-      "url": "https://starwars-union.de/mark-hamill-blickt-auf-50-jahre-star-wars-zurueck/",
-      "image": "https://swuimagestorage.s3.eu-central-1.amazonaws.com/2025/11/Mark-Hamill-Harrison-Ford.jpg",
-      "date": "Tue, 24 Nov 2026 11:10:09 +0000"
+      "source": "Jedi News",
+      "title": "Star Wars: Episode X Screen Tests Start for New Generation of Heroes",
+      "description": "Deadline are reporting that actors are being screen tested for roles as the next generation of heroes for director Jon Watts and writer Simon Kinberg's highly anticipated Star Wars: Episode X. The post Star Wars: Episode X Screen Tests Start for New Generation of Heroes appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/film-music-tv/articles/star-wars-episode-x-screen-tests-start-for-new-generation-of-heroes/",
+      "image": "",
+      "date": "Fri, 04 Dec 2026 10:10:19 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Jedi News",
+      "title": "Blast Points Podcast #506: STAR WARS STARFIGHTER Teaser Trailer Breakdown Freakout",
+      "description": "Join Jason and Gabe for episode 506 of Blast Points Podcast The post Blast Points Podcast #506: STAR WARS STARFIGHTER Teaser Trailer Breakdown Freakout appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/podcasts/articles/blast-points-podcast-506-star-wars-starfighter-teaser-trailer-breakdown-freakout/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2025/01/Blast-Points-Jan25-300x201.jpg",
+      "date": "Fri, 04 Dec 2026 05:06:15 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Jedi News",
+      "title": "The Original Story Celebrated | Star Wars Gingerbread Trench Run 360",
+      "description": "See the original beloved stories celebrated. Experience Luke Skywalker's rebel trench run among the Gingerbread Death Star first-hand using this 360° video from Luke's perspective. Star Wars: A New Hope is now streaming on Disney+. The post The Original Story Celebrated | Star Wars Gingerbread Trench Run 360 appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/film-music-tv/articles/the-original-story-celebrated-star-wars-gingerbread-trench-run-360/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/maxresdefault-6-300x169.jpg",
+      "date": "Fri, 04 Dec 2026 03:03:15 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Jedi News",
+      "title": "Skywalking Through Neverland #586: Star Wars: Starfighter Trailer Reactions + BEHEMOTH with Tony Gilroy & Film Composers",
+      "description": "Join Skywalking Through Neverland duo Sarah and Richard for their latest episode (#586) discussing all the latest Star Wars and Disney news. The post Skywalking Through Neverland #586: Star Wars: Starfighter Trailer Reactions + BEHEMOTH with Tony Gilroy & Film Composers appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/podcasts/articles/skywalking-through-neverland-586-star-wars-starfighter-trailer-reactions-behemoth-with-tony-gilroy-film-composers/",
+      "image": "",
+      "date": "Thu, 03 Dec 2026 20:56:34 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Jedi News",
+      "title": "Aggressive Negotiations #462: Vader’s Power",
+      "description": "Join hosts John Mills and Matthew Rushing for episode 462 of Aggressive Negotiations. The post Aggressive Negotiations #462: Vader’s Power appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/podcasts/articles/aggressive-negotiations-462-vaders-power/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2018/08/an-art-jn-300x201.jpg",
+      "date": "Thu, 03 Dec 2026 16:42:46 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Jedi News",
+      "title": "LEGO Star Wars Advent Calendar 2026 – Day 3",
+      "description": "We open the third door of the LEGO Star Wars 2026 Advent Calendar (75456). The post LEGO Star Wars Advent Calendar 2026 – Day 3 appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/collecting/articles/lego-star-wars-advent-calendar-2026-day-3/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2026/11/LEGO-Star-Wars-Advent-DAY-3-26-300x201.jpg",
+      "date": "Thu, 03 Dec 2026 16:00:55 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Jedi News",
+      "title": "LEGO CITY and Marvel Advent Calendars 2026 – Day 3",
+      "description": "We open the third doors of the LEGO CITY (60510) and LEGO Marvel Advent (76340) Calendars for 2026. The post LEGO CITY and Marvel Advent Calendars 2026 – Day 3 appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/collecting/articles/lego-city-and-marvel-advent-calendars-2026-day-3/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2026/11/LEGO-CITY-Marvel-Advent-DAY-3-26-300x201.jpg",
+      "date": "Thu, 03 Dec 2026 14:00:41 +0000"
     },
     {
       "category": "starwars",
@@ -933,69 +996,6 @@
       "url": "https://www.jedinews.com/film-music-tv/articles/indiana-jones-grail-props-finally-surface-adam-savages-tested/",
       "image": "https://www.jedinews.com/wp-content/uploads/2026/12/maxresdefault-4-300x169.jpg",
       "date": "Thu, 03 Dec 2026 11:27:33 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "The IGN Awards 2026: Nominations for Maul – Shadow Lord, Galactic Racer and Zero Company",
-      "description": "Star Wars titles have received five nominations at the IGN Awards 2026 including Star Wars: Galactic Racer for Best Game, Star Wars Zero Company for Best Strategy/Simulation Game and Star Wars: Maul – Shadow Lord for Best TV Show. The post The IGN Awards 2026: Nominations for Maul – Shadow Lord, Galactic Racer and Zero Company appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/events/articles/the-ign-awards-2026-nominations-for-maul-shadow-lord-galactic-racer-and-zero-company/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/IGN-Awards-Nominations-Dec26-300x201.jpg",
-      "date": "Thu, 03 Dec 2026 10:52:25 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "Skytalkers: Star Wars: Starfighter Teaser Trailer Reaction",
-      "description": "Skytalkers - join Charlotte Errity and Caitlin Plesher as they talk about pressing and existing topics in the Star Wars universe. The post Skytalkers: Star Wars: Starfighter Teaser Trailer Reaction appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/podcasts/articles/skytalkers-star-wars-starfighter-teaser-trailer-reaction/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2018/06/Skytalkers-300x201.jpg",
-      "date": "Thu, 03 Dec 2026 10:20:00 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "Celebrate the 50th Anniversary of Star Wars at London’s Science Museum",
-      "description": "London's Science Museum in Kensington will celebrate the 50th anniversary of Star Wars with themed events, activities and more from January through to August. The post Celebrate the 50th Anniversary of Star Wars at London’s Science Museum appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/events/articles/celebrate-the-50th-anniversary-of-star-wars-at-londons-science-museum/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/Star-Wars-50th-Science-Museum-Dec26-300x201.jpg",
-      "date": "Thu, 03 Dec 2026 09:43:22 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "Star Wars Splash Page #531: Spoiled Children",
-      "description": "Issue 531 of Star Wars Splash Page podcast hits the shelves. The post Star Wars Splash Page #531: Spoiled Children appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/podcasts/articles/star-wars-splash-page-531-spoiled-children/",
-      "image": "",
-      "date": "Thu, 03 Dec 2026 05:31:56 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "LEGO Star Wars: The Mandalorian | Full Episode | Star Wars Kids",
-      "description": "The Mandalorian and Grogu join their misfit allies for an epic party, celebrating their heroism. As friends regale the crowd with tales of their adventures, a pirate threat looms. Stream LEGO Star Wars: The Mandalorian on Disney+ now. The post LEGO Star Wars: The Mandalorian | Full Episode | Star Wars Kids appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/film-music-tv/articles/lego-star-wars-the-mandalorian-full-episode-star-wars-kids/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/maxresdefault-3-300x169.jpg",
-      "date": "Thu, 03 Dec 2026 00:33:29 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "New LEGO Technic Ferrari F80 Car Revealed",
-      "description": "Experience the engineering excellence of the Ferrari F80 Car with this 2,689-piece 1:10 scale LEGO Technic building set (42248) for adults, available from January 1st, 2027. The post New LEGO Technic Ferrari F80 Car Revealed appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/lego/articles/new-lego-technic-ferrari-f80-car-revealed/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/42248_01_Featured_Dec26-300x201.jpg",
-      "date": "Thu, 03 Dec 2026 00:00:53 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "Dave Bautista’s Role in Star Wars: Starfighter Confirmed",
-      "description": "As confirmed by changing his Instagram profile picture, Dave Bautista is finally joining a galaxy far, far away as Derk in Star Wars: Starfighter, an alien bartender and friend of Ryan Gosling's Kade Auberon, as seen in the teaser trailer. The post Dave Bautista’s Role in Star Wars: Starfighter Confirmed appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/film-music-tv/articles/dave-bautistas-role-in-star-wars-starfighter-confirmed/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/Derk-Star-Wars-Starfighter-Dec26-300x201.jpg",
-      "date": "Wed, 02 Dec 2026 20:20:41 +0000"
     }
   ],
   "youtube": [
