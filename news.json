@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-07T01:25:14.850754+00:00",
+  "updated": "2026-12-07T10:20:33.180681+00:00",
   "mkd": [
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "Apple интерно разговарале за App Store за „AI“ агенти, а Гурман тоа го смета за застарен пристап",
+      "description": "Apple годинава почнале интерно да разговараат за тоа како да одговорат на агентите со вештачка интелигенција, а една од идеите е App Store наменет за нив. Тоа го пишува Марк Гурман во неговата најнова неделна објава за Bloomberg, која е насловена како „Apple треба одново да го осмисли iOS за вештачката интелигенција, а не да […]",
+      "url": "https://smartportal.mk/novosti/kompanii-institucii/apple-interno-razgovarale-za-app-store-za-ai-agenti/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/apple-park-corporate-headquarters-apple-Depositphotos_320388334_XL-150x150.webp",
+      "date": "Mon, 07 Dec 2026 09:57:36 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "YouTube претстави алатка со која огласувачите и агенциите ги следат трендовите и креаторите на платформата",
+      "description": "YouTube ја претстави YouTube Insights, алатка за маркетинг тимови и агенции која треба да им покаже кои теми растат на платформата и кои креатори ги водат „разговорите“. Според објавата на Google, станува збор за наследник на досегашната алатка Insights Finder. Според Google, алатката со помош на вештачка интелигенција ги следи темите, видеата и културните промени […]",
+      "url": "https://smartportal.mk/novosti/servisi/youtube-insights-alatka/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/HYpGp2dWQAADVJc-150x150.webp",
+      "date": "Mon, 07 Dec 2026 09:22:56 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "АЕТМ: Интернет користиме речиси колку Европејците, но купуваме значително помалку",
+      "description": "Наодите од анализата „Анализа на плаќањето при достава и дигиталните плаќања во е-трговијата во Македонија, 2026“, спроведена од Асоцијацијата за е-трговија на Македонија (АЕТСМ) со поддршка на Visa, покажуваат дека Македонија речиси го достигна европскиот просек во користењето интернет, но значително заостанува во искористувањето на неговите можности за онлајн купување и дигитални финансиски услуги. Иако […]",
+      "url": "https://smartportal.mk/novosti/kompanii-institucii/aetm-internet-koristime-recisi-kolku-evropejcite/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/person-typing-on-laptop-keyboard-Depositphotos_112715252_XL-150x150.webp",
+      "date": "Mon, 07 Dec 2026 08:58:03 +0000"
+    },
     {
       "category": "mkd",
       "source": "SmartPortal",
@@ -66,210 +93,183 @@
     },
     {
       "category": "mkd",
-      "source": "SmartPortal",
-      "title": "EA ја прикажа Marvel’s Iron Man, игра за еден играч со летање над Чикаго",
-      "description": "Electronic Arts и Motive Studio го објавија првиот официјален „трејлер“ за Marvel’s Iron Man, акциска авантура за еден играч во која Тони Старк лета низ Чикаго и пошироко. Играта излегува во 2027 година за PlayStation 5, Xbox Series X|S и компјутери, а точен датум засега нема. „Трејлерот“ го сподели и профилот на PlayStation со пораката […]",
-      "url": "https://smartportal.mk/novosti/gejming/ea-ja-prikaza-marvels-iron-man/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/HOP_KEY_16by9_4K_3840x2160_767_F1-150x150.webp",
-      "date": "Fri, 04 Dec 2026 09:47:40 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Поголемиот екран е само почеток: Што всушност можете да правите со уред што се преклопува?",
-      "description": "Скопје, 3 декември 2026 година – Замислете дека планирате викенд патување преку вашиот телефон. Наоѓате хотел, проверувате каде се наоѓа на мапата, барате ресторан во близина и бележите места што сакате да ги посетите. На обичен телефон, тоа може да значи постојано префрлање помеѓу различни апликации. Кај уредите што се преклопуваат, отворањето на поголемиот екран […]",
-      "url": "https://smartportal.mk/novosti/uredi/sto-mozete-da-pravite-so-ured-sto-se-prklopuva/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/221-lifestyle-demo-galaxy-zfold8-my-fancam-150x150.webp",
-      "date": "Thu, 03 Dec 2026 13:16:36 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Puter AI Builder е алатка со отворен код која прави апликации и веб страници од опис",
-      "description": "Puter, компанијата позната по истоимениот „оперативен систем“ што работи во прелистувач, во август го најави AI Builder, алатка за правење веб страници и апликации преку опис на обичен јазик. Нејзиниот код е јавен на GitHub под лиценцата Apache 2.0, а програмерите ја опишуваат како алтернатива со отворен код на Lovable, Replit и v0. Корисникот пишува […]",
-      "url": "https://smartportal.mk/novosti/ai/puter-ai-builder/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/desktop-light-150x150.webp",
-      "date": "Thu, 03 Dec 2026 12:51:55 +0000"
+      "source": "Time.mk - All",
+      "title": "Личните напади врз Костадиновски и Васиќ-Бозаџиева се неприфатливи, велат од Уставен по одлуката за Колективниот договор за културата | 360 степени",
+      "description": "",
+      "url": "https://time.mk/c/433b657bcc/licnite-napadi-vrz-kostadinovski-i-vasik-bozadzieva-se-neprifatlivi-velat-od-ustaven-po-odlukata-za-kolektivniot-dogovor-za-kulturata.html",
+      "image": "https://360stepeni.mk/wp-content/uploads/2026/07/tabli-ustaven-sud.jpg",
+      "date": "Mon, 07 Dec 2026 10:12:19 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Сопругата на Костовски, кој е понудувач за тендерот на ЕСМ од 95 милиони евра за јаглен, лани го купи плацот на Мијалков во Гевгелија | Фокус",
+      "title": "Утрешниот ден е неработен за сите граѓани, во 2027 година ќе имаме 10 слободни денови и 5 продолжени викенди | OhridPress",
       "description": "",
-      "url": "https://time.mk/c/19572aade7/soprugata-na-kostovski-koj-e-ponuduvac-za-tenderot-na-esm-od-95-milioni-evra-za-jaglen-lani-go-kupi-placot-na-mijalkov-vo-gevgelija.html",
-      "image": "https://fokus.mk/wp-content/uploads/2026/12/IMG-da3cfb9e487f8128ceff7931f95da8d1-V-1170x616-2-1024x539-1.jpg",
-      "date": "Sun, 06 Dec 2026 20:36:19 +0000"
+      "url": "https://time.mk/c/03da706f93/utresniot-den-e-neraboten-za-site-gragjani-vo-2027-godina-ke-imame-10-slobodni-denovi-i-5-prodolzeni-vikendi.html",
+      "image": "https://ohridpress.com.mk/wp-content/uploads/2026/10/ohrid-najubav-101026-samuilova-tvrdina-sonce.jpg",
+      "date": "Mon, 07 Dec 2026 10:18:17 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Оштетените штедачи во Кавадарци бараат поголем ангажман од ОЈО и супервизија од НБ за штедилницата „Фулм“ | Фокус",
+      "title": "Од 27 степени до -10: Ноември во Македонија донесе вистински временски шок | Press24",
       "description": "",
-      "url": "https://time.mk/c/4953b39deb/ostetenite-stedaci-vo-kavadarci-baraat-pogolem-angazman-od-ojo-i-supervizija-od-nb-za-stedilnicata-fulm.html",
-      "image": "https://fokus.mk/wp-content/uploads/2026/12/images-1.webp",
-      "date": "Sun, 06 Dec 2026 17:06:16 +0000"
+      "url": "https://time.mk/c/5cc28dae51/od-27-stepeni-do-10-noemvri-vo-makedonija-donese-vistinski-vremenski-sok.html",
+      "image": "http://press24.mk/wp-content/uploads/ndb-featured/87199.jpg",
+      "date": "Mon, 07 Dec 2026 09:36:20 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Гестикулацијата не беше за омаловажување на колешката, вели претседателот на Советот на Општина Кочани | 360 степени",
+      "title": "Биткоинот се стабилизира по уверувањата дека нема директна закана од ВИ | Bloomberg Adria",
       "description": "",
-      "url": "https://time.mk/c/7db21faac7/gestikulacijata-ne-bese-za-omalovazuvanje-na-koleskata-veli-pretsedatelot-na-sovetot-na-opstina-kocani.html",
-      "image": "https://360stepeni.mk/wp-content/uploads/2026/12/Aleksandar-Andov.png",
-      "date": "Sun, 06 Dec 2026 20:06:25 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Time.mk - Sport",
-      "title": "Омерагиќ: Никогаш не сме имале лесен пат, мораме да веруваме | Дерби",
-      "description": "",
-      "url": "https://time.mk/c/ebd53eb3ca/omeragik-nikogas-ne-sme-imale-lesen-pat-morame-da-veruvame.html",
-      "image": "https://derbi.mk/wp-content/uploads/2026/12/masar-omeragic-6-12-26-1024x683.jpg",
-      "date": "Sun, 06 Dec 2026 20:30:18 +0000"
+      "url": "https://time.mk/c/d43bfdcd39/bitkoinot-se-stabilizira-po-uveruvanjata-deka-nema-direktna-zakana-od-vi.html",
+      "image": "https://mk.bloombergadria.com/data/images/2026-12-05/122056_477774131_f.jpg?timestamp=1796598000",
+      "date": "Mon, 07 Dec 2026 09:12:21 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Тетово веќе 25 години е без жичара до Попова Шапка, изградбата на нова би чинела над 25 милиони евра | Мета",
+      "title": "Мицкоски во Катар нуди струја, а дома граѓаните седат во студ и мрак – ЕВН со милионски профити, народот со прегорени апарати | Антропол",
       "description": "",
-      "url": "https://time.mk/c/66f7742801/tetovo-veke-25-godini-e-bez-zicara-do-popova-sapka-izgradbata-na-nova-bi-cinela-nad-25-milioni-evra.html",
-      "image": "https://meta.mk/wp-content/uploads/2026/12/popova-sapka-portalb-2023-800x450.webp",
-      "date": "Sun, 06 Dec 2026 12:56:19 +0000"
+      "url": "https://time.mk/c/4333fde892/mickoski-vo-katar-nudi-struja-a-doma-gragjanite-sedat-vo-stud-i-mrak-evn-so-milionski-profiti-narodot-so-pregoreni-aparati.html",
+      "image": "https://antropol.mk/wp-content/uploads/2026/12/screenshot-2026-12-07-101203-1.webp",
+      "date": "Mon, 07 Dec 2026 09:14:20 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Муамет Хоџа си заминува од Министерството за животна средина | Слободен Печат",
+      "title": "Велес во празнично руво – градот блесна во новогодишен сјај | Скопје1",
       "description": "",
-      "url": "https://time.mk/c/45635a0fbf/muamet-hodza-si-zaminuva-od-ministerstvoto-za-zivotna-sredina.html",
-      "image": "https://www.slobodenpecat.mk/wp-content/uploads/2026/10/muamet-hodza-300x174.jpg",
-      "date": "Sun, 06 Dec 2026 20:18:18 +0000"
+      "url": "https://time.mk/c/7d86b5d488/veles-vo-praznicno-ruvo-gradot-blesna-vo-novogodisen-sjaj.html",
+      "image": "https://fls-a0a6331f-aa52-4911-bb98-f749c6b695c6.laravel.cloud/89018/conversions/text-max.jpg",
+      "date": "Mon, 07 Dec 2026 08:42:22 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Синдикатот на Македонија доби меѓународна синдикална поддршка | 24 Вести",
+      "title": "Речиси 747.000 патници плус – Скопје стигна до 153 по лет, Охрид бележи 27 отсто повеќе летови | Пари",
       "description": "",
-      "url": "https://time.mk/c/0059e88203/sindikatot-na-makedonija-dobi-megjunarodna-sindikalna-poddrska.html",
-      "image": "https://res.cloudinary.com/dlkdvlfyo/image/upload/v1796572730/kmw9iazx5eo4qbef767d.jpg",
-      "date": "Sun, 06 Dec 2026 16:00:27 +0000"
+      "url": "https://time.mk/c/2c9c15216d/recisi-747-000-patnici-plus-skopje-stigna-do-153-po-let-ohrid-belezi-27-otsto-poveke-letovi.html",
+      "image": "http://pari.com.mk/wp-content/uploads/2023/02/Megunaroden-Aerodrom-Skopje-01.jpg",
+      "date": "Mon, 07 Dec 2026 07:22:41 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Шеста аукција за „Алта банка“ Битола: Пакетот акции утре се нуди за 13,52 милиони евра | 4NEWS",
+      "title": "Еден месец од откривањето на аферата „ФУЛМ“: Обвинителството интензивно презема истражни дејствија, се повикуваат штедачи на разговор | Фактор",
       "description": "",
-      "url": "https://time.mk/c/aaf7b9cd1b/sesta-aukcija-za-alta-banka-bitola-paketot-akcii-utre-se-nudi-za-13-52-milioni-evra.html",
-      "image": "https://4news.mk/wp-content/uploads/2026/10/alta-banka-bitola-gragani-768x1024.avif",
-      "date": "Sun, 06 Dec 2026 19:18:16 +0000"
+      "url": "https://time.mk/c/ccdb2c0407/eden-mesec-od-otkrivanjeto-na-aferata-fulm-obvinitelstvoto-intenzivno-prezema-istrazni-dejstvija-se-povikuvaat-stedaci-na-razgovor.html",
+      "image": "https://faktor.mk/media/main/2026/12/20261207094413.jpg",
+      "date": "Mon, 07 Dec 2026 08:46:20 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Голомразицата ја прекина наставата во дел од училиштата и факултетите во Србија | Слободен Печат",
+      "title": "Вучиќ повторно тврди дека сакаат да го убијат | Макфакс",
       "description": "",
-      "url": "https://time.mk/c/17bed6e51b/golomrazicata-ja-prekina-nastavata-vo-del-od-ucilistata-i-fakultetite-vo-srbija.html",
-      "image": "https://www.slobodenpecat.mk/wp-content/uploads/2026/12/golomazica-278x300.jpg",
-      "date": "Sun, 06 Dec 2026 23:06:16 +0000"
+      "url": "https://time.mk/c/174173af18/vucik-povtorno-tvrdi-deka-sakaat-da-go-ubijat.html",
+      "image": "https://makfax.com.mk/wp-content/uploads/2026/12/14451179.webp",
+      "date": "Mon, 07 Dec 2026 09:04:18 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Претседателски избори во Србија: РИК официјално ја потврди кандидатурата на Ивица Дачиќ | Вечер Прес",
+      "title": "Кој влегува во трката за претседател на Србија? | Независен",
       "description": "",
-      "url": "https://time.mk/c/ac54f2994c/pretsedatelski-izbori-vo-srbija-rik-oficijalno-ja-potvrdi-kandidaturata-na-ivica-dacik.html",
-      "image": "https://www.vecer.press/wp-content/uploads/2026/12/dacic-print-1.jpg",
-      "date": "Sun, 06 Dec 2026 17:12:16 +0000"
+      "url": "https://time.mk/c/74ce523454/koj-vleguva-vo-trkata-za-pretsedatel-na-srbija.html",
+      "image": "https://nezavisen.mk/wp-content/uploads/2022/04/srbija-zname.jpg",
+      "date": "Mon, 07 Dec 2026 08:58:18 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "„Асошиејтед прес“: Хутите ја нападнаа кулата „Ал Фајсалија“ во Ријад | Вечер Прес",
+      "title": "Кој е Гади Ајзенкот, генералот што ќе ѝ стави крај на ерата на Нетанјаху? | Слободен Печат",
       "description": "",
-      "url": "https://time.mk/c/cc3aa3ecbf/asosiejted-pres-hutite-ja-napadnaa-kulata-al-fajsalija-vo-rijad.html",
-      "image": "https://www.vecer.press/wp-content/uploads/2026/12/all_faisaliah_tower_riyadh_2023.jpeg",
-      "date": "Sun, 06 Dec 2026 17:44:18 +0000"
+      "url": "https://time.mk/c/3b27711f0c/koj-e-gadi-ajzenkot-generalot-sto-ke-i-stavi-kraj-na-erata-na-netanjahu.html",
+      "image": "https://www.slobodenpecat.mk/wp-content/uploads/2026/10/gadi-ajzenkot-300x197.jpg",
+      "date": "Mon, 07 Dec 2026 10:08:25 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "🎥 ЛЕ ПЕН ПРЕДЛОЖИ СОЈУЗ НА ПАРИЗ, РИМ И МАДРИД ЗА ЕВРОПСКА РЕНЕСАНСА Во Рим се разговараше за новиот политички курс на Европската Унија | +инфо",
+      "title": "Американскиот авион со кој беше пренесен Мадуро ненајавено слета во Москва | Слободен Печат",
       "description": "",
-      "url": "https://time.mk/c/9f0382029a/le-pen-predlozi-sojuz-na-pariz-rim-i-madrid-za-evropska-renesansa-vo-rim-se-razgovarase-za-noviot-politicki-kurs-na-evropskata-unija.html",
-      "image": "https://plusinfo.mk/wp-content/uploads/2026/12/marine-le-pen-giorgia-meloni.jpg",
-      "date": "Sun, 06 Dec 2026 20:46:20 +0000"
+      "url": "https://time.mk/c/c280c9b706/amerikanskiot-avion-so-koj-bese-prenesen-maduro-nenajaveno-sleta-vo-moskva.html",
+      "image": "https://www.slobodenpecat.mk/wp-content/uploads/2026/12/dc659eda-458a-4d67-a582-2f63323d63f6-300x172.png",
+      "date": "Mon, 07 Dec 2026 09:22:19 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Без струја среде студ: Волково, Хром и делови од Ѓорче Петров во мрак | Слободен Печат",
+      "title": "Дел од Гази Баба денеска без струја, прекини најавени и во Аеродром и Кисела Вода: Еве кои улици се опфатени | Скопје инфо",
       "description": "",
-      "url": "https://time.mk/c/9352b8e8dd/bez-struja-srede-stud-volkovo-hrom-i-delovi-od-gjorce-petrov-vo-mrak.html",
-      "image": "https://www.slobodenpecat.mk/wp-content/uploads/2019/12/skopje-bez-struja-300x162.jpg",
-      "date": "Sun, 06 Dec 2026 19:54:18 +0000"
+      "url": "https://time.mk/c/abbd215da7/del-od-gazi-baba-deneska-bez-struja-prekini-najaveni-i-vo-aerodrom-i-kisela-voda-eve-koi-ulici-se-opfateni.html",
+      "image": "https://skopjeinfo.mk/sites/default/files/styles/large/public/article/teaser-images/2026/dekemvri/image-266358.jpg?itok=8artXkX9",
+      "date": "Mon, 07 Dec 2026 07:08:24 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "НЕКОИ МАКЕДОНСКИ ГРАДОВИ БЕА СИНОНИМ ЗА ЧИСТ ВОЗДУХ: Состојбата се менува од ден на ден, еве каков е квалитетот на воздухот | Фактор",
+      "title": "ВИДЕО | Се чистат, па се полнат — дивите депонии во Охрид и во Струга се вртат во маѓепсан круг | Слободен Печат",
       "description": "",
-      "url": "https://time.mk/c/52b26366b9/nekoi-makedonski-gradovi-bea-sinonim-za-cist-vozduh-sostojbata-se-menuva-od-den-na-den-eve-kakov-e-kvalitetot-na-vozduhot.html",
-      "image": "https://faktor.mk/media/main/2026/12/20261206154503.jpg",
-      "date": "Sun, 06 Dec 2026 14:46:20 +0000"
+      "url": "https://time.mk/c/934b4fd089/video-se-cistat-pa-se-polnat-divite-deponii-vo-ohrid-i-vo-struga-se-vrtat-vo-magjepsan-krug.html",
+      "image": "https://www.slobodenpecat.mk/wp-content/uploads/2026/12/Deponii-kaj-Peleshec-printscreen-od-Lokal-Aktiv-300x164.jpg",
+      "date": "Mon, 07 Dec 2026 08:56:25 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "(Видео) Возачот кој удри во бетонска жардиниера кај „Континентал“ имал 1,32 промили алкохол во крвта - МВР со детали | Скопје1",
+      "title": "(Видео) Почина затвореник во „Идризово“, избувна бунт, предизвикан е и пожар | Скопје1",
       "description": "",
-      "url": "https://time.mk/c/9f9d7d6a6f/video-vozacot-koj-udri-vo-betonska-zardiniera-kaj-kontinental-imal-1-32-promili-alkohol-vo-krvta-mvr-so-detali.html",
-      "image": "https://fls-a0a6331f-aa52-4911-bb98-f749c6b695c6.laravel.cloud/89014/conversions/text-max.jpg",
-      "date": "Sun, 06 Dec 2026 22:06:17 +0000"
+      "url": "https://time.mk/c/37a47fa031/video-pocina-zatvorenik-vo-idrizovo-izbuvna-bunt-predizvikan-e-i-pozar.html",
+      "image": "https://fls-a0a6331f-aa52-4911-bb98-f749c6b695c6.laravel.cloud/88602/conversions/text-max.jpg",
+      "date": "Mon, 07 Dec 2026 10:14:19 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "ЗГРИЖЕНО ЕДНОМЕСЕЧНО БЕБЕ ВО БИТОЛА И ОДНЕСЕНО НА МЕДИЦИНСКИ ПРЕГЛЕД ОТКАКО ТАТКОТО ЈА ПРИЈАВИЛ МАЈКАТА ЗА СЕМЕЈНО НАСИЛСТВО | Сакам да кажам",
+      "title": "Претрес во Свети Николе: двајца уапсени, еден приведен, пронајдени дрога и пиротехнички средства | Макфакс",
       "description": "",
-      "url": "https://time.mk/c/c1e9f46286/zgrizeno-ednomesecno-bebe-vo-bitola-i-odneseno-na-medicinski-pregled-otkako-tatkoto-ja-prijavil-majkata-za-semejno-nasilstvo.html",
-      "image": "https://sdk.mk/wp-content/uploads/2023/06/klinicka-bolnica-bitola-832893829.jpg",
-      "date": "Sun, 06 Dec 2026 11:54:16 +0000"
+      "url": "https://time.mk/c/f2ae5ef3ad/pretres-vo-sveti-nikole-dvajca-uapseni-eden-priveden-pronajdeni-droga-i-pirotehnicki-sredstva.html",
+      "image": "https://makfax.com.mk/wp-content/uploads/2026/12/petardi-apsenje-fotomvr.webp",
+      "date": "Mon, 07 Dec 2026 10:00:30 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "(Галерија) „Градот што верува во чуда“: Штип украсен новогодишно, настапија „2 Бона“ стартуваше и базарот | еМагазин",
+      "title": "Митрополитот Георгиј ќе богослужи на Плаошник, а на празникот на Свети Климент ќе ја предводи најголемата литија низ Охрид | Религија",
       "description": "",
-      "url": "https://time.mk/c/4d387d5fb9/galerija-gradot-sto-veruva-vo-cuda-stip-ukrasen-novogodisno-nastapija-2-bona-startuvase-i-bazarot.html",
-      "image": "https://emagazin.mk/wp-content/uploads/2026/12/stip-naslovna-300x200.jpg",
-      "date": "Sun, 06 Dec 2026 16:38:19 +0000"
+      "url": "https://time.mk/c/9c53f5afaf/mitropolitot-georgij-ke-bogosluzi-na-plaosnik-a-na-praznikot-na-sveti-kliment-ke-ja-predvodi-najgolemata-litija-niz-ohrid.html",
+      "image": "https://religija.mk/wp-content/uploads/2025/09/Georgij-dke-1-300x200.jpg",
+      "date": "Mon, 07 Dec 2026 09:02:19 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Во Издеглавје осветени темелите на нов храм посветен на Света Петка | Религија",
+      "title": "Левица: Општинската градежна инспекција донесла скандалозно решение со кое на „непознат субјект на надзор НН“ му наредува сам да го отстрани потпорниот ѕид кај „Ајван плажа“! | OhridPress",
       "description": "",
-      "url": "https://time.mk/c/16a054d7e0/vo-izdeglavje-osveteni-temelite-na-nov-hram-posveten-na-sveta-petka.html",
-      "image": "https://religija.mk/wp-content/uploads/2026/12/izdeglavje-1-300x234.png",
-      "date": "Sun, 06 Dec 2026 16:34:17 +0000"
+      "url": "https://time.mk/c/413475269d/levica-opstinskata-gradezna-inspekcija-donesla-skandalozno-resenie-so-koe-na-nepoznat-subjekt-na-nadzor-nn-mu-nareduva-sam-da-go-otstrani-potporniot-zid-kaj-ajvan-plaza.html",
+      "image": "https://ohridpress.com.mk/wp-content/uploads/2026/10/levica-stab-ohrid-jane-sandanski.jpg",
+      "date": "Mon, 07 Dec 2026 08:42:22 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "ВИДЕО | Уметници после опера во МОБ си ги бараат правата – нашите работнички права беа укинати, напаѓани сме, навредувани и деградирани | Слободен Печат",
+      "title": "(Фото) Со музика и светлосни инсталации во КИЦ Тирана одбележан празникот Св. Климент Охридски | Макфакс",
       "description": "",
-      "url": "https://time.mk/c/a063fda582/video-umetnici-posle-opera-vo-mob-si-gi-baraat-pravata-nasite-rabotnicki-prava-bea-ukinati-napagjani-sme-navreduvani-i-degradirani.html",
-      "image": "https://www.slobodenpecat.mk/wp-content/uploads/2026/12/Screenshot-2026-12-06-at-13.00.40-300x139.png",
-      "date": "Sun, 06 Dec 2026 12:02:17 +0000"
+      "url": "https://time.mk/c/8c7a334781/foto-so-muzika-i-svetlosni-instalacii-vo-kic-tirana-odbelezan-praznikot-sv-kliment-ohridski.html",
+      "image": "https://makfax.com.mk/wp-content/uploads/2026/12/koncert-svetlosni-instalacii-kic-tirana-2.webp",
+      "date": "Mon, 07 Dec 2026 08:46:20 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Сталоне откри за која сцена од „Роки“ морал да се избори и што помислил кога го видел актерот што го глуми | Таратур",
+      "title": "Проф. д-р МАРКО КИТЕВСКИ: Свети Климент светозарно сонце за Словените | Вечер Прес",
       "description": "",
-      "url": "https://time.mk/c/22daa36224/stalone-otkri-za-koja-scena-od-roki-moral-da-se-izbori-i-sto-pomislil-koga-go-videl-akterot-sto-go-glumi.html",
-      "image": "https://www.taratur.com/wp-content/uploads/2026/12/stallone-i-play-rocky-850x491.webp",
-      "date": "Sun, 06 Dec 2026 18:50:26 +0000"
+      "url": "https://time.mk/c/ab1144637c/prof-d-r-marko-kitevski-sveti-kliment-svetozarno-sonce-za-slovenite.html",
+      "image": "https://www.vecer.press/wp-content/uploads/2026/12/dscf0097-scaled.jpg",
+      "date": "Mon, 07 Dec 2026 07:24:21 +0000"
     }
   ],
   "de": [
@@ -332,7 +332,7 @@
       "source": "Tarnkappe",
       "title": "hide.me VPN: 29 Monate zum Sonderpreis – was taugt das Angebot? (Anzeige)",
       "description": "hide.me VPN im Weihnachtsangebot: 29 Monate Premium für 69,99 € netto. Wir prüfen Preisgarantie, No-Logs-Versprechen & Sicherheitsfunktionen. Der Artikel hide.me VPN: 29 Monate zum Sonderpreis – was taugt das Angebot? (Anzeige) erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/werbung/hide-me-vpn-29-monate-sonderpreis-336659.html",
+      "url": "https://tarnkappe.info/werbung/hide-me-vpn-xmas-2027-sonderpreis-336659.html",
       "image": "https://cdn.tarnkappe.info/wp-content/uploads/Use-AI-Image-Dec-3-2026-16_20_55.png",
       "date": "Thu, 03 Dec 2026 16:42:05 +0000"
     },
@@ -455,6 +455,24 @@
     }
   ],
   "eng": [
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "OpenAI’s Mysterious Physical Product Is Reportedly Dots-Based",
+      "description": "Past rumors have said it's donut-shaped. And that it moves.",
+      "url": "https://gizmodo.com/openais-mysterious-physical-product-is-reportedly-dots-based-2000849531",
+      "image": "https://gizmodo.com/app/uploads/2026/09/DotsImage-1280x853.jpg",
+      "date": "Mon, 07 Dec 2026 10:00:26 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "‘Spider-Man: Beyond the Spider-Verse’ Has a Stunning First Trailer",
+      "description": "Featuring the voices of Shameik Moore, Brian Tyree Henry, Oscar Isaac, Hailee Steinfeld, and more, it opens June 18, 2027.",
+      "url": "https://gizmodo.com/spider-man-beyond-spider-verse-trailer-2000849374",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Beyond-Spider-Verse-group-1280x853.jpg",
+      "date": "Mon, 07 Dec 2026 08:15:34 +0000"
+    },
     {
       "category": "eng",
       "source": "Gizmodo",
@@ -616,24 +634,6 @@
       "url": "https://gizmodo.com/if-you-took-a-shot-every-time-jensen-huang-said-i-do-not-recall-to-congress-youd-be-dead-before-lunch-2000849447",
       "image": "https://gizmodo.com/app/uploads/2026/12/jensen-huang-testimony-1280x853.jpg",
       "date": "Sat, 05 Dec 2026 04:39:15 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Trump Media Forced to Cough Up $25 Million to Cover Margin Call After Bitcoin Crash: Report",
-      "description": "It's not clear what this company meaningfully does other than ride crypto prices and torch investors' money.",
-      "url": "https://gizmodo.com/trump-media-forced-to-cough-up-25-million-to-cover-margin-call-after-bitcoin-crash-report-2000849434",
-      "image": "https://gizmodo.com/app/uploads/2024/10/Truth-Social-on-a-mobile-phone--1024x683.jpg",
-      "date": "Sat, 05 Dec 2026 02:50:44 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "OpenAI Has a New North Star, and It’s Not More Users",
-      "description": "OpenAI is reportedly missing internal revenue targets, and its execs are getting worried about the upcoming IPO.",
-      "url": "https://gizmodo.com/openai-has-a-new-north-star-and-its-not-more-users-2000849290",
-      "image": "https://gizmodo.com/app/uploads/2026/12/altman-and-brockman-1280x853.jpg",
-      "date": "Sat, 05 Dec 2026 00:59:02 +0000"
     },
     {
       "category": "eng",
@@ -901,6 +901,33 @@
     {
       "category": "starwars",
       "source": "Jedi News",
+      "title": "Planet Leia Episode 31: It’s not over yet",
+      "description": "Get to know the Fantha Trackers from Planet Leia, here's episode 31 of their podcast. The post Planet Leia Episode 31: It’s not over yet appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/podcasts/articles/planet-leia-episode-31-its-not-over-yet/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2019/07/Planet-Leia-FT-300x201.jpg",
+      "date": "Mon, 07 Dec 2026 07:31:16 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Jedi News",
+      "title": "This Weeks Publications – 7th December 2026",
+      "description": "Welcome to week 49 of 2026 and our list detailing what new publications to expect from a galaxy far, far away. The post This Weeks Publications – 7th December 2026 appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/literature/articles/this-weeks-publications-7th-december-2026/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/TBoBF7-FI-300x201.jpg",
+      "date": "Mon, 07 Dec 2026 05:01:53 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Jedi News",
+      "title": "Ezra and Kanan’s Lightsaber Duel Vs. The Inquisitor | Star Wars Rebels | Star Wars Kids",
+      "description": "Ezra and Kanan’s lightsaber duel vs. the Grand Inquisitor in this clip from Star Wars Rebels! Stream Star Wars Rebels on Disney+. The post Ezra and Kanan’s Lightsaber Duel Vs. The Inquisitor | Star Wars Rebels | Star Wars Kids appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/film-music-tv/articles/ezra-and-kanans-lightsaber-duel-vs-the-inquisitor-star-wars-rebels-star-wars-kids/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/maxresdefault-11-300x169.jpg",
+      "date": "Mon, 07 Dec 2026 00:07:49 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Jedi News",
       "title": "Rebel Force Radio: First Look | Star Wars: Starfighter Teaser Trailer Reaction",
       "description": "Join Jimmy and Jason on Rebel Force Radio as they discuss the latest Star Wars news. The post Rebel Force Radio: First Look | Star Wars: Starfighter Teaser Trailer Reaction appeared first on Jedi News .",
       "url": "https://www.jedinews.com/podcasts/articles/rebel-force-radio-first-look-star-wars-starfighter-teaser-trailer-reaction/",
@@ -969,33 +996,6 @@
       "url": "https://www.jedinews.com/collecting/articles/lego-star-wars-advent-calendar-2026-day-5/",
       "image": "https://www.jedinews.com/wp-content/uploads/2026/11/LEGO-Star-Wars-Advent-DAY-5-26-300x201.jpg",
       "date": "Sat, 05 Dec 2026 16:00:30 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "Disney Droid Factory Continues into 2027 with R4-E1 from A New Hope on January 8th",
-      "description": "After the final release in the second series of Disney Droid Factory astromechs yesterday, we already have confirmation that the releases will continue into 2027 with R4-E1 from A New Hope, the first release in the third series, available from January 8th. The post Disney Droid Factory Continues into 2027 with R4-E1 from A New Hope on January 8th appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/collecting/articles/disney-droid-factory-continues-into-2027-with-r4-e1-from-a-new-hope-on-january-8th/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/Disney-Droid-Factory-R4-E1-Dec26-300x201.jpg",
-      "date": "Sat, 05 Dec 2026 14:36:21 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "LEGO CITY and Marvel Advent Calendars 2026 – Day 5",
-      "description": "We open the fifth doors of the LEGO CITY (60510) and LEGO Marvel Advent (76340) Calendars for 2026. The post LEGO CITY and Marvel Advent Calendars 2026 – Day 5 appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/collecting/articles/lego-city-and-marvel-advent-calendars-2026-day-5/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/11/LEGO-CITY-Marvel-Advent-DAY-5-26-300x201.jpg",
-      "date": "Sat, 05 Dec 2026 14:00:39 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "C-3PO’s Sacrifice in Babu Frik’s Workshop | Star Wars: The Rise of Skywalker | Official Clip",
-      "description": "On a visit to Babu Frik's repair shop, the Anzellan reveals a way to bypass the block for C-3PO to translate a forbidden Sith language, but it involves wiping the protocol droid's memory completely. Stream Star Wars: The Rise of Skywalker on Disney+. The post C-3PO’s Sacrifice in Babu Frik’s Workshop | Star Wars: The Rise of Skywalker | Official Clip appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/film-music-tv/articles/c-3pos-sacrifice-in-babu-friks-workshop-star-wars-the-rise-of-skywalker-official-clip/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/maxresdefault-9-300x169.jpg",
-      "date": "Sat, 05 Dec 2026 12:34:07 +0000"
     }
   ],
   "youtube": [
