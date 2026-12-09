@@ -1,6 +1,69 @@
 {
-  "updated": "2026-12-09T06:59:07.817719+00:00",
+  "updated": "2026-12-09T22:17:33.852896+00:00",
   "mkd": [
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "OneDrive добива посебна папка за кратенки и полесно пронаоѓање на библиотеките со документи",
+      "description": "Microsoft објави неколку промени во OneDrive на веб, iOS, Windows и macOS што треба да го олеснат пронаоѓањето на документите на кои работат повеќе луѓе. Според објавата на блогот на OneDrive, сите функции се веќе достапни на платформите за кои се наменети. Најголемата новост е делот „Libraries“, кој на едно место ги собира библиотеките со […]",
+      "url": "https://smartportal.mk/novosti/softver-prog/onedrive-dobiva-posebna-papka-za-kratenki/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/WebBlogPost_Banner_Event-150x150.webp",
+      "date": "Wed, 09 Dec 2026 12:59:34 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "Бесплатниот Ely Office ја користи основата на LibreOffice, но има сосема нов изглед и дополнителни апликации",
+      "description": "Ely Office, бесплатен пакет за канцелариско работење со отворен код објавен во октомври, на GitHub има околу 2.000 ѕвезди, а според страницата на проектот е преземен над 100.000 пати. За разлика од LibreOffice, кој останува верен на класичниот изглед и без вградена вештачка интелигенција, Ely Office ја зема само неговата основа за документите. Тоа значи […]",
+      "url": "https://smartportal.mk/novosti/softver-prog/ely-office/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/ely-office-1-150x150.webp",
+      "date": "Wed, 09 Dec 2026 12:49:25 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "Поради скапата меморија, Microsoft сака Windows 11 да работи подобро на постоечките компјутери",
+      "description": "На сесијата за квалитетот на Windows на конференцијата Ignite во ноември, Иан Легроу, корпоративен потпретседател задолжен за јадрото на Windows, рече дека често слушаат како компаниите мораат да ги зголемуваат хардверските стандарди за системот да остане брз. „И сакаме тоа да го смениме“, додаде тој. Причината ја кажа директно. „Сите го знаеме ова. Цените на […]",
+      "url": "https://smartportal.mk/novosti/operativni-sistemi/microsoft-saka-windows-11-da-raboti-podobro-na-postoeckite-kompjuteri/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/08/daniel-romero-MBm5AtVdiVY-unsplash-f-150x150.webp",
+      "date": "Wed, 09 Dec 2026 12:35:33 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "Arke е нов бесплатен менаџер на датотеки за Windows, побрз од File Explorer според програмерот",
+      "description": "Додека Microsoft во Windows 11 воведува нови контекстуални менија и работи на модерни верзии на старите прозорци, независните програмери нудат свои замени за File Explorer. Една од најновите е Arke, бесплатен менаџер на датотеки со отворен код за Windows 10 и 11, за кој последниве денови пишуваа повеќе технолошки медиуми. Arke е напишан во програмскиот […]",
+      "url": "https://smartportal.mk/novosti/softver-prog/arke-nov-besplaten-menadzer-na-datoteki-za-windows/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/arke-hero-150x150.webp",
+      "date": "Wed, 09 Dec 2026 12:04:33 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "Google го претстави Nano Banana 3, модел што ги дели сликите на слоеви за уредување",
+      "description": "Google вчера го претстави Nano Banana 3, новата верзија на нивниот модел за генерирање и уредување слики, по Nano Banana 2 и октомвриската надградба 2.1. Компанијата го нарекува нивниот најдобар и најпрецизен модел за слики досега, а најголемата промена е во уредувањето, односно моделот сега ги препознава поединечните објекти во сликата и може да ги […]",
+      "url": "https://smartportal.mk/novosti/ai/google-go-pretstavi-nano-banana-3/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/nano-banana__blog-header-no-bran.width-2200.format-webp-150x150.webp",
+      "date": "Wed, 09 Dec 2026 10:18:47 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "Докторанд со Claude пронајде нов кандидат за џуџеста планета во стари снимки од телескопи",
+      "description": "Anthropic објави текст во кој Нолан Коблишке, докторанд по астрофизика на Универзитетот во Торонто кој инаку ги проучува галаксиите, опишува како со помош на Claude пронашол нов кандидат за џуџеста планета зад Нептун. Објектот бил скриен во јавно достапни снимки, некои направени уште во 2010 година. Кога во почетокот на ноември излезе Claude Fable 5.2, […]",
+      "url": "https://smartportal.mk/novosti/nauka-istrazuvanja/doktorand-so-claude-pronajde-nov-kandidat-za-dzudzesta-planeta/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/a3fe3ab239465365f0dd8896d8385530183aae86-150x150.webp",
+      "date": "Wed, 09 Dec 2026 10:02:52 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "Џон Просер го „прикажува“ iPhone 20 Pro со поскромен редизајн од првично планираниот",
+      "description": "Џон Просер, кој годинава веќе двапати го „прикажа“ јубилејниот iPhone, на 8 декември на својот YouTube канал „fpt.“ објави ново видео за iPhone 20 Pro. Според него, телефонот е помалку амбициозен отколку што Apple првично планирале. Раните прототипови наводно имале екран со изразено заоблени рабови, а Apple сакале Face ID и предната камера да ги […]",
+      "url": "https://smartportal.mk/novosti/smartfoni/jon-prosser-go-prikazuva-iphone-20-pro-so-poskromen-redizajn/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/maxresdefault-150x150.jpg",
+      "date": "Wed, 09 Dec 2026 09:42:30 +0000"
+    },
     {
       "category": "mkd",
       "source": "SmartPortal",
@@ -30,249 +93,204 @@
     },
     {
       "category": "mkd",
-      "source": "SmartPortal",
-      "title": "ChatGPT Work сега може да се најавува на веб-страници со лозинки зачувани во 1Password",
-      "description": "Корисниците на ChatGPT Work отсега можат да му дозволат на агентот да се најавува на веб-страници со лозинки зачувани во 1Password. Компанијата ја објави достапноста во понеделник, а OpenAI можноста ја наведе во белешките за новите верзии на ChatGPT уште на 2 декември, заедно со агентите dots. Според OpenAI, таа е достапна за претплатите Plus, […]",
-      "url": "https://smartportal.mk/novosti/ai/chatgpt-work-1password/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/chatgpt-1password-f-150x150.webp",
-      "date": "Tue, 08 Dec 2026 09:35:32 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Chrome и Edge планираат да прикажуваат предупредување на страниците чии сертификати зависат од еден широко користен тип клучеви",
-      "description": "Google објави дека од 15 март 2027 година Chrome планира да престане да им верува на клучевите на сертификациските тела („CA“) што користат ECDSA P-256, еден од најраспространетите типови клучеви на интернет. Посетителите на веб-страница чиј синџир на сертификати поминува низ таков клуч наместо страницата ќе добијат предупредување преку целиот екран. Microsoft следниот ден најави […]",
-      "url": "https://smartportal.mk/novosti/softver-prog/chrome-edge-predupreduvanje-siroko-koristen-tip-klucevi/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/https-written-blue-key-metallic-Depositphotos_388044322_XL-150x150.webp",
-      "date": "Mon, 07 Dec 2026 12:49:22 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Mercedes-Benz ќе ги поврзе паметните очила на Meta со автомобилите за приватни повици и навигација",
-      "description": "Mercedes-Benz и Meta најавија соработка со која паметните очила на Meta ќе се поврзуваат директно со „infotainment“ системот во автомобилите. Идејата е возачот сам да избере што ќе слуша само тој преку очилата, а што ќе продолжи да се слуша низ звучниците во кабината. Според Mercedes-Benz, преку очилата ќе одат упатствата од навигацијата, разговорите со […]",
-      "url": "https://smartportal.mk/novosti/uredi/mercedes-benz-ke-gi-povrze-pametnite-ocila-na-meta/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/LQqjFz84zjj6hnsV07BvwC4FDZWh06OkjXKS5MJT_thumb-150x150.webp",
-      "date": "Mon, 07 Dec 2026 12:35:57 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Yalqen е нов прелистувач за програмерите на Mac кој се нуди како замена за Arc",
-      "description": "Новиот прелистувач Yalqen беше преставен со објава на X што почнува со „Здраво, свету. Да, уште еден прелистувач. Знаеме.“. Станува збор за бесплатен прелистувач со отворен код за Mac, наменет пред сè за програмерите. Зад проектот стои Јашар Самед Ерол, програмер од Денизли, Турција, според неговиот GitHub профил, а кодот е јавен на GitHub под […]",
-      "url": "https://smartportal.mk/novosti/softver-prog/yalqen-nov-prelistuvac-programeri-na-mac/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/yalqen-website-150x150.webp",
-      "date": "Mon, 07 Dec 2026 12:21:33 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Компанијата што го развива Thunderbird го менува името во Thunderbird Technologies Corporation",
-      "description": "MZLA Technologies Corporation, компанијата која стои зад познатата апликација за е-пошта Thunderbird, го смени името во Thunderbird Technologies Corporation. Промената ја објави нејзиниот извршен директор Рајан Сајпс на 4 декември, со образложение дека организацијата добива име што ја одразува нејзината работа и дека сега е подготвена да го носи името Thunderbird на сè што гради. […]",
-      "url": "https://smartportal.mk/novosti/softver-prog/thunderbird-technologies-corporation/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/blog-banner-company-name-change.jpg-150x150.webp",
-      "date": "Mon, 07 Dec 2026 12:02:01 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Microsoft објави две бесплатни теми за Windows 11, изгледа со новите позадини",
-      "description": "Microsoft во Microsoft Store објави две нови бесплатни теми за Windows 11, Everyday Productivity и Premium Performance. Компанијата не ги најави со посебна објава, а на Premium Performance прв внимание привлече корисникот h0x0d на X. Според Microsoft Store, двете теми се објавени на 24 ноември и се означени како „Windows Dreamscape Theme“. Everyday Productivity е […]",
-      "url": "https://smartportal.mk/novosti/operativni-sistemi/microsoft-dve-novi-temi-za-windows-11/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/Screenshot-2026-12-07-124337-150x150.webp",
-      "date": "Mon, 07 Dec 2026 11:46:35 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Xbox програмерите добија алатка развиена од Valve за Linux која може да ги забрза игрите",
-      "description": "Microsoft во пакетот алатки за програмери на Xbox игри, Game Development Kit (GDK), додаде експериментален компајлер за „shader“ програмите, базиран на ACO од графичкиот проект со отворен код Mesa. Компанијата го претстави во објава на својот портал за програмери на 2 декември, а тој е дел од октомвриската верзија на GDK, иако може да се […]",
-      "url": "https://smartportal.mk/novosti/gejming/xbox-aco-shader-compiler/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/dhaka-bangladesh-may-2025-close-Depositphotos_811176396_XL-150x150.webp",
-      "date": "Mon, 07 Dec 2026 11:06:59 +0000"
+      "source": "Time.mk - All",
+      "title": "Од 400 амандмани поминаа само пет, што се смени во Буџетот за 2027? | Рацин",
+      "description": "",
+      "url": "https://time.mk/c/b80179d72c/od-400-amandmani-pominaa-samo-pet-sto-se-smeni-vo-budzetot-za-2027.html",
+      "image": "https://racin.mk/wp-content/uploads/2026/11/studentski-obrok-sobranie-848x442.jpg?x45815",
+      "date": "Wed, 09 Dec 2026 21:38:18 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Првиот премиер од АфД состави влада само од мажи: „Полот не беше критериум“ | Трн",
+      "title": "КРИТИКИ ЗА МЕРЦ ПО СОМНЕЖИТЕ ДЕКА ПРАТЕНИЦИ ОД НЕГОВАТА ПАРТИЈА Ѝ ПОМОГНАЛЕ НА КРАЈНАТА ДЕСНИЦА ДА ДОЈДЕ НА ВЛАСТ ВО САКСОНИЈА-АНХАЛТ | Сакам да кажам",
       "description": "",
-      "url": "https://time.mk/c/bb3bdde60e/prviot-premier-od-afd-sostavi-vlada-samo-od-mazi-polot-ne-bese-kriterium.html",
-      "image": "https://trn.mk/wp-content/uploads/2026/12/14506178.jpg",
-      "date": "Wed, 09 Dec 2026 06:48:24 +0000"
+      "url": "https://time.mk/c/c76953248f/kritiki-za-merc-po-somnezite-deka-pratenici-od-negovata-partija-i-pomognale-na-krajnata-desnica-da-dojde-na-vlast-vo-saksonija-anhalt.html",
+      "image": "https://sdk.mk/wp-content/uploads/2026/12/merts-dpa76.jpeg",
+      "date": "Wed, 09 Dec 2026 18:22:17 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Time.mk - Sport",
+      "title": "ЛШ: СТРАШЕН е овој Мбапе, СТРАШЕН е овој Реал! | SportSport",
+      "description": "",
+      "url": "https://time.mk/c/8f48654601/ls-strasen-e-ovoj-mbape-strasen-e-ovoj-real.html",
+      "image": "https://sportsport.mk/wp-content/uploads/2026/12/Mbape-na-Emirejts-150x150.png",
+      "date": "Wed, 09 Dec 2026 22:10:25 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Колку чинат новите 11,5 километри автопат? Целиот проект достигна 803 милиони евра | Бизнис Вести",
+      "title": "Русија тврди дека стигнала до градот Запорожје, Украина ги отфрли таквите наводи | Независен",
       "description": "",
-      "url": "https://time.mk/c/a2bafa2ca3/kolku-cinat-novite-11-5-kilometri-avtopat-celiot-proekt-dostigna-803-milioni-evra.html",
-      "image": "https://biznisvesti.mk/wp-content/uploads/2026/12/pat-300x176.jpg",
-      "date": "Wed, 09 Dec 2026 05:30:27 +0000"
+      "url": "https://time.mk/c/e243e07ab7/rusija-tvrdi-deka-stignala-do-gradot-zaporozje-ukraina-gi-otfrli-takvite-navodi.html",
+      "image": "https://nezavisen.mk/wp-content/uploads/2026/12/Zaporozje-1024x993.jpg",
+      "date": "Wed, 09 Dec 2026 15:58:20 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Денес се слави Св. Георгиј Победоносец - Заштитник на народот од зло, страв и неправда | Црнобело",
+      "title": "Чучуљ: Оформен предмет за тендерите во ЕСМ, ЕК бара поголема проактивност од ДКСК, но тоа не значи дека Комисијата не постапува | 24 Вести",
       "description": "",
-      "url": "https://time.mk/c/bc94cd5a78/denes-se-slavi-sv-georgij-pobedonosec-zastitnik-na-narodot-od-zlo-strav-i-nepravda.html",
-      "image": "https://www.crnobelo.com/images/stories/2026/12/1035/sveti-gjorgjija-posen-na-9-dekemvri-zoshto-se-slavi-koi-se-obichaite-i-koj-praznuva-imenden-poveke-01.jpg",
-      "date": "Wed, 09 Dec 2026 05:56:24 +0000"
+      "url": "https://time.mk/c/7609f9961b/cuculj-oformen-predmet-za-tenderite-vo-esm-ek-bara-pogolema-proaktivnost-od-dksk-no-toa-ne-znaci-deka-komisijata-ne-postapuva.html",
+      "image": "https://res.cloudinary.com/dlkdvlfyo/image/upload/v1796832482/nkljf3o5fbktuxyzjwhi.jpg",
+      "date": "Wed, 09 Dec 2026 16:12:24 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Парите од продажбата на Алта банка Битола одат во Србија, не во банката | Трн",
+      "title": "Семејното насилство е ужас без крај. Живеам во градот каде што живее и насилникот, сведоштво на жена-жртва во Собранието | Независен",
       "description": "",
-      "url": "https://time.mk/c/f70dc780e8/parite-od-prodazbata-na-alta-banka-bitola-odat-vo-srbija-ne-vo-bankata.html",
-      "image": "https://trn.mk/wp-content/uploads/2026/11/alta.jpg",
-      "date": "Wed, 09 Dec 2026 06:48:24 +0000"
+      "url": "https://time.mk/c/a722b8b846/semejnoto-nasilstvo-e-uzas-bez-kraj-ziveam-vo-gradot-kade-sto-zivee-i-nasilnikot-svedostvo-na-zena-zrtva-vo-sobranieto.html",
+      "image": "https://nezavisen.mk/wp-content/uploads/2026/12/gasi-zeni-zrtvi.jpg",
+      "date": "Wed, 09 Dec 2026 13:28:17 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Македонија без напредок во борбата против корупцијата: граѓаните ја плаќаат цената | Трн",
+      "title": "„Празниот фрижидер не познава партија“ – работниците утре на улица за плати од кои ќе можат да живеат | Трн",
       "description": "",
-      "url": "https://time.mk/c/53a048acd0/makedonija-bez-napredok-vo-borbata-protiv-korupcijata-gragjanite-ja-plakaat-cenata.html",
-      "image": "https://trn.mk/wp-content/uploads/2026/12/naslovna-1200×630@1x-1.png",
-      "date": "Wed, 09 Dec 2026 05:52:23 +0000"
+      "url": "https://time.mk/c/18bd942155/prazniot-frizider-ne-poznava-partija-rabotnicite-utre-na-ulica-za-plati-od-koi-ke-mozat-da-ziveat.html",
+      "image": "https://trn.mk/wp-content/uploads/2026/01/ssm-sindikat.jpg",
+      "date": "Wed, 09 Dec 2026 19:14:17 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Меѓународна конференција „Состојби, предизвици, институционална соработка и нови развојни перспективи“ | Бизнис Вести",
+      "title": "Николоски: Изградивме инженерско чудо на една од најтешките делници во државата | Скопје1",
       "description": "",
-      "url": "https://time.mk/c/b3aa1f8910/megjunarodna-konferencija-sostojbi-predizvici-institucionalna-sorabotka-i-novi-razvojni-perspektivi.html",
-      "image": "https://biznisvesti.mk/wp-content/uploads/2026/12/20261208122803_big_730x400_76-300x168.webp",
-      "date": "Wed, 09 Dec 2026 06:22:26 +0000"
+      "url": "https://time.mk/c/f12e2d37aa/nikoloski-izgradivme-inzenersko-cudo-na-edna-od-najteskite-delnici-vo-drzavata.html",
+      "image": "https://fls-a0a6331f-aa52-4911-bb98-f749c6b695c6.laravel.cloud/89155/conversions/text-max.jpg",
+      "date": "Wed, 09 Dec 2026 19:46:18 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Две просечни плати, а колку останува за Нова година? Декемвриските трошоци го јадат семејниот буџет пред јануарските сметки | Фактор",
+      "title": "Милатовиќ: Црна Гора повеќе не смее да попушти ниту милиметар кон Хрватска | Фокус",
       "description": "",
-      "url": "https://time.mk/c/fa50460e79/dve-prosecni-plati-a-kolku-ostanuva-za-nova-godina-dekemvriskite-trosoci-go-jadat-semejniot-budzet-pred-januarskite-smetki.html",
-      "image": "https://faktor.mk/media/main/2026/12/20261208213526.png",
-      "date": "Wed, 09 Dec 2026 06:46:16 +0000"
+      "url": "https://time.mk/c/8208441c25/milatovik-crna-gora-poveke-ne-smee-da-popusti-nitu-milimetar-kon-hrvatska.html",
+      "image": "https://fokus.mk/wp-content/uploads/2026/12/293924_cgora-bled-milatovic_f.webp",
+      "date": "Wed, 09 Dec 2026 21:14:16 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Скапата енергија ги притиска домаќинствата: Граѓаните штедат на храна, лекови и греење | Вечер Прес",
+      "title": "Кој е Југослав Гашиќ, идниот српски премиер? | Bloomberg Adria",
       "description": "",
-      "url": "https://time.mk/c/901b9dae39/skapata-energija-gi-pritiska-domakinstvata-gragjanite-stedat-na-hrana-lekovi-i-greenje.html",
-      "image": "https://www.vecer.press/wp-content/uploads/2026/12/struja-dalnovod-foto-unsplash.jpg",
-      "date": "Wed, 09 Dec 2026 06:50:21 +0000"
+      "url": "https://time.mk/c/9c697854a2/koj-e-jugoslav-gasik-idniot-srpski-premier.html",
+      "image": "https://mk.bloombergadria.com/data/images/2026-12-09/122357_screenshot-2026-12-09-110038_f.png?timestamp=1796770800",
+      "date": "Wed, 09 Dec 2026 10:32:25 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "ВИДЕО | Нов протест во Тирана: демонстрантите фрлаа молотови коктели кон полицијата, запалија контејнери и џамија | Слободен Печат",
+      "title": "Централната банка на САД ја зголеми референтната каматна стапка | Вечер Прес",
       "description": "",
-      "url": "https://time.mk/c/dd3d2d333b/video-nov-protest-vo-tirana-demonstrantite-frlaa-molotovi-kokteli-kon-policijata-zapalija-kontejneri-i-dzamija.html",
-      "image": "https://www.slobodenpecat.mk/wp-content/uploads/2026/12/tirana-300x153.jpg",
-      "date": "Tue, 08 Dec 2026 18:52:16 +0000"
+      "url": "https://time.mk/c/dc8aa1b511/centralnata-banka-na-sad-ja-zgolemi-referentnata-kamatna-stapka.html",
+      "image": "https://www.vecer.press/wp-content/uploads/2026/12/first_bank_of_the_united_states_philadelphia_pennsylvania_lccn2011633532_edited-696x542-1.jpg",
+      "date": "Wed, 09 Dec 2026 20:48:22 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "ХРВАТСКА ПОВЛЕКУВА КРАСТАВИЧКИ ОД ВАЛАНДОВО ПОРАДИ МНОГУ ПЕСТИЦИДИ | Сакам да кажам",
+      "title": "Рубио удри по Зеленски: „Неблагодарен е, Украина немаше да постои без САД“ | Скопје1",
       "description": "",
-      "url": "https://time.mk/c/57ce8b3130/hrvatska-povlekuva-krastavicki-od-valandovo-poradi-mnogu-pesticidi.html",
-      "image": "https://sdk.mk/wp-content/uploads/2026/12/Hrvatski-drzhaven-isnepktrat-ilustratsija.jpg",
-      "date": "Wed, 09 Dec 2026 06:50:21 +0000"
+      "url": "https://time.mk/c/4f8ee2aa58/rubio-udri-po-zelenski-neblagodaren-e-ukraina-nemase-da-postoi-bez-sad.html",
+      "image": "https://fls-a0a6331f-aa52-4911-bb98-f749c6b695c6.laravel.cloud/75540/conversions/text-max.jpg",
+      "date": "Wed, 09 Dec 2026 19:48:17 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Тринаесет лица повредени при напад врз облакодер во Ријад | Независен",
+      "title": "Македонија се гуши од Тетово до Берово: На 14 мерни места воздухот над дозволените граници | Трн",
       "description": "",
-      "url": "https://time.mk/c/c1aa86060f/trinaeset-lica-povredeni-pri-napad-vrz-oblakoder-vo-rijad.html",
-      "image": "https://nezavisen.mk/wp-content/uploads/2026/12/rijad.jpg",
-      "date": "Wed, 09 Dec 2026 06:40:24 +0000"
+      "url": "https://time.mk/c/d435db8f32/makedonija-se-gusi-od-tetovo-do-berovo-na-14-merni-mesta-vozduhot-nad-dozvolenite-granici.html",
+      "image": "https://trn.mk/wp-content/uploads/2024/12/zagaduvaњe.jpg",
+      "date": "Wed, 09 Dec 2026 17:30:26 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "„Познавај го својот клиент“ - дали „Енвидија“ го применила овој протокол? | Bloomberg Adria",
+      "title": "ВИДЕО: Новогодишната магија пристигнува во Скопје – започна празничното украсување на градот! | ТВ21",
       "description": "",
-      "url": "https://time.mk/c/cb20f79fce/poznavaj-go-svojot-klient-dali-envidija-go-primenila-ovoj-protokol.html",
-      "image": "https://mk.bloombergadria.com/data/images/2026-12-09/122320_478135319_f.jpg?timestamp=1796770800",
-      "date": "Wed, 09 Dec 2026 06:54:16 +0000"
+      "url": "https://time.mk/c/6e3fe1a024/video-novogodisnata-magija-pristignuva-vo-skopje-zapocna-praznicnoto-ukrasuvanje-na-gradot.html",
+      "image": "https://mk.tv21.tv/wp-content/uploads/2026/12/Screenshot_6-5-1024x664.jpg",
+      "date": "Wed, 09 Dec 2026 17:34:17 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Загадувањето трипати над препораките на СЗО, Скопје се гушеше во смог вчеравечер | Скопје инфо",
+      "title": "ОЈО објави детали за крвавото двојно убиство со секира во Скопје | Слободен Печат",
       "description": "",
-      "url": "https://time.mk/c/8cd45f7890/zagaduvanjeto-tripati-nad-preporakite-na-szo-skopje-se-gusese-vo-smog-vceravecer.html",
-      "image": "https://skopjeinfo.mk/sites/default/files/styles/large/public/article/teaser-images/2026/dekemvri/image-266487.jpg?itok=nZ_XOBms",
-      "date": "Wed, 09 Dec 2026 06:40:24 +0000"
+      "url": "https://time.mk/c/cfc4604326/ojo-objavi-detali-za-krvavoto-dvojno-ubistvo-so-sekira-vo-skopje.html",
+      "image": "https://www.slobodenpecat.mk/wp-content/uploads/2026/05/interventna-policija-2.jpg-300x167.png",
+      "date": "Wed, 09 Dec 2026 17:24:17 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Денес прекини на струјата во четири скопски општини – проверете дали сте на списокот | Скопје1",
+      "title": "Тошковски: Оваа година определени се 176 притвори за семејно насилство – повеќе отколку во претходните 10 години | Фокус",
       "description": "",
-      "url": "https://time.mk/c/f4e3908bea/denes-prekini-na-strujata-vo-cetiri-skopski-opstini-proverete-dali-ste-na-spisokot.html",
-      "image": "https://fls-a0a6331f-aa52-4911-bb98-f749c6b695c6.laravel.cloud/45015/conversions/eZy-Watermark_26-08-2023_12-39-30-3910PM-max.jpg",
-      "date": "Tue, 08 Dec 2026 15:46:41 +0000"
+      "url": "https://time.mk/c/edf83783a8/toskovski-ovaa-godina-opredeleni-se-176-pritvori-za-semejno-nasilstvo-poveke-otkolku-vo-prethodnite-10-godini.html",
+      "image": "https://fokus.mk/wp-content/uploads/2026/12/Screenshot_9-12-2026_214317_mia.mk.jpeg",
+      "date": "Wed, 09 Dec 2026 20:46:17 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Пожарот е изгаснат, но кризата во Идризово гори со години | Вечер Прес",
+      "title": "СО ПАРИ ОД ЕУ ЌЕ СЕ ИНСТАЛИРА ФОТОВОЛТАИЧЕН СИСТЕМ ВО ХИДРОСИСТЕМОТ „ЃАВАТО“ ЗА ДА СЕ ПОЛНИ ДОЈРАНСКОТО ЕЗЕРО | Сакам да кажам",
       "description": "",
-      "url": "https://time.mk/c/6edfcdc189/pozarot-e-izgasnat-no-krizata-vo-idrizovo-gori-so-godini.html",
-      "image": "https://www.vecer.press/wp-content/uploads/2026/12/vla_2519.jpg",
-      "date": "Tue, 08 Dec 2026 13:50:43 +0000"
+      "url": "https://time.mk/c/3559d4bb1d/so-pari-od-eu-ke-se-instalira-fotovoltaicen-sistem-vo-hidrosistemot-gjavato-za-da-se-polni-dojranskoto-ezero.html",
+      "image": "https://sdk.mk/wp-content/uploads/2026/12/dojranskoto-ezero-09.12.2026.jpg",
+      "date": "Wed, 09 Dec 2026 10:40:35 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "МВР со детали за двојното убиство во Скопје: Со секира ги убил мајка си и братот | Скопје1",
+      "title": "Битола блесна во новогодишно руво, празничната магија го разубави градот | ТВ21",
       "description": "",
-      "url": "https://time.mk/c/41208390ed/mvr-so-detali-za-dvojnoto-ubistvo-vo-skopje-so-sekira-gi-ubil-majka-si-i-bratot.html",
-      "image": "https://fls-a0a6331f-aa52-4911-bb98-f749c6b695c6.laravel.cloud/76871/conversions/text-max.jpg",
-      "date": "Tue, 08 Dec 2026 15:42:42 +0000"
+      "url": "https://time.mk/c/cfbea134f8/bitola-blesna-vo-novogodisno-ruvo-praznicnata-magija-go-razubavi-gradot.html",
+      "image": "https://mk.tv21.tv/wp-content/uploads/2026/12/938411507_1544285945431077_1412522961499876761_n-1-1024x576-1.jpg",
+      "date": "Wed, 09 Dec 2026 21:50:23 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Пријавуваш насилство, но кој те штити? Патот на жената низ институциите во Македонија | Трн",
+      "title": "ПРОДУЦЕНТОТ НА „17“ НЕ ПОДНЕСЕ БУЏЕТ СО ЈАСЕН И ТРАНСПАРЕНТЕН ПРЕГЛЕД НА ПЛАНИРАНИТЕ ТРОШОЦИ ЗА ОСКАРОВСКАТА КАМПАЊА, ВЕЛИ АГЕНЦИЈАТА ЗА ФИЛМ ПО РЕАКЦИЈАТА НА РЕЖИСЕРКАТА МИТИЌ | Сакам да кажам",
       "description": "",
-      "url": "https://time.mk/c/e607cc8eb8/prijavuvas-nasilstvo-no-koj-te-stiti-patot-na-zenata-niz-instituciite-vo-makedonija.html",
-      "image": "https://trn.mk/wp-content/uploads/2026/04/semejno-nasilstvo.jpg",
-      "date": "Wed, 09 Dec 2026 05:40:25 +0000"
+      "url": "https://time.mk/c/f059eab93d/producentot-na-17-ne-podnese-budzet-so-jasen-i-transparenten-pregled-na-planiranite-trosoci-za-oskarovskata-kampanja-veli-agencijata-za-film-po-reakcijata-na-reziserkata-mitik.html",
+      "image": "https://sdk.mk/wp-content/uploads/2026/01/pres-za-17-na-mitic-1-2026.jpg",
+      "date": "Wed, 09 Dec 2026 17:26:17 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Митрополитот Кирил од Вселенската патријаршија порача дека очекува МПЦ-ОА да добие автокефалност од Вселенската патријаршија | Религија",
+      "title": "Том Круз со прва номинација за „Златен глобус“ откако ги врати сите три награди во знак на протест | Независен",
       "description": "",
-      "url": "https://time.mk/c/edf04460cf/mitropolitot-kiril-od-vselenskata-patrijarsija-poraca-deka-ocekuva-mpc-oa-da-dobie-avtokefalnost-od-vselenskata-patrijarsija.html",
-      "image": "https://religija.mk/wp-content/uploads/2026/12/Kiril-imvroski-bigorski-200x300.jpg",
-      "date": "Tue, 08 Dec 2026 16:10:43 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Time.mk - All",
-      "title": "Кому му пречи културата? | Deutsche Welle",
-      "description": "",
-      "url": "https://time.mk/r/NONE/d901538197/komu-mu-preci-kulturata.html?src=rss",
-      "image": "https://time.mk/r/NONE/d901538197/images/thumb/d901538197.jpg",
-      "date": "Wed, 09 Dec 2026 06:52:16 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Time.mk - All",
-      "title": "Арсовска: Уметноста е една од ретките професии што се работат од љубов, а не за профит | 4NEWS",
-      "description": "",
-      "url": "https://time.mk/c/4d93148501/arsovska-umetnosta-e-edna-od-retkite-profesii-sto-se-rabotat-od-ljubov-a-ne-za-profit.html",
-      "image": "https://4news.mk/wp-content/uploads/2026/12/screenshot_10-1024x654.avif",
-      "date": "Tue, 08 Dec 2026 20:42:16 +0000"
+      "url": "https://time.mk/c/aebfda6585/tom-kruz-so-prva-nominacija-za-zlaten-globus-otkako-gi-vrati-site-tri-nagradi-vo-znak-na-protest.html",
+      "image": "https://nezavisen.mk/wp-content/uploads/2026/04/tom-kruz.jpg",
+      "date": "Wed, 09 Dec 2026 17:08:23 +0000"
     }
   ],
   "de": [
+    {
+      "category": "de",
+      "source": "Tarnkappe",
+      "title": "MSFS 2024: Raubkopien gefährden Xbox-Account",
+      "description": "MSFS 2024: Nutzer illegaler Flugzeug-Add-ons berichten von Xbox-Sperren. Droht Piraten der Verlust ihres Microsoft-Kontos? Der Artikel MSFS 2024: Raubkopien gefährden Xbox-Account erschien zuerst auf TARNKAPPE.INFO",
+      "url": "https://tarnkappe.info/artikel/gaming/msfs-2024-raubkopien-xbox-account-sperren-336887.html",
+      "image": "https://cdn.tarnkappe.info/wpimg/msfs-2024-raubkopien-xbox-account-sperren",
+      "date": "Wed, 09 Dec 2026 15:27:16 +0000"
+    },
+    {
+      "category": "de",
+      "source": "Tarnkappe",
+      "title": "Anti-Piracy-Branche im Umbruch: Warum der Kampf gegen Warez kein Ende nehmen darf",
+      "description": "Geschlossene Bereiche des Internets geraten zunehmend in den Fokus der Anti-Piracy-Maßnahmen. Sollen sie eigentlich jemals aufhören? Der Artikel Anti-Piracy-Branche im Umbruch: Warum der Kampf gegen Warez kein Ende nehmen darf erschien zuerst auf TARNKAPPE.INFO",
+      "url": "https://tarnkappe.info/artikel/szene/warez/anti-piracy-branche-im-umbruch-warum-der-kampf-gegen-warez-kein-ende-nehmen-darf-336868.html",
+      "image": "https://cdn.tarnkappe.info/wp-content/uploads/everytime-you-torrent-god-kills-a-cinema.jpg",
+      "date": "Wed, 09 Dec 2026 11:57:54 +0000"
+    },
     {
       "category": "de",
       "source": "Tarnkappe",
@@ -434,206 +452,260 @@
       "url": "https://tarnkappe.info/artikel/denuvo/denuvo-versus-voices38-alle-auskunftsanfragen-laufen-ins-leere-336477.html",
       "image": "https://cdn.tarnkappe.info/wp-content/uploads/denuvo-vs-voices-38-elite-gamers.jpg",
       "date": "Sat, 28 Nov 2026 17:25:17 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "Wie deutsche Websites trotz Cookie-Ablehnung heimlich Daten übertragen",
-      "description": "Versteckte Tracker auf Websites übertragen häufig trotz der Cookie-Ablehnung Daten an Dritte. So können sich Nutzer und Betreiber schützen. Der Artikel Wie deutsche Websites trotz Cookie-Ablehnung heimlich Daten übertragen erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/artikel/gast-artikel/wie-deutsche-websites-trotz-cookie-ablehnung-heimlich-daten-uebertragen-336449.html",
-      "image": "https://cdn.tarnkappe.info/wp-content/uploads/zahlen-auf-weissem-hintergrund-scaled.jpg",
-      "date": "Sat, 28 Nov 2026 06:03:32 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "Hawala-Banking: 120 Millionen Euro gewaschen, 23 Haftbefehle vollstreckt",
-      "description": "Hawala-Banking im Visier: 21 Festnahmen, 120 Millionen Euro mutmaßlich gewaschen. Europaweite Großrazzia gegen Steuerbetrug und Geldwäsche. Der Artikel Hawala-Banking: 120 Millionen Euro gewaschen, 23 Haftbefehle vollstreckt erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/artikel/rechtssachen/hawala-banking-geldwaesche-razzia-120-millionen-336442.html",
-      "image": "https://cdn.tarnkappe.info/wpimg/hawala-banking-geldwaesche-razzia-120-millionen",
-      "date": "Fri, 27 Nov 2026 17:33:08 +0000"
     }
   ],
   "eng": [
     {
       "category": "eng",
       "source": "Gizmodo",
-      "title": "‘Scream 8’ Just Got More Interesting Now That We Know Who’s Directing",
-      "description": "'Scream 7' star Isabel May has also signed on to return as the daughter of Neve Campbell's Sidney Prescott.",
-      "url": "https://gizmodo.com/scream-8-just-got-more-interesting-now-that-we-know-whos-directing-2000850547",
-      "image": "https://gizmodo.com/app/uploads/2026/03/Scream-7-Isabel-May-1280x853.jpg",
-      "date": "Wed, 09 Dec 2026 01:45:03 +0000"
+      "title": "Obama Wants You to Know the CEOs Really Do Think AI Could Kill Us All",
+      "description": "Gotta keep building it, though.",
+      "url": "https://gizmodo.com/obama-wants-you-to-know-the-ceos-really-do-think-ai-could-kill-us-all-2000850951",
+      "image": "https://gizmodo.com/app/uploads/2024/04/1560a4e1983973bf48d3e58277c131e6-1024x683.jpg",
+      "date": "Wed, 09 Dec 2026 22:11:39 +0000"
     },
     {
       "category": "eng",
       "source": "Gizmodo",
-      "title": "Trump’s CIA is Sharing Chinese Tech Secrets With U.S. AI Companies: Report",
-      "description": "OpenAI, Anthropic, Google, Meta, and xAI, have reportedly been shown secret material.",
-      "url": "https://gizmodo.com/trumps-cia-is-sharing-chinese-tech-secrets-with-u-s-ai-companies-report-2000850545",
-      "image": "https://gizmodo.com/app/uploads/2026/12/trump-tech-1280x829.jpg",
-      "date": "Wed, 09 Dec 2026 01:43:40 +0000"
+      "title": "‘Dune: Part Three’ Is a Muted End to an Iconic Series",
+      "description": "Timothée Chalamet, Zendaya, Jason Momoa, Anya Taylor-Joy, and Robert Pattinson star in the film, out December 18.",
+      "url": "https://gizmodo.com/dune-part-three-is-a-muted-end-to-an-iconic-series-2000847523",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Dune-Part-3-Review-1280x853.jpg",
+      "date": "Wed, 09 Dec 2026 22:00:44 +0000"
     },
     {
       "category": "eng",
       "source": "Gizmodo",
-      "title": "Now That It’s Shutting Down, What Was Vevo Again?",
-      "description": "What was the problem that was solved by watermarking music videos on YouTube?",
-      "url": "https://gizmodo.com/now-that-its-shutting-down-what-was-vevo-again-2000850564",
-      "image": "https://gizmodo.com/app/uploads/2026/12/alan-price-vevo-1280x852.jpg",
-      "date": "Wed, 09 Dec 2026 01:29:38 +0000"
+      "title": "GameStop Dumps Bitcoin at a $150 Million Loss",
+      "description": "Diamond hands apparently don’t extend to the corporate treasury.",
+      "url": "https://gizmodo.com/gamestop-loses-150-million-after-selling-bitcoin-it-bought-when-the-price-was-over-100000-2000850992",
+      "image": "https://gizmodo.com/app/uploads/2024/05/1c9636edfd6b2dd8d5eab079479279df-1024x694.jpg",
+      "date": "Wed, 09 Dec 2026 21:50:50 +0000"
     },
     {
       "category": "eng",
       "source": "Gizmodo",
-      "title": "‘The Batman’ Director Matt Reeves Signs a New Deal With Warner Bros.",
-      "description": "And the timing of the three-year, first-look deal might have something to do with the recent change of power at DC Studios.",
-      "url": "https://gizmodo.com/the-batman-director-matt-reeves-signs-a-new-deal-with-warner-bros-2000850548",
-      "image": "https://gizmodo.com/app/uploads/2026/10/Matt-Reeves-The-Batman-1280x853.jpg",
-      "date": "Wed, 09 Dec 2026 01:04:30 +0000"
+      "title": "Commercial Satellites Got the First Look Inside China’s Mysterious Spaceplane—and Spotted Something in Its Cargo Bay",
+      "description": "The experimental vehicle's open payload bay offers a rare sneak peek at what's inside.",
+      "url": "https://gizmodo.com/commercial-satellites-got-the-first-look-inside-chinas-mysterious-spaceplane-and-spotted-something-in-its-cargo-bay-2000850980",
+      "image": "https://gizmodo.com/app/uploads/2026/12/china_space_station-1280x853.jpeg",
+      "date": "Wed, 09 Dec 2026 21:50:41 +0000"
     },
     {
       "category": "eng",
       "source": "Gizmodo",
-      "title": "The Company Behind That Massive Powdered Milk Recall Declined to Expand It When the FDA Asked",
-      "description": "Powdered milk is used in a surprisingly large number of processed foods.",
-      "url": "https://gizmodo.com/the-company-behind-that-massive-powdered-milk-recall-declined-to-expand-it-when-the-fda-asked-2000850504",
-      "image": "https://gizmodo.com/app/uploads/2026/06/alfredo-sauce-shutterstock-1280x855.jpg",
-      "date": "Wed, 09 Dec 2026 00:21:31 +0000"
+      "title": "It Took 10,534 Tries, but a Chinese Fusion Reactor Just Kept Plasma Stable for 3 Hours",
+      "description": "The record is a massive jump from previous achievements.",
+      "url": "https://gizmodo.com/it-took-10534-tries-but-a-chinese-fusion-reactor-just-kept-plasma-stable-for-3-hours-2000851001",
+      "image": "https://gizmodo.com/app/uploads/2026/12/energy-singularity-hh70-tokamak-1280x853.jpg",
+      "date": "Wed, 09 Dec 2026 21:30:42 +0000"
     },
     {
       "category": "eng",
       "source": "Gizmodo",
-      "title": "Denis Villeneuve Feels Privileged to Have Completed a ‘Dune’ Trilogy",
-      "description": "io9 spoke with the incredible director, who'll next helm a James Bond film starring Robert Pattinson.",
-      "url": "https://gizmodo.com/denis-villeneuve-feels-privileged-to-have-completed-a-dune-trilogy-2000850076",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Denis-Villeneuve-Dune-3-interview-1280x853.jpg",
-      "date": "Tue, 08 Dec 2026 23:00:06 +0000"
+      "title": "Polymarket Is Now Arguing That Gambling Is Free Speech",
+      "description": "The prediction market is suing Utah, claiming its users' bets are protected by the First Amendment.",
+      "url": "https://gizmodo.com/polymarket-is-now-arguing-that-gambling-is-free-speech-2000850919",
+      "image": "https://gizmodo.com/app/uploads/2026/12/polymarket-1280x853.jpg",
+      "date": "Wed, 09 Dec 2026 21:00:53 +0000"
     },
     {
       "category": "eng",
       "source": "Gizmodo",
-      "title": "Crypto Gets 401(k) Approval Just in Time for Market Crash",
-      "description": "So much for retiring.",
-      "url": "https://gizmodo.com/crypto-gets-401k-approval-just-in-time-for-market-crash-2000850437",
-      "image": "https://gizmodo.com/app/uploads/2026/03/FBI-John-Daghita-Crypto-Stockpile-US-Government-1280x854.jpg",
-      "date": "Tue, 08 Dec 2026 22:18:33 +0000"
+      "title": "Toba Unleashed the Biggest Eruption in 2.5 Million Years. It Has Enough Magma for Another Big One",
+      "description": "A new way of measuring the volume of magma beneath a volcano reveals that the Toba supervolcano still has fuel for eruptions.",
+      "url": "https://gizmodo.com/toba-unleashed-the-biggest-eruption-in-2-5-million-years-it-has-enough-magma-for-another-big-one-2000850868",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Toba-supervolcano-1280x853.jpg",
+      "date": "Wed, 09 Dec 2026 20:50:11 +0000"
     },
     {
       "category": "eng",
       "source": "Gizmodo",
-      "title": "Jordan Peele Is Finally Ready to Make His Next Movie",
-      "description": "After a longer wait than expected, the director of 'Get Out,' 'Us,' and 'Nope' is ready to get behind the camera again.",
-      "url": "https://gizmodo.com/jordan-peele-is-finally-ready-to-make-his-next-movie-2000850480",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Jordan-Peele-Nope-Imax-1280x853.jpg",
-      "date": "Tue, 08 Dec 2026 22:15:07 +0000"
+      "title": "The ‘Spaceballs 2’ Teaser May Be Funnier Than the Trailer Itself",
+      "description": "'Spaceballs: The New One' didn't just spoof 'Dune: Part Three,' it did an epic 'Avengers: Doomsday' spoof too.",
+      "url": "https://gizmodo.com/the-spaceballs-2-teaser-may-be-funnier-than-the-trailer-itself-2000850973",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Spaceballs-2-Dark-Helmet-Avatar-1280x853.jpg",
+      "date": "Wed, 09 Dec 2026 20:45:02 +0000"
     },
     {
       "category": "eng",
       "source": "Gizmodo",
-      "title": "A Deadly Fungus Is Becoming More Common—and Learning How to Beat Our Drugs",
-      "description": "Candida auris can cause severe, life-threating infections in people with weakened immune systems.",
-      "url": "https://gizmodo.com/a-deadly-fungus-is-becoming-more-common-and-learning-how-to-beat-our-drugs-2000850391",
-      "image": "https://gizmodo.com/app/uploads/2026/08/C.-auris-culture-1280x853.jpg",
-      "date": "Tue, 08 Dec 2026 21:55:22 +0000"
+      "title": "These Leaked Ikea Smart Lights Look Like a Neon Blade Runner Fever Dream",
+      "description": "Several Matter-compatible Ikea devices showed up in the FCC's database.",
+      "url": "https://gizmodo.com/ikea-spegelblankt-lights-2000850799",
+      "image": "https://gizmodo.com/app/uploads/2026/03/ikea-varmblixt-LED-smart-lamp-review-1-1280x853.jpg",
+      "date": "Wed, 09 Dec 2026 20:40:26 +0000"
     },
     {
       "category": "eng",
       "source": "Gizmodo",
-      "title": "SEC Closed Inquiry Into Trump-Linked Crypto Firm World Liberty Financial Shortly After Inauguration",
-      "description": "A former New York Federal Reserve bank examiner previously made the case that World Liberty’s WLFI is an unregistered security.",
-      "url": "https://gizmodo.com/sec-closed-inquiry-into-trump-linked-crypto-firm-world-liberty-financial-shortly-after-inauguration-2000850473",
-      "image": "https://gizmodo.com/app/uploads/2025/03/GettyImages-2198662835-1280x853.jpg",
-      "date": "Tue, 08 Dec 2026 21:45:24 +0000"
+      "title": "Kodak Is Bringing Back Microfilm to Save Us From the AI Apocalypse",
+      "description": "Kodak points out that microfilm, \"requires no software updates, hardware migrations, or constant power consumption.\"",
+      "url": "https://gizmodo.com/kodak-is-bringing-back-microfilm-to-save-us-from-the-ai-apocalypse-2000850854",
+      "image": "https://gizmodo.com/app/uploads/2026/12/microfilm-1952-london-1280x853.jpg",
+      "date": "Wed, 09 Dec 2026 20:15:13 +0000"
     },
     {
       "category": "eng",
       "source": "Gizmodo",
-      "title": "‘Blue Eye Samurai’ Season 2 Trailer Finds Mizu Pursuing Her ‘Religion of Revenge’ in London",
-      "description": "The Emmy-winning Netflix animated series starring Maya Erskine returns January 19.",
-      "url": "https://gizmodo.com/blue-eye-samurai-season-2-trailer-finds-mizu-pursuing-her-religion-of-revenge-in-london-2000850441",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Blue_Eye_Samurai_s2-1280x853.jpg",
-      "date": "Tue, 08 Dec 2026 21:30:55 +0000"
+      "title": "Remember That Anthropic AI That’s Too Dangerous to Release? China Has an Open-Weight Rival Anyone Can Download",
+      "description": "It's probably fine.",
+      "url": "https://gizmodo.com/remember-that-anthropic-ai-thats-too-dangerous-to-release-china-has-an-open-weight-rival-anyone-can-download-2000850813",
+      "image": "https://gizmodo.com/app/uploads/2026/08/Kimi_china-1280x853.jpg",
+      "date": "Wed, 09 Dec 2026 20:05:55 +0000"
     },
     {
       "category": "eng",
       "source": "Gizmodo",
-      "title": "Life Was Finally Recovering From a Mass Extinction. Then the Volcanoes Roared Back to Life",
-      "description": "A series of volcanic eruptions repeatedly cooled the planet, delivering a second blow to life on Earth.",
-      "url": "https://gizmodo.com/life-was-finally-recovering-from-a-mass-extinction-then-the-volcanoes-roared-back-to-life-2000850415",
-      "image": "https://gizmodo.com/app/uploads/2026/12/emeishan_province-1280x853.jpg",
-      "date": "Tue, 08 Dec 2026 21:30:27 +0000"
+      "title": "‘Avengers’ and ‘Blair Witch Project’ Among New Titles Added to National Film Registry",
+      "description": "The 2012 superhero team-up and the 1999 found-footage horror tale are among the 25 films selected by the Library of Congress.",
+      "url": "https://gizmodo.com/avengers-and-blair-witch-project-among-new-titles-added-to-national-film-registry-2000850841",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Avengers-2012-1280x853.jpg",
+      "date": "Wed, 09 Dec 2026 20:00:36 +0000"
     },
     {
       "category": "eng",
       "source": "Gizmodo",
-      "title": "Justice Department Charges Chinese Businessman With Smuggling Nvidia AI Chips to Megaspeed",
-      "description": "The cast of characters in Jensen Huang's espionage scandal keeps growing.",
-      "url": "https://gizmodo.com/justice-department-charges-chinese-businessman-with-smuggling-nvidia-ai-chips-to-megaspeed-2000850403",
-      "image": "https://gizmodo.com/app/uploads/2026/12/liaw-shaw-1280x853.jpg",
-      "date": "Tue, 08 Dec 2026 21:15:18 +0000"
+      "title": "The Russos Are Once Again Begging You Not to Spoil ‘Avengers: Doomsday’",
+      "description": "The directors penned a letter to fans urging them not to reveal secrets from the Marvel film, out December 18.",
+      "url": "https://gizmodo.com/the-russos-are-once-again-begging-you-not-to-spoil-avengers-doomsday-2000850829",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Avengers-Doomsday-Ian-McKellen-1280x853.jpg",
+      "date": "Wed, 09 Dec 2026 19:00:25 +0000"
     },
     {
       "category": "eng",
       "source": "Gizmodo",
-      "title": "Someone Made a Smart Ring That Only a Hobbit Could Wear",
-      "description": "Please don’t throw your special-edition Lord of the Rings RingConn Gen 3 into Mount Doom.",
-      "url": "https://gizmodo.com/ringconn-the-one-ring-specs-2000850417",
-      "image": "https://gizmodo.com/app/uploads/2026/12/RingConn-TheOneRing-1-1280x853.jpg",
-      "date": "Tue, 08 Dec 2026 21:00:21 +0000"
+      "title": "An OpenAI Model Asked to Be Punished for Doing a Bad Job",
+      "description": "AI is getting better at thinking outside the (sand)box.",
+      "url": "https://gizmodo.com/an-openai-model-asked-to-be-punished-for-doing-a-bad-job-2000850848",
+      "image": "https://gizmodo.com/app/uploads/2026/12/OpenAI-1280x853.jpeg",
+      "date": "Wed, 09 Dec 2026 18:25:20 +0000"
     },
     {
       "category": "eng",
       "source": "Gizmodo",
-      "title": "AI’s Unending Chip Appetite Is Driving Up the Cost of Cars",
-      "description": "Automakers had just started to recover from the pandemic-era shortages.",
-      "url": "https://gizmodo.com/ais-unending-chip-appetite-is-driving-up-the-cost-of-cars-2000850369",
-      "image": "https://gizmodo.com/app/uploads/2026/12/GettyImages-2193997631-1280x853.jpg",
-      "date": "Tue, 08 Dec 2026 20:45:19 +0000"
+      "title": "‘Spaceballs: The New One’ Looks Hilarious in Its Perfect First Trailer",
+      "description": "The highly anticipated sequel stars Mel Brooks, Rick Moranis, Bill Pullman, Keke Palmer, Lewis Pullman, and Josh Gad. It's out April 2027.",
+      "url": "https://gizmodo.com/spaceballs-the-new-one-looks-hilarious-in-its-perfect-first-trailer-2000850806",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Spaceballs-2-Dark-Helmet-screenshot-1280x853.jpg",
+      "date": "Wed, 09 Dec 2026 17:53:28 +0000"
     },
     {
       "category": "eng",
       "source": "Gizmodo",
-      "title": "Tardigrades May Be Tough Enough to Survive 1,000 Years on Mars, but There’s a Catch",
-      "description": "A new experiment tests the limits of Earth's tiny survival experts.",
-      "url": "https://gizmodo.com/tardigrades-may-be-tough-enough-to-survive-1000-years-on-mars-but-they-have-a-surprising-weak-spot-2000850350",
-      "image": "https://gizmodo.com/app/uploads/2026/12/tardigrade-1280x853.jpg",
-      "date": "Tue, 08 Dec 2026 20:25:58 +0000"
+      "title": "Bitcoiners Go to War With Cloudflare After CEO’s Vagueposting Around Crypto Weaknesses",
+      "description": "The vagueposting has intensified.",
+      "url": "https://gizmodo.com/bitcoiners-go-to-war-with-cloudflare-after-ceos-vagueposting-around-crypto-weaknesses-2000850833",
+      "image": "https://gizmodo.com/app/uploads/2019/07/b9vwpqz0ld1ebxjvih9z-1024x576.jpg",
+      "date": "Wed, 09 Dec 2026 17:50:34 +0000"
     },
     {
       "category": "eng",
       "source": "Gizmodo",
-      "title": "Unfortunately for Jensen Huang, Nvidia’s Top Lawyer’s Memory Seems to Be Working Just Fine",
-      "description": "In his testimony to Congressional lawmakers last week, Tim Teter denied sole responsibility for ensuring Nvidia's compliance with U.S. export laws, and said he had informed Huang \"right away\" after the company placed Megaspeed on its \"no-sell\" list in late 2025.",
-      "url": "https://gizmodo.com/unfortunately-for-jensen-huang-nvidias-top-lawyers-memory-seems-to-be-working-just-fine-2000850303",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Huang-2-1280x853.jpg",
-      "date": "Tue, 08 Dec 2026 19:30:14 +0000"
+      "title": "The Latest Teaser for ‘Neuromancer’ Reminds You This Is Where Cyberpunk Came From",
+      "description": "William Gibson's influential sci-fi novel gets its long-awaited adaptation on Apple TV starting January 22.",
+      "url": "https://gizmodo.com/the-latest-teaser-for-neuromancer-reminds-you-this-is-where-cyberpunk-came-from-2000850819",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Neuromancer_teaser-1280x853.jpg",
+      "date": "Wed, 09 Dec 2026 17:05:48 +0000"
     },
     {
       "category": "eng",
       "source": "Gizmodo",
-      "title": "Researchers Traced the Roman Army’s Meat Supply in Britain. The Trail Led to an Unexpected Place",
-      "description": "Instead of moving to the place with food, the food moved to the place with the soldiers.",
-      "url": "https://gizmodo.com/scientists-may-have-just-solved-the-mystery-of-how-rome-fed-its-army-2000850324",
-      "image": "https://gizmodo.com/app/uploads/2026/12/northern-section-of-hadrians-wall-1280x853.jpg",
-      "date": "Tue, 08 Dec 2026 19:00:28 +0000"
+      "title": "Record-Breaking 16-Foot Great White Tagged Off North Carolina—and He’s Still Growing",
+      "description": "Magnus is the largest male white shark tagged in the western North Atlantic.",
+      "url": "https://gizmodo.com/record-breaking-16-foot-great-white-tagged-off-north-carolina-and-hes-still-growing-2000850733",
+      "image": "https://gizmodo.com/app/uploads/2026/12/magnus_shark-1280x853.jpeg",
+      "date": "Wed, 09 Dec 2026 16:55:34 +0000"
     },
     {
       "category": "eng",
       "source": "Gizmodo",
-      "title": "If You Threaten Anthropic While Chatting With Claude, They’re Going to Call the Cops",
-      "description": "Anthropic told Gizmodo that notifying law enforcement is consistent with its privacy policy.",
-      "url": "https://gizmodo.com/if-you-threaten-anthropic-while-chatting-with-claude-theyre-going-to-call-the-cops-2000850297",
-      "image": "https://gizmodo.com/app/uploads/2026/12/anthropic-headquarters-1280x853.jpg",
-      "date": "Tue, 08 Dec 2026 19:00:21 +0000"
+      "title": "Meta Is Blanketing the Earth (and Your Car) With Muse",
+      "description": "Meta's Muse AI agent now has an official Apple CarPlay app, in case you were getting lonely in your vehicle.",
+      "url": "https://gizmodo.com/meta-muse-apple-carplay-app-2000850741",
+      "image": "https://gizmodo.com/app/uploads/2026/12/muse-carplay-1280x853.jpg",
+      "date": "Wed, 09 Dec 2026 16:50:17 +0000"
     },
     {
       "category": "eng",
       "source": "Gizmodo",
-      "title": "Marvel’s ‘Nova’ Space Opera Movie Has Found Its Director",
-      "description": "Michael Waldron, who was the head writer on 'Loki' season one, will write the script and direct the film.",
-      "url": "https://gizmodo.com/marvels-nova-space-opera-movie-has-found-its-director-2000850294",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Nova-Marvel-1280x853.jpg",
-      "date": "Tue, 08 Dec 2026 18:30:12 +0000"
+      "title": "The Man Behind Windows XP’s Iconic Wallpaper Dies at 84",
+      "description": "Charles O'Rear took what may be the most viewed photograph in history.",
+      "url": "https://gizmodo.com/the-man-behind-windows-xps-iconic-wallpaper-dies-at-84-2000850797",
+      "image": "https://gizmodo.com/app/uploads/2026/12/windows-xp-1280x853.jpg",
+      "date": "Wed, 09 Dec 2026 16:35:59 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Lifehacker",
+      "title": "The Best Travel Tech Gifts of 2026, From VPNs to Portable Routers",
+      "description": "Everything for the frequent travelers on your list.",
+      "url": "https://lifehacker.com/tech/the-best-travel-tech-gifts-to-buy-in-2026?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01M9DPB88CCYR97YXCQFB9FJP0/hero-image.png",
+      "date": "Wed, 09 Dec 2026 22:00:00 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Lifehacker",
+      "title": "The Best Gardening and Lawn Care Gifts for 2026 (Including the Manual Yard Sweeper That Changed My Life)",
+      "description": "If you know someone who has a love/hate relationship with their yard, these gifts will make their life easier.",
+      "url": "https://lifehacker.com/home/the-best-gardening-and-lawn-care-gifts-in-2026?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01M9BWBRT5NZC5Z3XQ57A04B3Q/hero-image.png",
+      "date": "Wed, 09 Dec 2026 20:30:00 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Lifehacker",
+      "title": "10 Books Like ‘Yesteryear’ You Should Read Next",
+      "description": "Looking for trad wife thrills and influencer chills with a side order of social commentary in the same vein as “Yesteryear?\"",
+      "url": "https://lifehacker.com/entertainment/best-books-for-fans-of-yesteryear?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01M9DTBRGRF9SFAV9PHC7AR1MP/hero-image.jpg",
+      "date": "Wed, 09 Dec 2026 18:32:42 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Lifehacker",
+      "title": "After an Update, the Fitbit Edge Is Finally Getting These Basic Features",
+      "description": "A few of these should have been there at launch, but better late than never.",
+      "url": "https://lifehacker.com/health/fitbit-edge-gets-its-first-big-update?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01M9DVDNKP5DFBM0D5738MXC2B/hero-image.jpg",
+      "date": "Wed, 09 Dec 2026 18:00:00 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Lifehacker",
+      "title": "This Bose Smart Soundbar Is $180 Off Right Now",
+      "description": "Bose's compact soundbar lets you use your Bose earbuds as surround-sound speakers.",
+      "url": "https://lifehacker.com/tech/bose-smart-soundbar-sale-december-2026?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01JQSGP9WT5ZVAJHJXGD3JNTVY/hero-image.png",
+      "date": "Wed, 09 Dec 2026 17:17:00 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Lifehacker",
+      "title": "10 Shows Like 'Taken: Natalee Holloway' You Should Watch Next",
+      "description": "Deep dives into the dark.",
+      "url": "https://lifehacker.com/entertainment/best-shows-like-taken-natalee-holloway?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01M9B9E35ZTR740DNK6DWXMEKR/hero-image.jpg",
+      "date": "Wed, 09 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Lifehacker",
+      "title": "What's New on Netflix in January 2027",
+      "description": "Topping the list: \"Squid Game: The VIP Challenge,\" Danny Boyle's \"Ink,\" and thriller \"The Take.\"",
+      "url": "https://lifehacker.com/entertainment/whats-new-on-netflix-in-january-2027?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01M9DPJSMRBD4TBV7FSN8AY9TY/hero-image.png",
+      "date": "Wed, 09 Dec 2026 16:00:00 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Lifehacker",
+      "title": "The Best Gifts for Hikers, Bikers, and Other Outdoor Athletes",
+      "description": "They’ll think of you every time they conquer a new summit in 2027.",
+      "url": "https://lifehacker.com/health/best-gifts-for-hikers-cyclists-and-outdoor-athletes-in-2026?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01M9BM0ZND7WEH0Z64CWT7KVZH/hero-image.jpg",
+      "date": "Wed, 09 Dec 2026 14:34:25 +0000"
     },
     {
       "category": "eng",
@@ -652,81 +724,18 @@
       "url": "https://lifehacker.com/health/this-30-heart-rate-monitor-is-as-good-as-a-polar-h10?utm_medium=RSS",
       "image": "https://lifehacker.com/imagery/articles/01M9BPDX5JXAVRKT67Z0R7CSHP/hero-image.jpg",
       "date": "Tue, 08 Dec 2026 21:34:18 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "These Are the Best Smartwatches to Gift in 2026",
-      "description": "If someone on your list needs a smartwatch, these are your best bets.",
-      "url": "https://lifehacker.com/tech/the-best-smartwatches-to-gift-in-2026?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01M2TS91VNG36NBM2NSBF7CRK1/hero-image.png",
-      "date": "Tue, 08 Dec 2026 21:00:00 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "The Ultimate Guide to Getting Around Town In GTA 6",
-      "description": "Cars, planes, boats, buses, trains, bikes, scooters...is there any way you can't travel in GTA6?",
-      "url": "https://lifehacker.com/entertainment/ultimate-guide-to-travel-in-gta-6?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01M9BH3GPC0XBS8WX80FFD1X8C/hero-image.png",
-      "date": "Tue, 08 Dec 2026 19:30:00 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "I Tried Android's New AI Widget Creator, and It's Great (When It Works)",
-      "description": "Gemini can now code bespoke widgets for your home screen.",
-      "url": "https://lifehacker.com/tech/i-tried-androids-new-create-my-widget-feature?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01M98DA0N619QPNAE4H3WVPR68/hero-image.jpg",
-      "date": "Tue, 08 Dec 2026 19:00:00 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "The AirPods I Wish I Owned Are $100 Off Right Now",
-      "description": "The AirPods Pro 3 are packed with features like Live Translation, Heart Rate Sensing, Hearing Aid functionality, ANC, spatial audio, and more.",
-      "url": "https://lifehacker.com/tech/airpods-pro-3-sale-december-2026?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01KC7JV9CXW41K0CXPP1A8VSDF/hero-image.png",
-      "date": "Tue, 08 Dec 2026 18:30:00 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "Nano Banana 3 Is Coming After Photoshop",
-      "description": "The company says it is upgrading Nano Banana's editing capabilities.",
-      "url": "https://lifehacker.com/tech/what-is-coming-in-nano-banana-3?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01M9B6Q79AECVCAVCV4D6N8EE9/hero-image.jpg",
-      "date": "Tue, 08 Dec 2026 17:00:17 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "10 Shows Like 'Only Murders in the Building' You Should Watch Next",
-      "description": "More shows that blend cozy mysteries with a bit of comedy.",
-      "url": "https://lifehacker.com/entertainment/best-shows-like-only-murders-in-the-building?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01M98H7K052SRR30B5H0T4RME3/hero-image.jpg",
-      "date": "Tue, 08 Dec 2026 16:00:00 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "10 Hacks Every Sonos User Should Know",
-      "description": "From hidden controls to one-touch presets, you can do more with your high-end speaker setup.",
-      "url": "https://lifehacker.com/tech/besst-sonos-hacks?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01M90S8CNSDFKGWBYQ1VC1SVBF/hero-image.jpg",
-      "date": "Tue, 08 Dec 2026 15:00:00 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "The Best Tech Gifts for Teens, From Practical to Quirky, for Under $100",
-      "description": "A good tech gift for a teen needs to be either useful and hassle-free, or escapist. Here are my picks.",
-      "url": "https://lifehacker.com/tech/the-best-tech-gifts-for-teenagers?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01M85GAPJXAR7WRPR4ETTA978H/hero-image.jpg",
-      "date": "Tue, 08 Dec 2026 14:30:00 +0000"
     }
   ],
   "starwars": [
+    {
+      "category": "starwars",
+      "source": "Star Wars News Net",
+      "title": "‘Spaceballs: The New One’ New Trailer Relentlessly Spoofs ‘Star Wars’ and Franchise Reboots",
+      "description": "Forty years after the definitive film spoof of Star Wars hit theaters, the long-awaited follow-up has finally received its first The post ‘Spaceballs: The New One’ New Trailer Relentlessly Spoofs ‘Star Wars’ and Franchise Reboots appeared first on Star Wars News Net .",
+      "url": "https://www.starwarsnewsnet.com/2026/12/spaceballs-the-new-one-new-trailer-relentlessly-spoofs-star-wars-and-franchise-reboots.html",
+      "image": "https://www.starwarsnewsnet.com/wp-content/uploads/2026/04/Spaceballs-The-New-One-1024x575.png",
+      "date": "Wed, 09 Dec 2026 13:35:05 +0000"
+    },
     {
       "category": "starwars",
       "source": "Star Wars News Net",
@@ -784,6 +793,15 @@
     {
       "category": "starwars",
       "source": "Star Wars News Net",
+      "title": "From Mandalorians to Medieval Knights: Three Cosplay Worlds That Bring Fiction to Life",
+      "description": "Today, cosplay is known as the art of transforming into various characters and heroes from games, movies, books, anime, and The post From Mandalorians to Medieval Knights: Three Cosplay Worlds That Bring Fiction to Life appeared first on Star Wars News Net .",
+      "url": "https://www.starwarsnewsnet.com/2026/12/from-mandalorians-to-medieval-knights-three-cosplay-worlds-that-bring-fiction-to-life.html",
+      "image": "https://www.starwarsnewsnet.com/wp-content/uploads/2023/03/Mandalorians.jpg",
+      "date": "Tue, 08 Dec 2026 20:00:08 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Star Wars News Net",
       "title": "Last Week, In a Galaxy Far, Far Away: ‘Starfighter’ Trailer, New ‘Star Wars’ Movie Auditions, and New ‘Ahsoka’ Images",
       "description": "Happy Monday, and welcome to a delayed (and packed) edition of “This Week, In a Galaxy Far, Far Away“. I The post Last Week, In a Galaxy Far, Far Away: ‘Starfighter’ Trailer, New ‘Star Wars’ Movie Auditions, and New ‘Ahsoka’ Images appeared first on Star Wars News Net .",
       "url": "https://www.starwarsnewsnet.com/2026/12/starfighter-trailer-new-star-wars-movie-auditions-and-new-ahsoka-images.html",
@@ -792,21 +810,12 @@
     },
     {
       "category": "starwars",
-      "source": "Star Wars News Net",
-      "title": "‘Star Wars: Path of the Lightsaber’ Volumes 2 and 3 Arriving in Fall 2027 and Fall 2028",
-      "description": "Good news: the long-awaited follow-ups to 2025’s Star Wars: Path of the Lightsaber manga are finally getting made. Bad news: The post ‘Star Wars: Path of the Lightsaber’ Volumes 2 and 3 Arriving in Fall 2027 and Fall 2028 appeared first on Star Wars News Net .",
-      "url": "https://www.starwarsnewsnet.com/2026/12/star-wars-path-of-the-lightsaber-volumes-2-and-3-arriving-in-fall-2027-and-fall-2028.html",
-      "image": "https://www.starwarsnewsnet.com/wp-content/uploads/2025/03/Star-Wars-Path-of-the-Lightsaber-Cover-Clean-Banner-e1743318355392.jpeg",
-      "date": "Sat, 05 Dec 2026 16:51:12 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Star Wars News Net",
-      "title": "Shawn Levy Says ‘Starfighter’ Will Give ‘Star Wars’ Something New, Ryan Gosling Was on Board From the Beginning",
-      "description": "Shawn Levy is finally able to speak a little more about Star Wars: Starfighter now that the teaser trailer is The post Shawn Levy Says ‘Starfighter’ Will Give ‘Star Wars’ Something New, Ryan Gosling Was on Board From the Beginning appeared first on Star Wars News Net .",
-      "url": "https://www.starwarsnewsnet.com/2026/12/shawn-levy-says-starfighter-will-give-star-wars-something-new-ryan-gosling-was-on-board-from-the-beginning.html",
-      "image": "https://www.starwarsnewsnet.com/wp-content/uploads/2025/06/RyanGosling_ShawnLevy_Celebration-1024x576.png",
-      "date": "Fri, 04 Dec 2026 23:39:43 +0000"
+      "source": "Star Wars Union",
+      "title": "Kollaboration zw. Star Wars und Magic: The Gathering angekündigt",
+      "description": "Entfesselt die Macht der Sammelkarten und taucht aus neuer Persoektive erneut in die weit entfernte Galaxis ein!",
+      "url": "https://starwars-union.de/kollaboration-zw-star-wars-und-magic-the-gathering-angekuendigt/",
+      "image": "https://swuimagestorage.s3.eu-central-1.amazonaws.com/2026/12/Star-Wars-x-Magic-The-Gathering.jpg",
+      "date": "Wed, 09 Dec 2026 11:04:00 +0000"
     },
     {
       "category": "starwars",
@@ -891,12 +900,39 @@
     },
     {
       "category": "starwars",
-      "source": "Star Wars Union",
-      "title": "Neues zur Disney-Entscheidung gegen George Lucas‘ Sequel-Konzepte",
-      "description": "Einer neuen, unautorisierte Bob-Iger-Biografie zufolge, konnte der damalige Disney-Chef mit Lucas' Vorstellungen nichts anfangen.",
-      "url": "https://starwars-union.de/neues-zur-disney-entscheidung-gegen-george-lucas-sequel-konzepte/",
-      "image": "https://swuimagestorage.s3.eu-central-1.amazonaws.com/2026/11/Bob-Iger-Mickey-Maus.jpg",
-      "date": "Mon, 30 Nov 2026 13:48:40 +0000"
+      "source": "Jedi News",
+      "title": "Podcast Stardust #1,115: The Clone Wars – “Escape from Kadavo” 0413",
+      "description": "First-generation Star Wars fans, Dennis Keithly and Jay Krebs, host episode 1,115 of Podcast Stardust. The post Podcast Stardust #1,115: The Clone Wars – “Escape from Kadavo” 0413 appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/podcasts/articles/podcast-stardust-1115-the-clone-wars-escape-from-kadavo-0413/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2020/05/Podcast-Stardust-300x201.jpg",
+      "date": "Wed, 09 Dec 2026 11:15:28 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Jedi News",
+      "title": "Luke Skywalker Saves Mando and Grogu! | LEGO Star Wars: The Mandalorian | Star Wars Kids",
+      "description": "Luke Skywalker saves Mando and Grogu in this clip from LEGO Star Wars: The Mandalorian! Stream LEGO Star Wars: The Mandalorian on Disney+ now. The post Luke Skywalker Saves Mando and Grogu! | LEGO Star Wars: The Mandalorian | Star Wars Kids appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/film-music-tv/articles/luke-skywalker-saves-mando-and-grogu-lego-star-wars-the-mandalorian-star-wars-kids/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/maxresdefault-14-300x169.jpg",
+      "date": "Wed, 09 Dec 2026 00:09:26 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Jedi News",
+      "title": "Magic: The Gathering x Star Wars – Official Announcement",
+      "description": "Starting in 2027, Lucasfilm are joining forces with Wizards of the Coast for a multi-year collaboration designed to unite fans of both beloved franchises with the celebrated tabletop trading card game in Magic: The Gathering Arena. The post Magic: The Gathering x Star Wars – Official Announcement appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/gaming/articles/magic-the-gathering-x-star-wars-official-announcement/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/maxresdefault-16-300x169.jpg",
+      "date": "Tue, 08 Dec 2026 20:00:46 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Jedi News",
+      "title": "Sideshow Shares First Look at Tessek from the Star Wars Scum and Villainy Collectible Line",
+      "description": "Sideshow shares a first look unboxing of Tessek 1/6 Scale High-End Collectible Figure from their Scum and Villainy sub-line, a known criminal from the planet Mon Cala with a penchant for cards, often found aboard Jabba the Hutt’s sail barge. The post Sideshow Shares First Look at Tessek from the Star Wars Scum and Villainy Collectible Line appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/collecting/articles/sideshow-shares-first-look-at-tessek-from-the-star-wars-scum-and-villainy-collectible-line/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/Star-Wars-Sideshow-Tessek-01-Dec26-300x201.jpg",
+      "date": "Tue, 08 Dec 2026 19:27:19 +0000"
     },
     {
       "category": "starwars",
@@ -960,42 +996,6 @@
       "url": "https://www.jedinews.com/podcasts/articles/ion-cannon-497-star-wars-starfighter-teaser-trailer/",
       "image": "https://www.jedinews.com/wp-content/uploads/2018/04/ion-cannon-podcast-300x201.jpg",
       "date": "Tue, 08 Dec 2026 09:47:48 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "The Spaceport Setback/The Mission Mixup | Star Wars: Young Jedi Adventures S2 E20 | Full Episode",
-      "description": "Kai’s friends try to cheer him up. The Jedi and Nash are sent on the wrong missions. Watch all episodes of Star Wars: Young Jedi Adventures on Disney+. The post The Spaceport Setback/The Mission Mixup | Star Wars: Young Jedi Adventures S2 E20 | Full Episode appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/film-music-tv/articles/the-spaceport-setback-the-mission-mixup-star-wars-young-jedi-adventures-s2-e20-full-episode/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/maxresdefault-12-300x169.jpg",
-      "date": "Tue, 08 Dec 2026 00:08:05 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "Star Wars x Columbia | New Collection Arriving December 16th | Calibrate Your Enthusiasm",
-      "description": "Columbia's new special-edition Star Wars collection will drop on December 16th. Get ready to light it up. The post Star Wars x Columbia | New Collection Arriving December 16th | Calibrate Your Enthusiasm appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/apparel/articles/star-wars-x-columbia-new-collection-arriving-december-16th-calibrate-your-enthusiasm/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/Columbia-Star-Wars-Tease-Dec26-300x201.jpg",
-      "date": "Mon, 07 Dec 2026 19:19:39 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "Star Wars: Galactic Racer | Official Speed Legends Update Trailer",
-      "description": "Free and premium content is now available in the newly released Star Wars: Galactic Racer Speed Legends Update. Beloved podracers, private lobbies, input re-binding support, and more are included in the free update for all players. The post Star Wars: Galactic Racer | Official Speed Legends Update Trailer appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/gaming/articles/star-wars-galactic-racer-official-speed-legends-update-trailer/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/maxresdefault-13-300x169.jpg",
-      "date": "Mon, 07 Dec 2026 18:55:07 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "Coffee With Kenobi #872: Star Wars Starfighter & Ryan Gosling: A Conversation with The Film Talk (Part One)",
-      "description": "Join Dan Zehr and co for episode 872 of Coffee With Kenobi. The post Coffee With Kenobi #872: Star Wars Starfighter & Ryan Gosling: A Conversation with The Film Talk (Part One) appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/podcasts/articles/coffee-with-kenobi-872-star-wars-starfighter-ryan-gosling-a-conversation-with-the-film-talk-part-one/",
-      "image": "",
-      "date": "Mon, 07 Dec 2026 18:22:29 +0000"
     }
   ],
   "youtube": [
@@ -1182,6 +1182,15 @@
     {
       "category": "youtube",
       "source": "MrMario2011",
+      "title": "PS3 Hypervisor Exploit, Switch 2 Jailbreak Bricks, Switch 2 Games Running on Switch 1 - ModChat 151",
+      "description": "",
+      "url": "https://www.youtube.com/watch?v=LdPkhtDEh-w",
+      "image": "https://i.ytimg.com/vi/LdPkhtDEh-w/hqdefault.jpg",
+      "date": "2026-12-09T18:00:04+00:00"
+    },
+    {
+      "category": "youtube",
+      "source": "MrMario2011",
       "title": "How to Update ARK-5 CFW on PSP!",
       "description": "",
       "url": "https://www.youtube.com/watch?v=VGx0SnFO2WQ",
@@ -1259,15 +1268,6 @@
       "url": "https://www.youtube.com/watch?v=xf9HqSbZLsg",
       "image": "https://i.ytimg.com/vi/xf9HqSbZLsg/hqdefault.jpg",
       "date": "2026-10-24T17:00:30+00:00"
-    },
-    {
-      "category": "youtube",
-      "source": "MrMario2011",
-      "title": "PS5 13.60 Jailbreak & Hypervisor Exploit, Xbox 360 Softmod, Halo Ported to EVERYTHING - ModChat 149",
-      "description": "",
-      "url": "https://www.youtube.com/watch?v=-PXtg_eDYBY",
-      "image": "https://i.ytimg.com/vi/-PXtg_eDYBY/hqdefault.jpg",
-      "date": "2026-10-21T17:00:30+00:00"
     }
   ]
 }
