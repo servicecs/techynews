@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-12T11:21:51.597425+00:00",
+  "updated": "2026-12-13T03:10:11.395560+00:00",
   "mkd": [
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "Brave на компјутерите сега може секој нов „таб“ автоматски да го отвори во посебен „контејнер“",
+      "description": "Brave ја објави верзијата 1.101.63 за компјутери, која меѓу другото донесува нова поставка за „Containers“, односно „контејнерите3 во прелистувачот. Со опцијата „Open new tabs in“ секој нов „таб“ може автоматски да се отвори во одреден „контејнер“, а компанијата ја најави на X и објасни дека се наоѓа во делот „Containers“ во „Settings“ > „Content“. Според […]",
+      "url": "https://smartportal.mk/novosti/softver-prog/brave-na-kompjuterite-nov-tab-poseben-kontejner/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/poznan-pol-feb-2021-laptop-Depositphotos_490112710_XL-150x150.webp",
+      "date": "Sat, 12 Dec 2026 18:29:21 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "OpenAI го претстави GPT-6.3 Astra, модел што директно разбира звук и видео",
+      "description": "OpenAI вчера го претстави GPT-6.3 Astra, кој компанијата го нарекува нов главен модел „за најтешката работа“. Според OpenAI, тој поставува нов врв во програмирањето, визуелниот дизајн и професионалната работа. Најголемата новина е што Astra, според компанијата, може директно да обработува звук и видео. Според OpenAI, досега овие модели се потпирале на алатки, односно го претворале […]",
+      "url": "https://smartportal.mk/novosti/ai/openai-go-pretstavi-gpt-6-3-astra/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/august-2024-paraguay-photo-illustration-Depositphotos_736854532_XL-150x150.webp",
+      "date": "Sat, 12 Dec 2026 17:25:25 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "Инженерите ги вратија техничките податоци од Voyager 1 со помош на документација од 1981 година",
+      "description": "Voyager 1 од 8 декември повторно праќа технички податоци до Земјата, по повеќе од три недели во кои до антените на NASA стигнуваше само празен носечки сигнал. Леталото престана да праќа податоци на 14 ноември, неколку дена пред да стане првиот објект направен од човекот на еден светлосен ден од Земјата. Според NASA, тимот го […]",
+      "url": "https://smartportal.mk/novosti/nauka-istrazuvanja/inzenerite-gi-vratija-tehnickite-podatoci-od-voyager-1/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/11/voyager-1-advisory-image-2-nov-10-150x150.webp",
+      "date": "Sat, 12 Dec 2026 17:02:34 +0000"
+    },
     {
       "category": "mkd",
       "source": "SmartPortal",
@@ -66,213 +93,204 @@
     },
     {
       "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Google додаде стрипови во Gemini Notebook, па белешките сега може да станат илустрирана приказна",
-      "description": "Google во вторникот додаде нова опција во Gemini Notebook, алатката за истражување и учење што до летово се викаше NotebookLM, со која белешките и идеите од еден бележник може да се претворат во стрип со повеќе панели. Стриповите ги црта Nano Banana 3, новиот модел за слики што компанијата го претстави истиот ден. Според кратката […]",
-      "url": "https://smartportal.mk/novosti/ai/google-comics-gemini-notebook/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/google-notebook-comics-1-150x150.webp",
-      "date": "Thu, 10 Dec 2026 12:22:46 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Оперативниот систем за рутери OpenWrt ја скратува безбедносната поддршка поради малиот број волонтери",
-      "description": "OpenWrt, оперативниот систем со отворен код за рутери и други мрежни уреди, ја скратува безбедносната поддршка за своите стабилни верзии. Според објавата на Хауке Мертенс од 8 декември, секоја голема верзија отсега ќе добива безбедносни закрпи само додека не излезе следната. Досега секоја верзија беше поддржана најмалку една година или шест месеци по излегувањето на […]",
-      "url": "https://smartportal.mk/novosti/softver-prog/openwrt-skratuva-bezbednosna-poddrska/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/modern-router-wooden-table-room-Depositphotos_232361472_XL-150x150.webp",
-      "date": "Thu, 10 Dec 2026 11:16:13 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Microsoft го освежува изгледот на OneNote за Windows и iPad, а задачите добиваат нови квадратчиња",
-      "description": "Microsoft го претстави освежениот изглед на OneNote, кој засега стигнува до корисниците од програмата Microsoft 365 Insider на Windows и iPad. Според компанијата, апликацијата добива „почист и помодерен“ изглед, а стандардниот фонт станува Aptos. Aptos е фонтот што Microsoft го избра за замена на Calibri уште во 2023 година, кога почна да се воведува како […]",
-      "url": "https://smartportal.mk/novosti/softver-prog/microsoft-go-osvezuva-izgledot-na-onenote-za-windows-i-ipad/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/dhaka-bangladesh-oct-2024-microsoft-Depositphotos_752765010_XL-150x150.webp",
-      "date": "Thu, 10 Dec 2026 10:56:46 +0000"
+      "source": "Time.mk - All",
+      "title": "Тошковски изрази сочувство на Србија и понуди помош за спасувачките операции | Скопје1",
+      "description": "",
+      "url": "https://time.mk/c/f763e95a72/toskovski-izrazi-socuvstvo-na-srbija-i-ponudi-pomos-za-spasuvackite-operacii.html",
+      "image": "https://fls-a0a6331f-aa52-4911-bb98-f749c6b695c6.laravel.cloud/89170/conversions/text-max.jpg",
+      "date": "Sat, 12 Dec 2026 20:46:18 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Има загинати по силната експлозија во Србија, не се исклучува можноста за саботажа | Bloomberg Adria",
+      "title": "Страв од нова експлозија во Барич: Пожарникарите го бранат блокот Б | ТВ21",
       "description": "",
-      "url": "https://time.mk/c/bd37d6d8f8/ima-zaginati-po-silnata-eksplozija-vo-srbija-ne-se-isklucuva-moznosta-za-sabotaza.html",
-      "image": "https://mk.bloombergadria.com/data/images/2026-09-11/115928_depositphotos-55499299-xl_f.jpg?timestamp=1797030000",
-      "date": "Sat, 12 Dec 2026 09:42:19 +0000"
+      "url": "https://time.mk/c/52f6483129/strav-od-nova-eksplozija-vo-baric-pozarnikarite-go-branat-blokot-b.html",
+      "image": "https://mk.tv21.tv/wp-content/uploads/2026/12/Screenshot_10.jpg",
+      "date": "Sat, 12 Dec 2026 23:32:17 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Која е Дафина Стојаноска, бранителката на „традиционалните“ вредности од ВМРО-ДПМНЕ? | Рацин",
+      "title": "Филипче: Ќе ги информираме Венецијанската комисија и ОН за скандалозните амандмани на ВМРО-ДПМНЕ | 360 степени",
       "description": "",
-      "url": "https://time.mk/c/5cd6623d0d/koja-e-dafina-stojanoska-branitelkata-na-tradicionalnite-vrednosti-od-vmro-dpmne.html",
-      "image": "https://racin.mk/wp-content/uploads/2026/02/dafina-545x480.jpg?x52228",
-      "date": "Sat, 12 Dec 2026 10:14:22 +0000"
+      "url": "https://time.mk/c/907ace5be7/filipce-ke-gi-informirame-venecijanskata-komisija-i-on-za-skandaloznite-amandmani-na-vmro-dpmne.html",
+      "image": "https://360stepeni.mk/wp-content/uploads/2026/12/Venko-Filipche-SDSM-2.jpeg.png",
+      "date": "Sat, 12 Dec 2026 18:46:25 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Уште еден пожар избувна во фабрика од воената индустрија во Србија, огнот е локализиран | Фактор",
+      "title": "„Искрено ми е жал што предизвикавме дополнителна болка“ – Лина Пејовска го повлекува видеоспотот | Скопје1",
       "description": "",
-      "url": "https://time.mk/c/324ed4cae9/uste-eden-pozar-izbuvna-vo-fabrika-od-voenata-industrija-vo-srbija-ognot-e-lokaliziran.html",
-      "image": "https://faktor.mk/media/main/2026/12/20261212111605.jpg",
-      "date": "Sat, 12 Dec 2026 10:18:17 +0000"
+      "url": "https://time.mk/c/d4200acf4a/iskreno-mi-e-zal-sto-predizvikavme-dopolnitelna-bolka-lina-pejovska-go-povlekuva-videospotot.html",
+      "image": "https://fls-a0a6331f-aa52-4911-bb98-f749c6b695c6.laravel.cloud/89323/conversions/text-max.jpg",
+      "date": "Sat, 12 Dec 2026 13:48:20 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Time.mk - All",
+      "title": "Лефков: Стартуваме со кампањата „Очи в очи“, правиме се да сме постојано во комуникација со граѓаните | Скопје1",
+      "description": "",
+      "url": "https://time.mk/c/8223659f81/lefkov-startuvame-so-kampanjata-oci-v-oci-pravime-se-da-sme-postojano-vo-komunikacija-so-gragjanite.html",
+      "image": "https://fls-a0a6331f-aa52-4911-bb98-f749c6b695c6.laravel.cloud/89335/conversions/text-max.jpg",
+      "date": "Sat, 12 Dec 2026 17:08:16 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Time.mk - All",
+      "title": "ВМРО-ДПМНЕ ја почна кампањата „Очи в очи со граѓаните“, СДСМ прашува: „Со кој образ“ | 360 степени",
+      "description": "",
+      "url": "https://time.mk/c/6190c1fc8b/vmro-dpmne-ja-pocna-kampanjata-oci-v-oci-so-gragjanite-sdsm-prasuva-so-koj-obraz.html",
+      "image": "https://360stepeni.mk/wp-content/uploads/2026/12/image-40.png",
+      "date": "Sat, 12 Dec 2026 20:56:16 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
       "title": "ЕСМ: Не сме истражен орган да ја проверуваме сопственоста на компаниите за набавка на јагленот | Независен",
       "description": "",
-      "url": "https://time.mk/c/c0fc8a2f16/esm-ne-sme-istrazen-organ-da-ja-proveruvame-sopstvenosta-na-kompaniite-za-nabavka-na-jaglenot.html",
+      "url": "https://time.mk/c/962fd6708b/esm-ne-sme-istrazen-organ-da-ja-proveruvame-sopstvenosta-na-kompaniite-za-nabavka-na-jaglenot.html",
       "image": "https://nezavisen.mk/wp-content/uploads/2026/09/ESM-zgrada-na-plostad-1-bg.jpg",
       "date": "Sat, 12 Dec 2026 09:34:38 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Семејството на Ивана и Катја бара МВР итно да го повлече музичкиот спот: Тие не се ликови во филм, тие се наша секојдневна болка | Слободен Печат",
+      "title": "Тројца од предложените членови на НО на Алта банка Битола се од Комерцијална банка, од каде доаѓаат другите? | еМагазин",
       "description": "",
-      "url": "https://time.mk/c/e301d02b99/semejstvoto-na-ivana-i-katja-bara-mvr-itno-da-go-povlece-muzickiot-spot-tie-ne-se-likovi-vo-film-tie-se-nasa-sekojdnevna-bolka.html",
-      "image": "https://www.slobodenpecat.mk/wp-content/uploads/2026/12/MVR-PESNA-SEMEJNO-NASILSTVO-CRVENO-300x162.jpg",
-      "date": "Sat, 12 Dec 2026 11:06:17 +0000"
+      "url": "https://time.mk/c/42ca10012c/trojca-od-predlozenite-clenovi-na-no-na-alta-banka-bitola-se-od-komercijalna-banka-od-kade-doagjaat-drugite.html",
+      "image": "https://emagazin.mk/wp-content/uploads/2025/07/komercijalna-banka-300x199.jpg",
+      "date": "Sat, 12 Dec 2026 14:50:18 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Бернска Конвенција со осуда за дивоградбите и нелегалниот лов во НП Маврово | Градина",
+      "title": "Што се знае досега за експлозиите во Барич: „Прва искра“ срамнета со земја, најмалку 11 загинати и над 1.770 повредени – што ја предизвика серијата детонации и колкави се последиците? | Вечер Прес",
       "description": "",
-      "url": "https://time.mk/c/c183cc025d/bernska-konvencija-so-osuda-za-divogradbite-i-nelegalniot-lov-vo-np-mavrovo.html",
-      "image": "https://gradina.mk/wp-content/uploads/2026/12/20241203_124746-150x150.jpg",
-      "date": "Sat, 12 Dec 2026 10:04:39 +0000"
+      "url": "https://time.mk/c/7ea5fa0f01/sto-se-znae-dosega-za-eksploziite-vo-baric-prva-iskra-sramneta-so-zemja-najmalku-11-zaginati-i-nad-1-770-povredeni-sto-ja-predizvika-serijata-detonacii-i-kolkavi-se-posledicite.html",
+      "image": "https://www.vecer.press/wp-content/uploads/2026/12/baric1-n1-video.jpg",
+      "date": "Sat, 12 Dec 2026 16:26:17 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "БАНКАРСКО ИСКУСТВО И АКАДЕМСКО ЗНАЕЊЕ – Новиот Надзорен одбор на идната Комерцијална банка Битола | Пари",
+      "title": "ПРИПАДНИЧКА НА ЖАНДАРМЕРИЈАТА ЗАГИНАЛА ШТИТЕЈЌИ ГИ ДЕЦАТА СО СВОЕТО ТЕЛО Мајка го загубила животот во експлозијата во Барич | +инфо",
       "description": "",
-      "url": "https://time.mk/c/7f80c72716/bankarsko-iskustvo-i-akademsko-znaenje-noviot-nadzoren-odbor-na-idnata-komercijalna-banka-bitola.html",
-      "image": "http://pari.com.mk/wp-content/uploads/2026/12/Glass-Boardroom-with-ALTA-Logo.png",
-      "date": "Sat, 12 Dec 2026 09:48:18 +0000"
+      "url": "https://time.mk/c/73405bbb54/pripadnicka-na-zandarmerijata-zaginala-stitejki-gi-decata-so-svoeto-telo-majka-go-zagubila-zivotot-vo-eksplozijata-vo-baric.html",
+      "image": "https://plusinfo.mk/wp-content/uploads/2026/12/baric-a3.jpg",
+      "date": "Sat, 12 Dec 2026 21:10:22 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "СДСМ бара истрага за тендерите на ЕСМ: „Кој стои зад фирмата што доби единствена понуда за јаглен?“ | Скопје1",
+      "title": "Над 130.000 луѓе протестираа низ Германија против десничарската АфД | Скопје1",
       "description": "",
-      "url": "https://time.mk/c/bab40bf4f7/sdsm-bara-istraga-za-tenderite-na-esm-koj-stoi-zad-firmata-sto-dobi-edinstvena-ponuda-za-jaglen.html",
-      "image": "https://fls-a0a6331f-aa52-4911-bb98-f749c6b695c6.laravel.cloud/51892/conversions/265231-0.Basic-jaglen-max.jpg",
-      "date": "Sat, 12 Dec 2026 10:24:17 +0000"
+      "url": "https://time.mk/c/e9334c29c1/nad-130-000-lugje-protestiraa-niz-germanija-protiv-desnicarskata-afd.html",
+      "image": "https://fls-a0a6331f-aa52-4911-bb98-f749c6b695c6.laravel.cloud/89098/conversions/text-max.jpg",
+      "date": "Sat, 12 Dec 2026 19:56:17 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Ангелов: И понудивме помош на Србија, но вратија дека засега немаат потреба од меѓународна помош | Фокус",
+      "title": "Трамп го повикал Зеленски да отпатува во Москва и директно да преговара со Путин, открива „Фајненшл тајмс“ | Макфакс",
       "description": "",
-      "url": "https://time.mk/c/dd7d05f6f8/angelov-i-ponudivme-pomos-na-srbija-no-vratija-deka-zasega-nemaat-potreba-od-megjunarodna-pomos.html",
-      "image": "https://fokus.mk/wp-content/uploads/2026/12/eksplozija-Belgrad.png",
-      "date": "Sat, 12 Dec 2026 10:50:20 +0000"
+      "url": "https://time.mk/c/4967b13b62/tramp-go-povikal-zelenski-da-otpatuva-vo-moskva-i-direktno-da-pregovara-so-putin-otkriva-fajnensl-tajms.html",
+      "image": "https://makfax.com.mk/wp-content/uploads/2025/12/tramp-zelenski-belakukja-objava-Screenshot-2025-12-29-064246.jpg",
+      "date": "Sat, 12 Dec 2026 21:02:18 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Српскиот министер за одбрана не ја исклучува можноста за саботажа во фабриката за експлозиви | Скопје1",
+      "title": "Ѓорѓиевски: Очи в очи со народот – така најдобро се гледа до каде сме и што уште треба да направиме! | Журнал",
       "description": "",
-      "url": "https://time.mk/c/3a11fa4ad0/srpskiot-minister-za-odbrana-ne-ja-isklucuva-moznosta-za-sabotaza-vo-fabrikata-za-eksplozivi.html",
-      "image": "https://fls-a0a6331f-aa52-4911-bb98-f749c6b695c6.laravel.cloud/89270/conversions/text-max.jpg",
-      "date": "Sat, 12 Dec 2026 09:36:38 +0000"
+      "url": "https://time.mk/r/NONE/c902396e05/gjorgjievski-oci-v-oci-so-narodot-taka-najdobro-se-gleda-do-kade-sme-i-sto-uste-treba-da-napravime.html?src=rss",
+      "image": "https://zurnal.mk/wp-content/uploads/2026/12/zurnal-rss-369758.png",
+      "date": "Sat, 12 Dec 2026 21:28:25 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "КРАЈ НА ЕРАТА НА НЕТАНЈАХУ НА ВРВОТ НА ИЗРАЕЛ Во опозиција го чекаат судења и истрага за нападот од 7 октомври | +инфо",
+      "title": "Изграден, доправан и саниран – конечно е во употреба, може да се вози по патот од Водно до Сопиште | Слободен Печат",
       "description": "",
-      "url": "https://time.mk/c/07b7c525fc/kraj-na-erata-na-netanjahu-na-vrvot-na-izrael-vo-opozicija-go-cekaat-sudenja-i-istraga-za-napadot-od-7-oktomvri.html",
-      "image": "https://plusinfo.mk/wp-content/uploads/2026/12/netanjahu-e1796999854829.jpg",
-      "date": "Sat, 12 Dec 2026 05:22:17 +0000"
+      "url": "https://time.mk/c/7c6a6d0266/izgraden-dopravan-i-saniran-konecno-e-vo-upotreba-moze-da-se-vozi-po-patot-od-vodno-do-sopiste.html",
+      "image": "https://www.slobodenpecat.mk/wp-content/uploads/2026/12/933036987_1743910233760633_2023474282378240675_n-300x200.jpg",
+      "date": "Sat, 12 Dec 2026 12:06:38 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "ПАЃААТ ГЛОБАЛНИТЕ ЦЕНИ НА НАФТАТА, во понеделник се очекува и намалување на цените од Регулаторната комисија за енергетика | Економија и Бизнис",
+      "title": "Тинејџер самиот се пријавил во полиција откако со тврд предмет тешко повредил 22-годишно момче | Слободен Печат",
       "description": "",
-      "url": "https://time.mk/c/782c3f543d/pagjaat-globalnite-ceni-na-naftata-vo-ponedelnik-se-ocekuva-i-namaluvanje-na-cenite-od-regulatornata-komisija-za-energetika.html",
-      "image": "https://ekonomijaibiznis.mk/wp-content/uploads/2026/03/pumpiblisku-1.jpg",
-      "date": "Sat, 12 Dec 2026 09:10:22 +0000"
+      "url": "https://time.mk/c/d61604bea9/tinejdzer-samiot-se-prijavil-vo-policija-otkako-so-tvrd-predmet-tesko-povredil-22-godisno-momce.html",
+      "image": "https://www.slobodenpecat.mk/wp-content/uploads/2020/03/policzija-300x166.png",
+      "date": "Sat, 12 Dec 2026 14:58:25 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Цела ноќ на терен, утрово сите улици во Гази Баба се проодни – Стефковски се заблагодари на екипите | Скопје1",
+      "title": "Детали за трагедијата во Кисела Вода: Загинатиот пешак имал 75 години, во него удрил „голф“ | Скопје1",
       "description": "",
-      "url": "https://time.mk/c/629e35d9ce/cela-nok-na-teren-utrovo-site-ulici-vo-gazi-baba-se-proodni-stefkovski-se-zablagodari-na-ekipite.html",
-      "image": "https://fls-a0a6331f-aa52-4911-bb98-f749c6b695c6.laravel.cloud/89286/conversions/text-max.jpg",
-      "date": "Sat, 12 Dec 2026 09:54:21 +0000"
+      "url": "https://time.mk/c/1be80cdabb/detali-za-tragedijata-vo-kisela-voda-zaginatiot-pesak-imal-75-godini-vo-nego-udril-golf.html",
+      "image": "https://fls-a0a6331f-aa52-4911-bb98-f749c6b695c6.laravel.cloud/89342/conversions/text-max.jpg",
+      "date": "Sat, 12 Dec 2026 19:16:18 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Ѓорѓиевски: Дислокацијата на големите индустриски загадувачи ќе биде предвидена со новиот ГУП на Скопје | Press24",
+      "title": "Екипите на „Охридски Комуналец“ цела ноќ на терен – се отстрануваат мразот и снегот од коловозите | Охрид1",
       "description": "",
-      "url": "https://time.mk/c/06fa426473/gjorgjievski-dislokacijata-na-golemite-industriski-zagaduvaci-ke-bide-predvidena-so-noviot-gup-na-skopje.html",
-      "image": "http://press24.mk/wp-content/uploads/ndb-featured/88131.jpg",
-      "date": "Fri, 11 Dec 2026 18:02:23 +0000"
+      "url": "https://time.mk/c/535b74c6c8/ekipite-na-ohridski-komunalec-cela-nok-na-teren-se-otstranuvaat-mrazot-i-snegot-od-kolovozite.html",
+      "image": "https://ohrid1.com/wp-content/uploads/2026/12/kom36-750x460.jpg",
+      "date": "Sat, 12 Dec 2026 20:28:18 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Осум лица уапсени за безобѕирно управување возило – сите возеле без дозвола, тројца биле пијани | Скопје1",
+      "title": "Охрид е домаќин на Петтиот Македонски нуркачки конгрес | Охрид1",
       "description": "",
-      "url": "https://time.mk/c/01489bbbb2/osum-lica-uapseni-za-bezobzirno-upravuvanje-vozilo-site-vozele-bez-dozvola-trojca-bile-pijani.html",
-      "image": "https://fls-a0a6331f-aa52-4911-bb98-f749c6b695c6.laravel.cloud/88918/conversions/text-max.jpg",
-      "date": "Sat, 12 Dec 2026 10:46:17 +0000"
+      "url": "https://time.mk/c/c664fe22e0/ohrid-e-domakin-na-pettiot-makedonski-nurkacki-kongres.html",
+      "image": "https://ekonomijaibiznis.mk/wp-content/uploads/2026/12/ohrdinurkaci-1024x576.webp",
+      "date": "Sat, 12 Dec 2026 17:08:16 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Малолетник тешко повредил 22 годишник со тврд предмет, па сам се пријавил во полиција | Скопје1",
+      "title": "Синот на Ведрана Рудан за својата одлука да нема деца: „Ти благодарам, мамо, за тоа“ | Слободен Печат",
       "description": "",
-      "url": "https://time.mk/c/d55f685265/maloletnik-tesko-povredil-22-godisnik-so-tvrd-predmet-pa-sam-se-prijavil-vo-policija.html",
-      "image": "https://fls-a0a6331f-aa52-4911-bb98-f749c6b695c6.laravel.cloud/88546/conversions/text-max.jpg",
-      "date": "Sat, 12 Dec 2026 11:08:16 +0000"
+      "url": "https://time.mk/c/624030fe48/sinot-na-vedrana-rudan-za-svojata-odluka-da-nema-deca-ti-blagodaram-mamo-za-toa.html",
+      "image": "https://www.slobodenpecat.mk/wp-content/uploads/2026/08/vedrana-rudan-Foto-Printskrin-Fejsbuk-300x177.jpg",
+      "date": "Sat, 12 Dec 2026 17:02:19 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Забрана за камиони на четири патни правци, блокирани делниците преку Буково, Ѓавато и Пресека | Скопје1",
+      "title": "Зошто секоја зима светот се враќа на „Оревокршачка“? | Трн",
       "description": "",
-      "url": "https://time.mk/c/3902e79afe/zabrana-za-kamioni-na-cetiri-patni-pravci-blokirani-delnicite-preku-bukovo-gjavato-i-preseka.html",
-      "image": "https://fls-a0a6331f-aa52-4911-bb98-f749c6b695c6.laravel.cloud/77560/conversions/text-max.jpg",
-      "date": "Sat, 12 Dec 2026 08:36:23 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Time.mk - All",
-      "title": "Првиот снег го побеле Охрид, екипите на „Охридски Комуналец“ на терен | Охрид1",
-      "description": "",
-      "url": "https://time.mk/c/fc665aabf6/prviot-sneg-go-pobele-ohrid-ekipite-na-ohridski-komunalec-na-teren.html",
-      "image": "https://ohrid1.com/wp-content/uploads/2026/12/km2-750x460.jpg",
-      "date": "Sat, 12 Dec 2026 07:52:19 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Time.mk - All",
-      "title": "„И ние сме работници со работнички права“ – Тања Мицков со повик за солидарност од сцената на Театар „Комедија“ | Скопје1",
-      "description": "",
-      "url": "https://time.mk/c/9163fcb875/i-nie-sme-rabotnici-so-rabotnicki-prava-tanja-mickov-so-povik-za-solidarnost-od-scenata-na-teatar-komedija.html",
-      "image": "https://fls-a0a6331f-aa52-4911-bb98-f749c6b695c6.laravel.cloud/89284/conversions/text-max.jpg",
-      "date": "Sat, 12 Dec 2026 09:48:18 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Time.mk - All",
-      "title": "Таткото и полубратот на Џонбенет Ремзи: Никој не нè консултираше за серијата на Нетфликс | Таратур",
-      "description": "",
-      "url": "https://time.mk/c/fc1e47c69b/tatkoto-i-polubratot-na-dzonbenet-remzi-nikoj-ne-ne-konsultirase-za-serijata-na-netfliks.html",
-      "image": "https://www.taratur.com/wp-content/uploads/2026/12/jonbenet-ramsey-netflix-family-response-850x491.webp",
-      "date": "Sat, 12 Dec 2026 09:48:18 +0000"
+      "url": "https://time.mk/r/NONE/0b3d4a1808/zosto-sekoja-zima-svetot-se-vraka-na-orevokrsacka.html?src=rss",
+      "image": "https://trn.mk/wp-content/uploads/2026/12/tereshkina_nutrecker_by_razina1.jpg",
+      "date": "Fri, 11 Dec 2026 08:22:27 +0000"
     }
   ],
   "de": [
+    {
+      "category": "de",
+      "source": "Tarnkappe",
+      "title": "Internetfreiheit in Gefahr: Proton warnt EU, Cloudflare kappt 1.1.1.1",
+      "description": "Internetfreiheit in Gefahr: Proton warnt vor EU-Plänen gegen VPNs. Cloudflare zieht 1.1.1.1 wegen Piraterie-Sperren aus Belgien zurück. Der Artikel Internetfreiheit in Gefahr: Proton warnt EU, Cloudflare kappt 1.1.1.1 erschien zuerst auf TARNKAPPE.INFO",
+      "url": "https://tarnkappe.info/artikel/rechtssachen/internetfreiheit-proton-cloudflare-dns-sperren-belgien-337046.html",
+      "image": "https://cdn.tarnkappe.info/wpimg/internetfreiheit-proton-cloudflare-dns-sperren-belgien",
+      "date": "Sat, 12 Dec 2026 16:51:35 +0000"
+    },
+    {
+      "category": "de",
+      "source": "Tarnkappe",
+      "title": "GEEKOM Air12 2026 im Test: Was leistet dieser kompakte Mini-PC?",
+      "description": "Der GEEKOM Air12 2026 im Praxistest: Wie schlägt sich der Mini-PC bei Office, 4K-Streaming, Retro-Gaming und unter Linux? Der Artikel GEEKOM Air12 2026 im Test: Was leistet dieser kompakte Mini-PC? erschien zuerst auf TARNKAPPE.INFO",
+      "url": "https://tarnkappe.info/test/geekom-air12-2026-im-test-was-leistet-dieser-kompakte-mini-pc-337027.html",
+      "image": "https://cdn.tarnkappe.info/wp-content/uploads/GEEKOM_Air12_2026_Test.jpg",
+      "date": "Sat, 12 Dec 2026 11:26:49 +0000"
+    },
     {
       "category": "de",
       "source": "Tarnkappe",
@@ -434,27 +452,72 @@
       "url": "https://tarnkappe.info/artikel/gaming/gta-6-pc-port-take-two-dmca-rundumschlag-github-336627.html",
       "image": "https://cdn.tarnkappe.info/wpimg/gta-6-pc-port-take-two-dmca-rundumschlag-github",
       "date": "Wed, 02 Dec 2026 16:36:27 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "Cyberpunk 2077 war voller Bugs, bei GTA 6 sind es nur Schönheitsfehler?",
-      "description": "GTA 6 kämpft trotz des Milliardenbudgets mit vielen Bugs und schlechter KI-Umsetzung. Spieler berichten von defekten PS5- und Xbox-Konsolen. Der Artikel Cyberpunk 2077 war voller Bugs, bei GTA 6 sind es nur Schönheitsfehler? erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/kommentar/automatiscgta-6-cyberpunk-2077-bugs-spielepresseher-entwurf-336585.html",
-      "image": "https://cdn.tarnkappe.info/wp-content/uploads/GTA6-cyberpunk-2077-mit-bugs.png",
-      "date": "Tue, 01 Dec 2026 08:17:49 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "Illegales IPTV: Europol verfolgt 26 Millionen Euro in Kryptowährungen",
-      "description": "Illegales IPTV im Visier: Europol verfolgt 26 Mio. Euro in Kryptowährungen und geht international gegen 57 Piraten-Streaming-Dienste vor. Der Artikel Illegales IPTV: Europol verfolgt 26 Millionen Euro in Kryptowährungen erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/artikel/iptv/illegales-iptv-europol-kryptowaehrungen-26-millionen-336565.html",
-      "image": "https://cdn.tarnkappe.info/wpimg/illegales-iptv-europol-kryptowaehrungen-26-millionen",
-      "date": "Mon, 30 Nov 2026 17:26:41 +0000"
     }
   ],
   "eng": [
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "CD Projekt Red Says It Won’t Become a Hollywood-Brained Studio",
+      "description": "Despite what 'The Witcher IV' and 'Cyberpunk 2077' would have you think, CDPR isn't picking stars for the sake of it.",
+      "url": "https://gizmodo.com/cd-projekt-red-says-it-wont-become-a-hollywood-brained-studio-2000852015",
+      "image": "https://gizmodo.com/app/uploads/2026/12/witcher-4-lady-gaga-1280x853.jpg",
+      "date": "Sat, 12 Dec 2026 19:50:14 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Joi AI Encourages Users to Treat AI Chatbot Use as ‘Losing Your Virginity to AI’",
+      "description": "The company kindly answered some of our questions about this concept.",
+      "url": "https://gizmodo.com/joi-ai-encourages-users-to-treat-ai-chatbot-use-as-losing-your-virginity-to-ai-2000852087",
+      "image": "https://gizmodo.com/app/uploads/2026/12/chatbot-sex-virginity-1280x927.jpg",
+      "date": "Sat, 12 Dec 2026 19:26:54 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "What AI May Have to Do With the Airline Breaches in the U.K. and Europe",
+      "description": "We're all feeling the effects of outages and breaches lately.",
+      "url": "https://gizmodo.com/what-ai-may-have-to-do-with-the-airline-breaches-in-the-u-k-and-europe-2000852085",
+      "image": "https://gizmodo.com/app/uploads/2026/07/ryanair-plane-germany-1280x823.jpg",
+      "date": "Sat, 12 Dec 2026 18:29:24 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "‘Spider-Verse’ and ‘Sonic 4’ Are Some of the Biggest Trailers Ever",
+      "description": "Excited for 'Beyond the Spider-Verse' or 'Sonic 4'? Tracking metrics show you probably are, and by quite a lot.",
+      "url": "https://gizmodo.com/spider-verse-and-sonic-4-are-some-of-the-biggest-trailers-ever-2000852082",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Beyond-Spider-Verse-Trailer-14-1280x854.jpg",
+      "date": "Sat, 12 Dec 2026 17:25:32 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Okay, Static, Let’s Do This (Hopefully) One Last Time",
+      "description": "Between 'Injustice 3' and current and new comics, Static is having the moment fans have wanted for years.",
+      "url": "https://gizmodo.com/okay-static-lets-do-this-hopefully-one-last-time-2000851895",
+      "image": "https://gizmodo.com/app/uploads/2026/12/static-dc-hed-1280x853.jpg",
+      "date": "Sat, 12 Dec 2026 15:30:43 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Employers in California Required to Announce AI-Based Layoffs Starting Jan. 1",
+      "description": "How quickly will AI replace every human worker?",
+      "url": "https://gizmodo.com/employers-in-california-required-to-announce-ai-based-layoffs-starting-jan-1-2000852008",
+      "image": "https://gizmodo.com/app/uploads/2026/12/gavin-newsom-hollywood-1280x854.jpg",
+      "date": "Sat, 12 Dec 2026 14:25:09 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "How Many Dimensions Does the Universe Have—and How Many Do We Need?",
+      "description": "We asked experts whether extra dimensions exist, whether we’ll ever detect them, and what they might explain.",
+      "url": "https://gizmodo.com/how-many-dimensions-does-the-universe-have-and-how-many-do-we-need-2000851812",
+      "image": "https://gizmodo.com/app/uploads/2026/12/giz-asks-how-many-dimensions-top-1280x853.jpg",
+      "date": "Sat, 12 Dec 2026 12:30:02 +0000"
+    },
     {
       "category": "eng",
       "source": "Gizmodo",
@@ -574,69 +637,6 @@
     },
     {
       "category": "eng",
-      "source": "Gizmodo",
-      "title": "Intel and AMD’s Next-Gen Chips Are Set to Fight Over a PC Wasteland",
-      "description": "PCs are getting that much more powerful. You're going to have a rough time affording them.",
-      "url": "https://gizmodo.com/intel-and-amds-next-gen-chips-are-set-to-fight-over-a-pc-wasteland-2000851825",
-      "image": "https://gizmodo.com/app/uploads/2025/10/intel-panther-lake-2-1280x853.jpg",
-      "date": "Fri, 11 Dec 2026 18:45:51 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Anthropic’s AI Doomsday Clock Just Ticked a Little Closer to Midnight",
-      "description": "Dario Amodei says other tech CEOs building AI don’t “understand the nature of these systems.” His company isn't confident it does either—at least not when it comes to preventing the technology from causing harm.",
-      "url": "https://gizmodo.com/anthropics-ai-doomsday-clock-just-ticked-a-little-closer-to-midnight-2000851851",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Anthropic-1280x853.jpeg",
-      "date": "Fri, 11 Dec 2026 18:30:19 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "From Bill Gates to Sam Altman, World’s Elite Had Passports Exposed Via ‘God Mode’ Access in Immigration Systems",
-      "description": "A security researcher obtained world leaders’ passport details via a simple name search after gaining admin access to immigration systems in six countries.",
-      "url": "https://gizmodo.com/from-bill-gates-to-sam-altman-worlds-elite-had-passports-exposed-via-god-mode-access-in-immigration-systems-2000851869",
-      "image": "https://gizmodo.com/app/uploads/2026/03/bill-gates-2026-1280x863.jpg",
-      "date": "Fri, 11 Dec 2026 18:15:30 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Matic Teases a Cuphead-Looking Robot for the Spring",
-      "description": "The new Matic has no name, but it does have arms.",
-      "url": "https://gizmodo.com/new-matic-robot-teaser-2000851821",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Matic-robot-1280x853.jpg",
-      "date": "Fri, 11 Dec 2026 18:15:21 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Josh Gad’s ‘Spaceballs: The New One’ Character Links Back to the Original",
-      "description": "Gad co-stars with Mel Brooks, Rick Moranis, Bill Pullman, Keke Palmer, and Lewis Pullman, in the April 2027 film.",
-      "url": "https://gizmodo.com/josh-gads-spaceballs-the-new-one-character-links-back-to-the-original-2000851831",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Spaceballs-2-Josh-Gad-Spew-1280x853.jpg",
-      "date": "Fri, 11 Dec 2026 18:00:46 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "This Hedgehog Walked a Record Distance in a Single Night. That’s a Problem",
-      "description": "A new study tracked 11 hedgehogs using GPS devices attached to the back of their spines.",
-      "url": "https://gizmodo.com/a-hedgehog-set-a-distance-record-in-a-single-night-thats-a-problem-2000851815",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Hedgehog-World-Record-Distance-One-Night-1280x853.jpg",
-      "date": "Fri, 11 Dec 2026 17:30:47 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Someone Is Selling a Vault Full of Forgotten Software History for Surprisingly Cheap",
-      "description": "If you've ever wanted multiple early editions of Photoshop, this is your chance.",
-      "url": "https://gizmodo.com/someone-is-selling-a-vault-full-of-forgotten-software-history-for-surprisingly-cheap-2000851778",
-      "image": "https://gizmodo.com/app/uploads/2026/12/software-auction-1280x853.jpg",
-      "date": "Fri, 11 Dec 2026 17:10:00 +0000"
-    },
-    {
-      "category": "eng",
       "source": "Lifehacker",
       "title": "10 Hacks Every Google Tasks User Should Know",
       "description": "Google's deceptively simple to-do app has a lot more to offer, especially if you already live in the Google ecosystem.",
@@ -730,6 +730,15 @@
     {
       "category": "starwars",
       "source": "Star Wars News Net",
+      "title": "Review: ‘The Book Of Boba Fett’ #7 Goes Out With A Bang",
+      "description": "The Book of Boba Fett issue #7 concludes the adaptation of the Disney Plus series, capturing the explosive action of The post Review: ‘The Book Of Boba Fett’ #7 Goes Out With A Bang appeared first on Star Wars News Net .",
+      "url": "https://www.starwarsnewsnet.com/2026/12/review-the-book-of-boba-fett-7-goes-out-with-a-bang.html",
+      "image": "https://www.starwarsnewsnet.com/wp-content/uploads/2026/12/BOBF7_header.jpg",
+      "date": "Sat, 12 Dec 2026 15:36:54 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Star Wars News Net",
       "title": "‘Star Wars: Ahsoka’ Season 2 Delves Into How the Past Haunts Ahsoka",
       "description": "Ahsoka Tano actress Rosario Dawson explains how her character’s memories and experiences haunt her in the second season of Star The post ‘Star Wars: Ahsoka’ Season 2 Delves Into How the Past Haunts Ahsoka appeared first on Star Wars News Net .",
       "url": "https://www.starwarsnewsnet.com/2026/12/star-wars-ahsoka-season-2-delves-into-how-the-past-haunts-ahsoka.html",
@@ -798,15 +807,6 @@
       "url": "https://www.starwarsnewsnet.com/2026/12/bafta-game-awards-nominates-star-wars-galactic-racer-for-best-game-category-zero-company-also-recognized.html",
       "image": "https://www.starwarsnewsnet.com/wp-content/uploads/2026/12/Bafta-Game-Awards-Star-Wars-Banner.png",
       "date": "Tue, 08 Dec 2026 21:50:14 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Star Wars News Net",
-      "title": "‘Star Wars’ Scores Nominations At Children’s and Family Emmy Awards",
-      "description": "The nominations for the 5th edition of the Children’s and Family Emmy Awards were announced today, with four total nominations The post ‘Star Wars’ Scores Nominations At Children’s and Family Emmy Awards appeared first on Star Wars News Net .",
-      "url": "https://www.starwarsnewsnet.com/2026/12/star-wars-scores-nominations-at-childrens-and-family-emmy-awards.html",
-      "image": "https://www.starwarsnewsnet.com/wp-content/uploads/2025/11/Screenshot-2025-11-19-11.20.07-AM.png",
-      "date": "Tue, 08 Dec 2026 20:55:18 +0000"
     },
     {
       "category": "starwars",
@@ -1182,6 +1182,15 @@
     {
       "category": "youtube",
       "source": "MrMario2011",
+      "title": "How to Jailbreak Your PS4 on Firmware 14.02 or Lower with WebKitty!",
+      "description": "",
+      "url": "https://www.youtube.com/watch?v=Ih4ZBINn4Wo",
+      "image": "https://i.ytimg.com/vi/Ih4ZBINn4Wo/hqdefault.jpg",
+      "date": "2026-12-12T18:00:06+00:00"
+    },
+    {
+      "category": "youtube",
+      "source": "MrMario2011",
       "title": "PS3 Hypervisor Exploit, Switch 2 Jailbreak Bricks, Switch 2 Games Running on Switch 1 - ModChat 151",
       "description": "",
       "url": "https://www.youtube.com/watch?v=LdPkhtDEh-w",
@@ -1259,15 +1268,6 @@
       "url": "https://www.youtube.com/watch?v=CZBw4sxFBdI",
       "image": "https://i.ytimg.com/vi/CZBw4sxFBdI/hqdefault.jpg",
       "date": "2026-10-28T17:00:08+00:00"
-    },
-    {
-      "category": "youtube",
-      "source": "MrMario2011",
-      "title": "How to Use FTP on a Modded Xbox 360 with Aurora - Network File Transfer Setup",
-      "description": "",
-      "url": "https://www.youtube.com/watch?v=xf9HqSbZLsg",
-      "image": "https://i.ytimg.com/vi/xf9HqSbZLsg/hqdefault.jpg",
-      "date": "2026-10-24T17:00:30+00:00"
     }
   ]
 }
