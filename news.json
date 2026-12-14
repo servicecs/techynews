@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-13T18:15:59.615040+00:00",
+  "updated": "2026-12-14T08:09:00.679381+00:00",
   "mkd": [
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "Прелистувачот Zen доби заклучени простори, режим за програмери и преработен поделен екран",
+      "description": "Zen, прелистувачот со отворен код заснован на Firefox, доби нова верзија, 1.26b, која е надградена на Firefox 162. Тимот на прелистувачот на X ги издвои подобрените перформанси, новиот режим за програмери и преработениот „Split View“. Кај поделениот екран секој дел сега има своја лента со адресата, информациите за страницата и мени за распоред. Од него […]",
+      "url": "https://smartportal.mk/novosti/softver-prog/prelistuvacot-zen-verzija-1-26b/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/ComImage.DV0rTSHO_Z1aH5BP-150x150.webp",
+      "date": "Sun, 13 Dec 2026 18:55:19 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "Google ги претстави minis, агенти во Workspace од кои тимските добиваат сопствена имејл адреса",
+      "description": "Google го воведува Gemini агентот директно во Gmail, Docs, Sheets, Slides и Chat, а заедно со него и „minis“, посебни агенти наменети за одредена улога, задача или проект. Наместо инструкции чекор по чекор, на Gemini му се дава цел, а тој работата ја завршува низ повеќе апликации, објави Google. Агентот е оптимизиран за Gemini 4 […]",
+      "url": "https://smartportal.mk/novosti/ai/google-minis-agenti-workspace/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/28390_Sobi_Blog-Graphics_2436x1200_2_1.max-2500x2500-1-150x150.webp",
+      "date": "Sun, 13 Dec 2026 18:42:06 +0000"
+    },
     {
       "category": "mkd",
       "source": "SmartPortal",
@@ -75,201 +93,183 @@
     },
     {
       "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Buffer доби апликација за macOS што овозможува закажување објави од горната лента и Safari",
-      "description": "Buffer, една од попознатите алатки за закажување објави на Instagram, X, LinkedIn, Threads, Bluesky и други мрежи, од вчера има и апликација за Mac. Компанијата ја опишува како изворна апликација изградена на истата основа како апликацијата за iPhone, а таа работи заедно со веб и мобилните верзии. По инсталацијата, иконата на Buffer стои во горната […]",
-      "url": "https://smartportal.mk/novosti/softver-prog/buffer-dobi-aplikacija-za-mac/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/Buffer-Mac-Blog-150x150.webp",
-      "date": "Fri, 11 Dec 2026 10:23:06 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Grok Bot доби апликација за Apple Watch, а со „AI“ агентите се разговара преку повик",
-      "description": "Grok Bot, апликацијата со „AI“ агенти што SpaceXSI ја разви заедно со тимот на Cursor, доби верзија за Apple Watch. Новоста ја објави профилот на Grok Bot на X во четвртокот навечер, со кратко видео од часовникот. Grok Bot не е истото што и апликацијата Grok. Тоа е посебна апликација во која корисникот создава ботови, […]",
-      "url": "https://smartportal.mk/novosti/ai/grok-bot-apple-watch/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/grok-bot-apple-watch-f-150x150.webp",
-      "date": "Fri, 11 Dec 2026 09:50:08 +0000"
+      "source": "Time.mk - All",
+      "title": "„Зошто е дозволено да се натрупа толку голема количина експлозив во Барич? БИА, ВОА и ВБА мора да одговорат на три клучни прашања! | Вечер Прес",
+      "description": "",
+      "url": "https://time.mk/c/f1b9ba04f5/zosto-e-dozvoleno-da-se-natrupa-tolku-golema-kolicina-eksploziv-vo-baric-bia-voa-i-vba-mora-da-odgovorat-na-tri-klucni-prasanja.html",
+      "image": "https://www.vecer.press/wp-content/uploads/2026/12/baric-epa-dekem26.jpg",
+      "date": "Mon, 14 Dec 2026 06:28:38 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Бројот на загинати во експлозиите во Барич се искачи на 14, спасувачите пребарале околу 330 куќи | Макфакс",
+      "title": "Законот за животната средина повторно во Собрание – Потребни се 61 пратенички глас за електраните да работат без еколошка дозвола | Трн",
       "description": "",
-      "url": "https://time.mk/c/67816ebbce/brojot-na-zaginati-vo-eksploziite-vo-baric-se-iskaci-na-14-spasuvacite-prebarale-okolu-330-kuki.html",
-      "image": "https://makfax.com.mk/wp-content/uploads/2026/12/srbija-pozar.webp",
-      "date": "Sun, 13 Dec 2026 18:08:16 +0000"
+      "url": "https://time.mk/c/f17d55dec1/zakonot-za-zivotnata-sredina-povtorno-vo-sobranie-potrebni-se-61-pratenicki-glas-za-elektranite-da-rabotat-bez-ekoloska-dozvola.html",
+      "image": "https://trn.mk/wp-content/uploads/2026/12/tecz_„negotino_2.jpg",
+      "date": "Mon, 14 Dec 2026 06:38:15 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Србија ја зголеми безбедноста во сите воени објекти: Во Барич сè уште не е безбедно за враќање, ниту една причина за експлозијата засега не е исклучена | Вечер Прес",
+      "title": "Златото повторно поевтинува: Инвеститорите во исчекување на новите податоци за инфлацијата во САД | Банкарство.мк",
       "description": "",
-      "url": "https://time.mk/c/898fbb0b07/srbija-ja-zgolemi-bezbednosta-vo-site-voeni-objekti-vo-baric-se-uste-ne-e-bezbedno-za-vrakanje-nitu-edna-pricina-za-eksplozijata-zasega-ne-e-isklucena.html",
-      "image": "https://www.vecer.press/wp-content/uploads/2026/12/cupic-aleksandar-epa-noem26-epa-696x464-1.jpg",
-      "date": "Sun, 13 Dec 2026 18:02:17 +0000"
+      "url": "https://time.mk/c/0581588a3a/zlatoto-povtorno-poevtinuva-investitorite-vo-iscekuvanje-na-novite-podatoci-za-inflacijata-vo-sad.html",
+      "image": "https://cdn.bankarstvo.mk/wp-content/uploads/2026/02/gold-price-bankarstvo-300x168.png",
+      "date": "Mon, 14 Dec 2026 08:08:19 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Вреди: Со ДУИ, правосудниот испит 100% само на македонски | Макфакс",
+      "title": "Руски воен медиум за експлозијата во Србија – фабриката имала голем број нарачки за Украина | Фокус",
       "description": "",
-      "url": "https://time.mk/c/549aa785fa/vredi-so-dui-pravosudniot-ispit-100-samo-na-makedonski.html",
-      "image": "https://makfax.com.mk/wp-content/uploads/2026/05/vlen.webp",
-      "date": "Sun, 13 Dec 2026 16:04:24 +0000"
+      "url": "https://time.mk/c/617dd024f3/ruski-voen-medium-za-eksplozijata-vo-srbija-fabrikata-imala-golem-broj-naracki-za-ukraina.html",
+      "image": "https://fokus.mk/wp-content/uploads/2026/12/Barik-fabrika.png",
+      "date": "Mon, 14 Dec 2026 07:58:21 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Дипломатски Божиќен базар – над 20 амбасади во мисија за помош на децата во Гевгелија, Сиљановска: Нивното секојдневие да биде исполнето со повеќе грижа, внимание и детска радост | ТВ21",
+      "title": "Подобри услови за породување и постпородилна нега на ГАК | Press24",
       "description": "",
-      "url": "https://time.mk/c/d82434e9ba/diplomatski-boziken-bazar-nad-20-ambasadi-vo-misija-za-pomos-na-decata-vo-gevgelija-siljanovska-nivnoto-sekojdnevie-da-bide-ispolneto-so-poveke-griza-vnimanie-i-detska-radost.html",
-      "image": "https://mk.tv21.tv/wp-content/uploads/2026/12/siljanovska-bozicen-bazar-1024x657.png",
-      "date": "Sun, 13 Dec 2026 18:02:17 +0000"
+      "url": "https://time.mk/c/c32ddfef52/podobri-uslovi-za-poroduvanje-i-postporodilna-nega-na-gak.html",
+      "image": "http://press24.mk/wp-content/uploads/ndb-featured/88283.png",
+      "date": "Mon, 14 Dec 2026 07:10:21 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Николоски: Следната година се надевам дека ќе ги видиме првите машини на експресниот пат кон Бугарија | Скопје1",
+      "title": "Антицрковното лице на Левица | Религија",
       "description": "",
-      "url": "https://time.mk/c/8cdaf0beb8/nikoloski-slednata-godina-se-nadevam-deka-ke-gi-vidime-prvite-masini-na-ekspresniot-pat-kon-bugarija.html",
-      "image": "https://fls-a0a6331f-aa52-4911-bb98-f749c6b695c6.laravel.cloud/89382/conversions/text-max.jpg",
-      "date": "Sun, 13 Dec 2026 14:20:26 +0000"
+      "url": "https://time.mk/c/56b869fd1e/anticrkovnoto-lice-na-levica.html",
+      "image": "https://religija.mk/wp-content/uploads/2026/12/slika-levitsa-mpts-300x169.png",
+      "date": "Mon, 14 Dec 2026 07:32:18 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Сали и владина делегација во Турција: Продлабочувањето на соработката во фокусот на посетата | ТВ21",
+      "title": "Доларот зајакна седма недела по ред | Независен",
       "description": "",
-      "url": "https://time.mk/r/NONE/a2cccf6336/sali-i-vladina-delegacija-vo-turcija-prodlabocuvanjeto-na-sorabotkata-vo-fokusot-na-posetata.html?src=rss",
-      "image": "https://mk.tv21.tv/wp-content/uploads/2023/02/sali-vlada.jpg",
-      "date": "Sun, 13 Dec 2026 17:44:16 +0000"
+      "url": "https://time.mk/c/ad4c82b4e5/dolarot-zajakna-sedma-nedela-po-red.html",
+      "image": "https://nezavisen.mk/wp-content/uploads/2023/02/evro-dolar.webp",
+      "date": "Sun, 13 Dec 2026 09:42:17 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Бојковска: Редовната работа заслужува редовен работен однос, со новиот Предлог-закон се проширува опфатот за трансформација | Скопје1",
+      "title": "Намалување на ризикот и последиците од индустриски несреќи | Порта 3",
       "description": "",
-      "url": "https://time.mk/c/e1a0a22889/bojkovska-redovnata-rabota-zasluzuva-redoven-raboten-odnos-so-noviot-predlog-zakon-se-prosiruva-opfatot-za-transformacija.html",
-      "image": "https://fls-a0a6331f-aa52-4911-bb98-f749c6b695c6.laravel.cloud/89370/conversions/text-max.jpg",
-      "date": "Sun, 13 Dec 2026 11:24:38 +0000"
+      "url": "https://time.mk/c/f759eeae0c/namaluvanje-na-rizikot-i-posledicite-od-industriski-nesreki.html",
+      "image": "https://www.porta3.mk/wp-content/uploads/2025/06/7-4.jpg",
+      "date": "Mon, 14 Dec 2026 07:16:18 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Делегација на Советот на Европа дојде во Скопје бидејќи земјава не извршува пресуди од Стразбур | 360 степени",
+      "title": "Трогателна сцена од Барич: Кучето кое чекаше само пред празниот дом, конечно кај сопствениците – солзи и емоции (видео) | Црнобело",
       "description": "",
-      "url": "https://time.mk/c/c1ae0180aa/delegacija-na-sovetot-na-evropa-dojde-vo-skopje-bidejki-zemjava-ne-izvrsuva-presudi-od-strazbur.html",
-      "image": "https://360stepeni.mk/wp-content/uploads/2026/12/image-43.png",
-      "date": "Sun, 13 Dec 2026 11:06:20 +0000"
+      "url": "https://time.mk/c/060bd13cb6/trogatelna-scena-od-baric-kuceto-koe-cekase-samo-pred-prazniot-dom-konecno-kaj-sopstvenicite-solzi-i-emocii-video.html",
+      "image": "https://www.crnobelo.com/images/stories/2026/12/1000/trogatelna-scena-od-barich-kucheto-koe-chekashe-samo-pred-prazniot-dom-se-sretna-so-sopstvenicite-solzi-i-emocii-video-povekje01.jpg",
+      "date": "Mon, 14 Dec 2026 07:46:17 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "(Видео) Пристигнува хуманитарна помош во Обреновац: Салата преполна со донации за семејствата погодени од експлозиите | Скопје1",
+      "title": "Чупиќ: Наредив засилување на безбедноста во сите воени објекти | Проверено",
       "description": "",
-      "url": "https://time.mk/c/c4a5b7b4d8/video-pristignuva-humanitarna-pomos-vo-obrenovac-salata-prepolna-so-donacii-za-semejstvata-pogodeni-od-eksploziite.html",
-      "image": "https://fls-a0a6331f-aa52-4911-bb98-f749c6b695c6.laravel.cloud/89379/conversions/text-max.jpg",
-      "date": "Sun, 13 Dec 2026 12:50:23 +0000"
+      "url": "https://time.mk/c/f2832ced1e/cupik-narediv-zasiluvanje-na-bezbednosta-vo-site-voeni-objekti.html",
+      "image": "https://provereno.mk/wp-content/uploads/2026/11/cupic-300x169.jpg",
+      "date": "Mon, 14 Dec 2026 06:22:17 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Од Кочани до Барич – болката не познава граници | Вечер Прес",
+      "title": "Бернам ќе се соочи со Путин на самитот на Г-20 и ќе ризикува конфликт со Трамп | Bloomberg Adria",
       "description": "",
-      "url": "https://time.mk/c/ba03447b88/od-kocani-do-baric-bolkata-ne-poznava-granici.html",
-      "image": "https://www.vecer.press/wp-content/uploads/2026/12/2-4.jpg",
-      "date": "Sun, 13 Dec 2026 14:14:16 +0000"
+      "url": "https://time.mk/c/19b8c902b6/bernam-ke-se-sooci-so-putin-na-samitot-na-g-20-i-ke-rizikuva-konflikt-so-tramp.html",
+      "image": "https://mk.bloombergadria.com/data/images/2026-12-14/122600_screenshot-2026-12-14-083649_f.png?timestamp=1797202800",
+      "date": "Mon, 14 Dec 2026 07:54:17 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "НЕТАНЈАХУ ГИ ПОДДРЖА НАСИЛНИТЕ РАСИСТИЧКИ ПРОТЕСТИ ПРОТИВ НОВАТА ИЗРАЕЛСКА ВЛАДА И КАЖА ДЕКА ТОА Е САМО ПОЧЕТОК | Сакам да кажам",
+      "title": "(Видео) Најмалку 39 загинати во земјотрес во Кина; повеќе од илјада луѓе вклучени во операциите за спасување | Макфакс",
       "description": "",
-      "url": "https://time.mk/c/feaf1c3bc3/netanjahu-gi-poddrza-nasilnite-rasisticki-protesti-protiv-novata-izraelska-vlada-i-kaza-deka-toa-e-samo-pocetok.html",
-      "image": "https://sdk.mk/wp-content/uploads/2026/12/download-1.webp",
-      "date": "Sun, 13 Dec 2026 16:14:17 +0000"
+      "url": "https://time.mk/c/82807ae587/video-najmalku-39-zaginati-vo-zemjotres-vo-kina-poveke-od-iljada-lugje-vkluceni-vo-operaciite-za-spasuvanje.html",
+      "image": "https://makfax.com.mk/wp-content/uploads/2026/12/13383794.webp",
+      "date": "Mon, 14 Dec 2026 05:28:23 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Путин ја предупреди Европа: Русија гледа закани и е подготвена да одговори | Вечер Прес",
+      "title": "Денеска и утре во Скопје ќе се одржува Регионален експертски симпозиум за земјотресно инженерство и управување со ризици од катастрофи | Бизнис Вести",
       "description": "",
-      "url": "https://time.mk/c/58d9f80db0/putin-ja-predupredi-evropa-rusija-gleda-zakani-i-e-podgotvena-da-odgovori.html",
-      "image": "https://www.vecer.press/wp-content/uploads/2026/12/putin-epa-dekem26.jpg",
-      "date": "Sun, 13 Dec 2026 16:50:22 +0000"
+      "url": "https://time.mk/c/2c90ae6103/deneska-i-utre-vo-skopje-ke-se-odrzuva-regionalen-ekspertski-simpozium-za-zemjotresno-inzenerstvo-i-upravuvanje-so-rizici-od-katastrofi.html",
+      "image": "https://biznisvesti.mk/wp-content/uploads/2025/12/zemjotres-300x179.jpg",
+      "date": "Mon, 14 Dec 2026 06:04:19 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Делови од Скопје утре без струја – проверете го списокот | Скопје1",
+      "title": "Едногласна одлука на Советот: Куманово испраќа милион денари помош за семејствата од Барич | Макфакс",
       "description": "",
-      "url": "https://time.mk/c/3c09ab8dce/delovi-od-skopje-utre-bez-struja-proverete-go-spisokot.html",
-      "image": "https://fls-a0a6331f-aa52-4911-bb98-f749c6b695c6.laravel.cloud/51589/conversions/struja-osiguraci-max.jpg",
-      "date": "Sun, 13 Dec 2026 15:26:38 +0000"
+      "url": "https://time.mk/c/22ed513a30/ednoglasna-odluka-na-sovetot-kumanovo-ispraka-milion-denari-pomos-za-semejstvata-od-baric.html",
+      "image": "https://makfax.com.mk/wp-content/uploads/2026/12/sovet-kumanovo.webp",
+      "date": "Sun, 13 Dec 2026 18:40:25 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Капиштец ли е, Готам сити ли е? | Вечер Прес",
+      "title": "Жена натепала друга жена во Скопје | Press24",
       "description": "",
-      "url": "https://time.mk/c/6b173cced8/kapistec-li-e-gotam-siti-li-e.html",
-      "image": "https://www.vecer.press/wp-content/uploads/2026/12/kapistec-2.jpg",
-      "date": "Sun, 13 Dec 2026 12:44:19 +0000"
+      "url": "https://time.mk/c/8be28b230d/zena-natepala-druga-zena-vo-skopje.html",
+      "image": "http://press24.mk/wp-content/uploads/ndb-featured/88306.jpg",
+      "date": "Mon, 14 Dec 2026 07:44:24 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Ад есм со демант за неточните и непроверени информации во јавноста | Журнал",
+      "title": "Полицијата заплени големо количество кокаин | Вечер",
       "description": "",
-      "url": "https://time.mk/c/2679757b7f/ad-esm-so-demant-za-netocnite-i-neprovereni-informacii-vo-javnosta.html",
-      "image": "https://zurnal.mk/wp-content/uploads/2026/12/zurnal-rss-370131.png",
-      "date": "Sun, 13 Dec 2026 17:28:25 +0000"
+      "url": "https://time.mk/r/NONE/649337fc6c/policijata-zapleni-golemo-kolicestvo-kokain.html?src=rss",
+      "image": "https://cmsnebula.eu-central-1.linodeobjects.com/b79723b0-fe00-4f46-ae15-f16613a5853e/$4e410ea4-a2b4-4668-bb88-2c4fd197ed01/droga-carina-1068x580.jpg",
+      "date": "Mon, 14 Dec 2026 07:34:22 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Ја нападнал и ја полиел со течност на работното место, 19-годишна девојка пријавила инцидент во Скопје | Скопје1",
+      "title": "Денеска се празнува Светиот пророк Наум | Слободен Печат",
       "description": "",
-      "url": "https://time.mk/c/d5cd29dc25/ja-napadnal-i-ja-poliel-so-tecnost-na-rabotnoto-mesto-19-godisna-devojka-prijavila-incident-vo-skopje.html",
-      "image": "https://fls-a0a6331f-aa52-4911-bb98-f749c6b695c6.laravel.cloud/87849/conversions/text-max.jpg",
-      "date": "Sun, 13 Dec 2026 12:30:23 +0000"
+      "url": "https://time.mk/c/0f60551e4b/deneska-se-praznuva-svetiot-prorok-naum.html",
+      "image": "https://www.slobodenpecat.mk/wp-content/uploads/2026/12/svetec-svetiot-prorok-Naum-300x190.jpg",
+      "date": "Mon, 14 Dec 2026 05:46:17 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Се уредува просторот околу црквата „Свети Илија“ во Штип | Вечер Прес",
+      "title": "Студентите на УКЛО развиваат иновативни решенија со вештачка интелигенција за зелени технологии и производство на храна | Независен",
       "description": "",
-      "url": "https://time.mk/c/8a4d4de1e6/se-ureduva-prostorot-okolu-crkvata-sveti-ilija-vo-stip.html",
-      "image": "https://www.vecer.press/wp-content/uploads/2026/12/stip-1.jpg",
-      "date": "Sun, 13 Dec 2026 13:02:18 +0000"
+      "url": "https://time.mk/c/415b624baa/studentite-na-uklo-razvivaat-inovativni-resenija-so-vestacka-inteligencija-za-zeleni-tehnologii-i-proizvodstvo-na-hrana.html",
+      "image": "https://nezavisen.mk/wp-content/uploads/2024/03/UKLO.jpg",
+      "date": "Mon, 14 Dec 2026 07:50:18 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Сончево и снежно во Маврово – вистинска зимска идила | Скопје1",
+      "title": "Македонскиот музички состав „Персеида“ ја освои наградата од публиката на меѓународното финале на Imagine Music Experience | Радио МОФ",
       "description": "",
-      "url": "https://time.mk/c/3ca224336f/soncevo-i-snezno-vo-mavrovo-vistinska-zimska-idila.html",
-      "image": "https://fls-a0a6331f-aa52-4911-bb98-f749c6b695c6.laravel.cloud/89384/conversions/text-max.jpg",
-      "date": "Sun, 13 Dec 2026 15:52:19 +0000"
+      "url": "https://time.mk/c/eece83639b/makedonskiot-muzicki-sostav-perseida-ja-osvoi-nagradata-od-publikata-na-megjunarodnoto-finale-na-imagine-music-experience.html",
+      "image": "https://www.radiomof.mk/wp-content/uploads/2026/12/Perseida-nagrada-od-publikata-Imagine-Brisel-2026-702x336.webp",
+      "date": "Mon, 14 Dec 2026 07:38:17 +0000"
     },
     {
       "category": "mkd",
       "source": "Time.mk - All",
-      "title": "Стоиш како мисир додека актерите ги бранат своите права“: Куновска со жестока порака до ексминистерот Љутков | Либертас",
+      "title": "Ен Карсон ја прими Нобеловата награда за литература во необичен стил, но никој не и замери | Независен",
       "description": "",
-      "url": "https://time.mk/c/5d9f4cae25/stois-kako-misir-dodeka-akterite-gi-branat-svoite-prava-kunovska-so-zestoka-poraka-do-eksministerot-ljutkov.html",
-      "image": "https://libertas.mk/wp-content/uploads/2026/12/Screenshot_20261213_131635_Messenger.jpg",
-      "date": "Sun, 13 Dec 2026 12:20:21 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Time.mk - All",
-      "title": "Меџити: Заедничкиот интерес за уметноста и културата може да послужи како појдовна точка за идни соработки | iNFOMAX",
-      "description": "",
-      "url": "https://time.mk/c/e93bb5d81c/medziti-zaednickiot-interes-za-umetnosta-i-kulturata-moze-da-posluzi-kako-pojdovna-tocka-za-idni-sorabotki.html",
-      "image": "https://infomax.mk/wp-content/uploads/2025/06/image-180.png",
-      "date": "Sun, 13 Dec 2026 16:36:18 +0000"
+      "url": "https://time.mk/c/e1fbd1aad0/en-karson-ja-primi-nobelovata-nagrada-za-literatura-vo-neobicen-stil-no-nikoj-ne-i-zameri.html",
+      "image": "https://nezavisen.mk/wp-content/uploads/2026/12/en-karson-2.jpg",
+      "date": "Mon, 14 Dec 2026 07:40:30 +0000"
     }
   ],
   "de": [
@@ -458,6 +458,24 @@
     {
       "category": "eng",
       "source": "Gizmodo",
+      "title": "Lawsuit Filed Over 2025 Cool Ranch Doritos AI Incident",
+      "description": "The suit alleges that protocols weren't in place to prevent a chip bag from being mistaken for a gun.",
+      "url": "https://gizmodo.com/lawsuit-filed-over-2025-cool-ranch-doritos-ai-incident-2000852199",
+      "image": "https://gizmodo.com/app/uploads/2026/12/doritos-cool-ranch-1280x884.jpg",
+      "date": "Sun, 13 Dec 2026 22:29:08 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "‘Mass Effect’ May Still Have Some Kind of Future",
+      "description": "Prime Video's show may be around just long enough to drum up interest in someone to continue 'Mass Effect.'",
+      "url": "https://gizmodo.com/mass-effect-may-still-have-some-kind-of-future-2000852113",
+      "image": "https://gizmodo.com/app/uploads/2026/10/mass-effect-3-1280x853.jpg",
+      "date": "Sun, 13 Dec 2026 19:50:13 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
       "title": "Is This the First AI-Generated Video Game That’s Actually Fun?",
       "description": "Don't think about your qualms with AI. Just blow up buildings.",
       "url": "https://gizmodo.com/is-this-the-first-ai-generated-video-game-thats-actually-fun-2000852178",
@@ -619,24 +637,6 @@
     },
     {
       "category": "eng",
-      "source": "Gizmodo",
-      "title": "‘Blue Eye Samurai’ Should Leave This Ship Behind in Season 2",
-      "description": "Please stop trying to make Taigen and Mizu happen, Netflix.",
-      "url": "https://gizmodo.com/blue-eye-samurai-mizu-taigen-season-2-romance-ship-2000851826",
-      "image": "https://gizmodo.com/app/uploads/2026/12/BLUE-EYE-SAMURAI-Taigen-Mizu-1280x853.jpg",
-      "date": "Fri, 11 Dec 2026 20:30:21 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "A Key Signal in the Search for Alien Life May Actually Be a False Alarm",
-      "description": "Scientists have scrutinized the planets of TRAPPIST-1 for signs of alien life for over a decade. A new study warns they might get fooled by the dwarf star’s high-energy radiation.",
-      "url": "https://gizmodo.com/a-famous-star-with-7-earth-sized-planets-may-be-setting-off-false-alarms-for-alien-life-2000851898",
-      "image": "https://gizmodo.com/app/uploads/2026/12/TRAPPIST-1e-NASA-Poster-Habitable-Worlds-1280x853.jpg",
-      "date": "Fri, 11 Dec 2026 20:15:30 +0000"
-    },
-    {
-      "category": "eng",
       "source": "Lifehacker",
       "title": "10 Hacks Every Google Tasks User Should Know",
       "description": "Google's deceptively simple to-do app has a lot more to offer, especially if you already live in the Google ecosystem.",
@@ -730,6 +730,15 @@
     {
       "category": "starwars",
       "source": "Star Wars News Net",
+      "title": "This Week, In a Galaxy Far, Far Away: ‘KOTOR’ Remake Rises From the Ashes, ‘Galactic Racer’ Wins at the Game Awards for a ‘Star Wars’ First, and More",
+      "description": "Happy Sunday, and welcome to a new edition of “This Week, In a Galaxy Far, Far Away“. We have yet The post This Week, In a Galaxy Far, Far Away: ‘KOTOR’ Remake Rises From the Ashes, ‘Galactic Racer’ Wins at the Game Awards for a ‘Star Wars’ First, and More appeared first on Star Wars News Net .",
+      "url": "https://www.starwarsnewsnet.com/2026/12/this-week-in-a-galaxy-far-far-away-kotor-remake-rises-from-the-ashes-galactic-racer-wins-at-the-game-awards-for-a-star-wars-first-and-more.html",
+      "image": "https://www.starwarsnewsnet.com/wp-content/uploads/2026/12/star-wars-knights-of-the-old-republic-remake-bastila-no_3db112df.jpeg",
+      "date": "Mon, 14 Dec 2026 01:00:37 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Star Wars News Net",
       "title": "Lucasfilm’s 2026 Christmas Card Depicts ‘Star Wars’ Characters Coming Together",
       "description": "There is nothing particularly groundbreaking about this story, or of particular interest to those trying to read between the lines The post Lucasfilm’s 2026 Christmas Card Depicts ‘Star Wars’ Characters Coming Together appeared first on Star Wars News Net .",
       "url": "https://www.starwarsnewsnet.com/2026/12/lucasfilms-2026-christmas-card-depicts-star-wars-characters-coming-together.html",
@@ -798,15 +807,6 @@
       "url": "https://www.starwarsnewsnet.com/2026/12/star-wars-knights-of-the-old-republic-remake-re-announced-at-the-game-awards.html",
       "image": "https://www.starwarsnewsnet.com/wp-content/uploads/2026/12/Star-Wars-Knights-of-the-Old-Republic-Banner.jpeg",
       "date": "Fri, 11 Dec 2026 04:00:24 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Star Wars News Net",
-      "title": "‘Star Wars: Galactic Racer’ Takes Home “Best Sports/Racing Game” at The Game Awards",
-      "description": "On December 10, Star Wars: Galactic Racer took home the award for “Best Sports/Racing Game” at the 2026 Game Awards The post ‘Star Wars: Galactic Racer’ Takes Home “Best Sports/Racing Game” at The Game Awards appeared first on Star Wars News Net .",
-      "url": "https://www.starwarsnewsnet.com/2026/12/star-wars-galactic-racer-takes-home-best-sports-racing-game-at-the-game-awards.html",
-      "image": "https://www.starwarsnewsnet.com/wp-content/uploads/2026/02/star-wars-galactic-racer-header-art.jpeg",
-      "date": "Fri, 11 Dec 2026 03:02:50 +0000"
     },
     {
       "category": "starwars",
