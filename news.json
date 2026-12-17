@@ -1,95 +1,239 @@
 {
-  "updated": "2026-12-17T09:23:21.259646+00:00",
+  "updated": "2026-12-17T15:57:57.234640+00:00",
   "mkd": [
     {
       "category": "mkd",
       "source": "SmartPortal",
-      "title": "Windows 11 и macOS сега можат да ги користат „клучевите за пристап“ зачувани во Bitwarden",
-      "description": "Bitwarden, еден од најдобрите и најпознати менаџери за лозинки со отворен код, сега може да се избере како место каде Windows 11 и macOS ги создаваат и ги чуваат клучевите за пристап, односно „passkeys“. Тоа значи дека прозорецот на самиот систем, кога некоја страница или апликација бара клуч, ќе ги понуди и оние од сефот […]",
-      "url": "https://smartportal.mk/novosti/veb-i-bezbednost/windows-11-i-macos-passkeys-bitwarden/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/HZmJKowXoAEt5tI-150x150.webp",
-      "date": "Wed, 16 Dec 2026 14:45:05 +0000"
+      "title": "Microsoft ја продолжи поддршката за класичниот Outlook за Windows најмалку до 2035 година",
+      "description": "Класичниот Outlook за Windows ќе има поддршка најмалку до 2035 година, шест години подолго од досегашниот рок. Microsoft ја објави промената во известувањето до администраторите на Microsoft 365, каде наведува дека новиот рок е усогласен со поддршката за Exchange Server што организациите го чуваат на сопствени сервери. Пред една недела пишувавме дека Microsoft тивко ја […]",
+      "url": "https://smartportal.mk/novosti/softver-prog/microsoft-prodolzi-poddrska-klasicen-outlook-do-2035/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/dhaka-bangladesh-oct-2024-microsoft-Depositphotos_752766084_XL-150x150.webp",
+      "date": "Thu, 17 Dec 2026 15:48:19 +0000"
     },
     {
       "category": "mkd",
       "source": "SmartPortal",
-      "title": "Како да ја изберете идеалната правосмукалка: Традиционален модел наспроти безжичен стик модел, моќност на вшмукување и паметно чистење со вештачка интелигенција",
-      "description": "Скопје, 23 декември 2026 година – Изборот на вистинската правосмукалка е клучен за одржување беспрекорно чист и здрав дом со минимален напор. Како што технологијата за нега на подот напредува, а безжичните модели денес ја достигнуваат, па дури и ја надминуваат моќта на традиционалните уреди, пронаоѓањето на идеалната правосмукалка се сведува на пет суштински фактори: […]",
-      "url": "https://smartportal.mk/novosti/uredi/kako-da-ja-izberete-idealnata-pravosmukalka/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/Bespoke-AI-Jet-Lite-in-a-living-room-Santorini-Beige-150x150.webp",
-      "date": "Wed, 16 Dec 2026 14:04:40 +0000"
+      "title": "Economist MeetUp 2027: Инвестициите во технологија, луѓе и енергија ќе ја определуваат конкурентноста на компаниите",
+      "description": "Скопје, 17.12.2026 – Технолошката трансформација, управувањето со забрзаниот деловен раст, развојот на човечкиот капитал и енергетската сигурност беа во фокусот на завршните разговори на четвртото издание на Economist MeetUp 2027, што се одржа во хотелот DoubleTree by Hilton во Скопје, во организација на Represent Communications Македонија и Color Media Plus. Разговорите отворија прашања за економската […]",
+      "url": "https://smartportal.mk/novosti/nastani/economist-meetup-2027-investiciite-vo-tehnologija-lugje-i-energija/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/klime-buloski-150x150.webp",
+      "date": "Thu, 17 Dec 2026 15:34:35 +0000"
     },
     {
       "category": "mkd",
       "source": "SmartPortal",
-      "title": "Следната верзија на Windows 11 нема да се инсталира на компјутери со стар „BIOS“",
-      "description": "Microsoft објави дека следната верзија на Windows 11 и на Windows Server нема да може да се инсталира на компјутери и виртуелни машини што стартуваат во стариот „BIOS“ режим, познат и како „CSM“. Делот од системот за стартување преку „BIOS“ ќе биде целосно отстранет, па според компанијата нема да има поддржан начин ова да се […]",
-      "url": "https://smartportal.mk/novosti/operativni-sistemi/sledna-verzija-windows-11-nema-da-se-instalira-na-pc-so-star-bios/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/08/daniel-romero-MBm5AtVdiVY-unsplash-f-150x150.webp",
-      "date": "Wed, 16 Dec 2026 10:09:06 +0000"
+      "title": "Hugging Face донесе бесплатна апликација за локални јазични модели на Windows 11 без командна линија",
+      "description": "Hugging Face ја објави Llama Windows, бесплатна апликација со отворен код што ги извршува јазичните модели директно на компјутерот со Windows 11. Таа стои во делот за известувања до часовникот, а моделите се преземаат со еден клик, без командна линија и без администраторски дозволи. Објавата е од средината на октомври, но апликацијата оттогаш доста се […]",
+      "url": "https://smartportal.mk/novosti/ai/hugging-face-llama-windows/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/wVuwIzhwwoaYyqaxbAtqc-150x150.webp",
+      "date": "Thu, 17 Dec 2026 15:24:52 +0000"
     },
     {
       "category": "mkd",
       "source": "SmartPortal",
-      "title": "Firefox сега директно ги пренесува податоците од Arc, прелистувачот кој наскоро престанува да работи",
-      "description": "До гаснењето на Arc остануваат уште недела дена, а Mozilla се реши отворено да се обиде да дојде до неговите корисници. Во Firefox 162, кој беше пуштен на 8 декември, е додаден вградено префрлување на податоците од Arc, а компанијата оваа недела за тоа објави и посебен водич. Според Mozilla, се пренесуваат историјата, лозинките и […]",
-      "url": "https://smartportal.mk/novosti/softver-prog/firefox-direktno-prenesuva-podatoci-arc/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/cJBXcJ7d-f-150x150.webp",
-      "date": "Tue, 15 Dec 2026 17:28:06 +0000"
+      "title": "Бесплатната апликација OpenMouse за подесување „гејминг“ глувчиња од различни брендови стигна и на Linux",
+      "description": "Кога пред две недели пишувавме за OpenMouse Desktop, апликацијата работеше само на Windows и Mac, а за Linux имаше само развојна верзија за Arch Linux. Проектот тогаш најави Linux „наскоро“, а поддршката стигна веќе на 2 декември. За Linux ова значи повеќе отколку за другите системи. Како што забележува Linuxiac, производителите своите програми за подесување […]",
+      "url": "https://smartportal.mk/novosti/softver-prog/openmouse-stigna-i-na-linux/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/HYhSmK8bcAAgj5w-150x150.webp",
+      "date": "Thu, 17 Dec 2026 14:47:44 +0000"
     },
     {
       "category": "mkd",
       "source": "SmartPortal",
-      "title": "Apple ги пушти новите ажурирања за своите уреди со редизајнирана Health апликација и поспособна Siri AI",
-      "description": "Apple на 14 декември ги пушти iOS 27.3, iPadOS 27.3, macOS 27.3 и ажурирањата за Apple Watch, Vision Pro, Apple TV, HomePod и HomeView. Ажурирањата се бесплатни, а во објавата на Apple на прво место е Siri AI. За неа пишуваме во посебна статија, па повеќе можете да прочитате тука. Накратко, Siri AI сега може […]",
-      "url": "https://smartportal.mk/novosti/operativni-sistemi/apple-27-3-azuriranja/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/Apple-Siri-AI-hero-150x150.webp",
-      "date": "Tue, 15 Dec 2026 13:58:02 +0000"
+      "title": "Македонски Телеком го продолжува партнерството со ракометната репрезентација",
+      "description": "Македонски Телеком и во 2027 година ќе биде покрај македонската ракометна репрезентација, продолжувајќи го партнерството кое трае веќе 10 години. Поддршката за националниот тим е дел од долгорочната посветеност на Телеком кон спортот и вредностите што ги носи – тимскиот дух, посветеноста и заедништвото. Денес, во Т продавницата во Управна зграда на Плоштад, корисниците имаа можност да […]",
+      "url": "https://smartportal.mk/novosti/kompanii-institucii/makedonski-telekom-prodolzuva-partnerstvo-rakometna-reprezentacija/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/telekom-rakometna_reprezentacija-3-150x150.webp",
+      "date": "Thu, 17 Dec 2026 14:30:04 +0000"
     },
     {
       "category": "mkd",
       "source": "SmartPortal",
-      "title": "Siri AI сега наеднаш подредува до илјада имејл пораки и доби нови можности во апликациите",
-      "description": "Apple на 14 декември ги пушти ажурирањата 27.3 за iPhone, iPad, Mac и другите уреди, а голем дел од новитетите се однесуваат на Siri AI. Таа сега, според Apple, може да изврши групни дејства на најмногу илјада ставки наеднаш, меѓу другото. Тоа значи дека со едно барање може да ги премести сите имејл пораки за […]",
-      "url": "https://smartportal.mk/novosti/ai/siri-ai-novi-moznosti/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/11/siri-ai-apple-150x150.webp",
-      "date": "Tue, 15 Dec 2026 13:36:48 +0000"
+      "title": "PureDarwin, бесплатниот систем од отворениот код на Apple, доби прво издание по околу осум години",
+      "description": "Apple со години го објавува Darwin, отворениот дел од macOS, но според проектот PureDarwin, тоа никогаш не е доволно за да се подигне компјутер. Тој недостаток PureDarwin го пополнуваат сами, а на 13 декември го објавија изданието 2026.12, прво по околу осум години. Проектот пишува сопствен „bootloader“, драјвери, библиотеки и десктоп наречен Argon, кој работи […]",
+      "url": "https://smartportal.mk/novosti/operativni-sistemi/puredarwin-prvo-izdanie-po-okolu-osum-godini/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/news-cover-2026-12-fresh-start-150x150.webp",
+      "date": "Thu, 17 Dec 2026 14:16:29 +0000"
     },
     {
       "category": "mkd",
       "source": "SmartPortal",
-      "title": "Google го претстави новиот Gemini агент што сам завршува задачи, засега во четири земји",
-      "description": "Google го претстави новиот Gemini агент, кој прашањата, плановите и задачите во позадина ги собира во еден постојан разговор. Агентот се наоѓа во новиот дел Agent во левото мени на апликацијата, а според Google се нуди бесплатно за корисниците што ги исполнуваат условите. Најголемата промена е што Gemini сега сам почнува да „разговара“. Секое утро […]",
-      "url": "https://smartportal.mk/novosti/ai/google-go-pretstavi-gemini-agent/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/04/Gemini_for_MacOS_01_Hero_16x9.width-1200.format-webp-150x150.webp",
-      "date": "Tue, 15 Dec 2026 13:07:39 +0000"
+      "title": "Отворен втор повик за вклучување учесници во едукација во рамките на европскиот проект SEBCoVE",
+      "description": "ЕМКИЦЕ КИЦ (EMKICE KIC), во соработка со Сојузот на стопански комори на Македонија и Центарот за развој на Југоисточниот плански регион, го објавува вториот повик за вклучување учесници од Македонија во едукативните програми на европскиот проект SEBCoVE – Smart Electricity for Buildings, Centre of Vocational Excellence. Повикот нуди можност за стекнување нови знаења, професионални вештини, […]",
+      "url": "https://smartportal.mk/novosti/kompanii-institucii/otvoren-vtor-povik-sebcove/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/IMG_3853-150x150.webp",
+      "date": "Thu, 17 Dec 2026 14:00:06 +0000"
     },
     {
       "category": "mkd",
       "source": "SmartPortal",
-      "title": "Технолошки водич за новогодишните резолуции: Како да го извлечете максимумот од Galaxy Z Fold8 и Galaxy Watch Ultra2 за работа, баланс и врвна форма",
-      "description": "Секој јануари започнува со истите амбициозни планови: да бидеме попродуктивни на работа без да „прегориме“, да воспоставиме подобар баланс меѓу обврските и слободното време, да го подобриме сонот и конечно да влеземе во топ-форма. Проблемот ретко е во недостигот на волја. Најчесто ни недостасува систем кој тие цели ги претвора во мерливи, секојдневни навики. Кога […]",
-      "url": "https://smartportal.mk/novosti/smartfoni/tehnoloski-vodic-za-novogodisnite-rezolucii-galaxy-z-fold8/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/219-lifestyle-galaxy-watch-ultra2-watch9-hero-product-1-150x150.webp",
-      "date": "Tue, 15 Dec 2026 12:48:45 +0000"
+      "title": "Claude for Outlook излезе од бета верзијата, а во Word полесно се следат измените на Claude",
+      "description": "Anthropic го пушти Claude for Outlook како конечна верзија, по седум месеци во јавна бета верзија. Додатокот сега е достапен за сите платени пакети на Claude, исто како додатоците за Excel, PowerPoint и Word, кои излегоа од бета верзијата во мај. Во Outlook, Claude ја прегледува непрочитаната пошта и пишува нацрти на одговори, кои чекаат […]",
+      "url": "https://smartportal.mk/novosti/ai/claude-for-outlook-izleze-od-beta/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/claude-for-outlook-1-150x150.webp",
+      "date": "Thu, 17 Dec 2026 13:45:47 +0000"
     },
     {
       "category": "mkd",
       "source": "SmartPortal",
-      "title": "Claude сега може да прави „виџети“ на телефоните, но засега не за бесплатните корисници",
-      "description": "Anthropic овозможи во мобилната апликација Claude да се прават сопствени „виџети“ за почетниот екран на iPhone, iPad и Android уредите. Во разговор се опишува што треба да се гледа и како да изгледа, а Claude го прави „виџетот“, на пример белешки за следниот состанок или ретро семафор за резултатите од некој спортски настан. Функцијата засега […]",
-      "url": "https://smartportal.mk/novosti/softver-prog/claude-pravi-sopstveni-vidzeti/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/claude-widgets-1-150x150.webp",
-      "date": "Tue, 15 Dec 2026 10:16:40 +0000"
+      "title": "The Weather Channel објави апликација што објаснува зошто вашиот лет може да доцни",
+      "description": "Компанијата позната по временските прогнози сега сака да ви каже зошто вашиот авион не полетал навреме. Flights by The Weather Channel се појави на 15 декември како бесплатна апликација за iPhone, iPad и Apple Watch, а има и верзија за Android. Засега е само на англиски, а достапна е и во македонскиот App Store и […]",
+      "url": "https://smartportal.mk/novosti/softver-prog/flights-by-the-weather-channel/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/IMG_1946-150x150.webp",
+      "date": "Thu, 17 Dec 2026 13:20:54 +0000"
     },
     {
       "category": "mkd",
       "source": "SmartPortal",
-      "title": "Од вештачка интелигенција до цената на јаглеродот: Economist MeetUp ги отвора петте прашања за наредната година",
-      "description": "Скопје, 15 декември, 2026 – Вештачката интелигенција влегува во секоја компанија, плаќањата се селат на нови платформи, енергијата станува стратешки ресурс, а загадувањето добива цена. Секоја од овие промени сама по себе бара одлука. Во 2027 тие ќе се случуваат истовремено. Ова се петте прашања околу кои е изградена програмата на Economist MeetUp 2027, кој […]",
-      "url": "https://smartportal.mk/novosti/nastani/economist-meetup-2027/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/FI_2026_za_Press-01-150x150.webp",
-      "date": "Tue, 15 Dec 2026 10:00:43 +0000"
+      "title": "Кој модел на Galaxy телефон на преклоп одговара на вашиот животен стил?",
+      "description": "Скопје, 17 декември 2026 година – Некои сакаат телефон што зафаќа помалку простор во џебот. Други сакаат повеќе простор за читање, работа или гледање содржини кога ќе го отворат уредот. А за некои, камерата е исто толку важна колку и екранот. Затоа, изборот на уред на преклопување започнува со прашањето: што сакате вашиот телефон да […]",
+      "url": "https://smartportal.mk/novosti/smartfoni/koj-model-galaxy-telefon-na-preklop-odgovara-na-vasiot-zivoten-stil/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/217-lifestyle-product-galaxy-zfold8-ultra-family-3-150x150.webp",
+      "date": "Thu, 17 Dec 2026 12:32:41 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Motika",
+      "title": "Дедото за само 15 секунди направи психолошки профил на Македонецот и ни ја плесна вистината во лице",
+      "description": "Такви сме ние, су го чиуваме кубурот во појасот, за црни денови.",
+      "url": "https://motika.mk/dedoto-za-samo-15-sekundi-napravi-psiholoski-profil-na-makedonecot-i-ni-ja-plesna-vistinata-vo-lice/",
+      "image": "https://motika.mk/wp-content/uploads/2026/12/17/b291e8501df747a7b4cfa2be8d80e4d4.jpg",
+      "date": "Thu, 17 Dec 2026 15:09:14 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Motika",
+      "title": "Град во кој сите живеат во иста зграда: Под еден покрив се становите, училиштето, болницата, па дури и црквата",
+      "description": "Замислете наутро да излезете од станот, со лифт да се спуштите неколку ката подолу, да го однесете детето на училиште, да навратите во продавница, да ги завршите обврските во пошта и да се вратите дома – без притоа ниту еднаш да стапнете надвор. Звучи како необичен експеримент или футуристички проект, но за жителите на едно ...",
+      "url": "https://motika.mk/grad-vo-koj-site-ziveat-vo-ista-zgrada-pod-eden-pokriv-se-stanovite-ucilisteto-bolnicata-pa-duri-i-crkvata/",
+      "image": "https://motika.io/media/2026/12/17/img-372d041c-28d0-4cfc-9631-572978c0561c-1.jpg",
+      "date": "Thu, 17 Dec 2026 15:03:21 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Motika",
+      "title": "Дедото во 20 секунди објасни зошто од ова држава на бива",
+      "description": "Зборува за Србија, но муабетот важи и за Македонија 100%.",
+      "url": "https://motika.mk/dedoto-vo-20-sekundi-objasni-zosto-od-ova-drzava-na-biva/",
+      "image": "https://motika.mk/wp-content/uploads/2026/12/17/nemadanebide-1200x675.jpg",
+      "date": "Thu, 17 Dec 2026 15:00:16 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Motika",
+      "title": "Шок податок од премиерот Мицкоски: Во Македонија земаат пензија дури 30.000 луѓе на возраст од 94 до неверојатни 126 години",
+      "description": "Неверојатен и крајно загрижувачки податок за пензискиот систем во државата одекна во јавноста откако премиерот Христијан Мицкоски на седницата на Советот за странски инвестиции откри дека според евиденциите, во Македонија има дури 30.000 корисници на пензија на возраст од 94 до неверојатни 126 години. Оваа бројка претставува речиси 10 отсто од вкупниот број пензионери во ...",
+      "url": "https://motika.mk/sok-podatok-od-premierot-mickoski-vo-makedonija-zemaat-penzija-duri-30-000-luge-na-vozrast-od-94-do-neverojatni-126-godini/",
+      "image": "https://motika.io/media/2026/12/17/img-ab54aa71-07e6-4702-b04b-6b28fbcb32f3-1.jpg",
+      "date": "Thu, 17 Dec 2026 12:40:35 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Motika",
+      "title": "„Сега изгледам прекрасно“: Најмладата жена со брада ги отстрани влакната од лицето по долга борба со хормонално нарушување",
+      "description": "Харнам Каур долго време им пркосеше на општествените норми и гордо ја носеше брадата како свој заштитен знак, но сега дојде време за ново животно поглавје, кое самата го нарекува „Харнам 2.0“. Познатата британска активистка откри на социјалните мрежи дека започнала со ласерско отстранување на влакната од лицето, а фотографиите од нејзината трансформација за миг ...",
+      "url": "https://motika.mk/sega-izgledam-prekrasno-najmladata-zena-so-brada-gi-otstrani-vlaknata-od-liceto-po-dolga-borba-so-hormonalno-narusuvane/",
+      "image": "https://motika.io/media/2026/12/17/img-38a0207f-4a81-4290-97aa-ce55d88005e4-1.jpg",
+      "date": "Thu, 17 Dec 2026 12:37:23 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Motika",
+      "title": "Оставиле повеќе од 17.000 паричници на улиците во 40 земји за да откријат каде живеат најчесните луѓе: Еден детаљ ги шокирал и научниците",
+      "description": "Во рамките на големата меѓународна студија „Civic Honesty Around the Globe“, објавена во 2019 година во престижното научно списание „Science“, истражувачите спровеле необичен експеримент во дури 355 градови во 40 земји ширум светот. Користејќи повеќе од 17.000 паричници, тие сакале во реални, секојдневни ситуации да проверат колку луѓето навистина се подготвени да постапат чесно кога ...",
+      "url": "https://motika.mk/ostavile-poveke-od-17-000-paricnici-na-ulicite-vo-40-zemji-za-da-otkrijat-kade-ziveat-najcesnite-luge-eden-detal-gi-sokiral-i-naucnicite/",
+      "image": "https://motika.io/media/2026/12/17/img-8662098a-729d-4f94-ad50-db9efd5c0100-1.jpg",
+      "date": "Thu, 17 Dec 2026 12:36:19 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Motika",
+      "title": "Крадец на автомобили бил толку пијан што мислел дека сè уште игра GTA VI додека полицијата го бркала",
+      "description": "Пијан маж од Флорида се обидел да украде камионет на странец за во живо да ги повтори криминалните мисии од популарната видеоигра „Grand Theft Auto VI“, соопшти полицијата. Дваесет и деветгодишниот Феликс Канизалес бил фатен на 6 декември во Пинелас Парк, западно од Тампа, додека се обидувал да украде туѓо возило среде ноќ, по што ...",
+      "url": "https://motika.mk/kradec-na-avtomobili-bil-tolku-pijan-sto-mislel-deka-se-uste-igra-gta-vi-dodeka-policijata-go-brkala/",
+      "image": "https://motika.io/media/2026/12/17/img-a50a47ab-411a-410f-9a3a-fa2bc6bf577d-1.jpg",
+      "date": "Thu, 17 Dec 2026 12:35:55 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Motika",
+      "title": "Ослабев 3,5 килограми за три дена јадејќи само една евтина намирница, но еве што покажаа анализите на крвта",
+      "description": "Може ли јадењето исклучиво конзервирани сардини цели три дена навистина да го трансформира здравјето? Иако звучи необично, таканаречениот „сардина пост“ стана вирален феномен на социјалните мрежи, каде што бројни инфлуенсери тврдат дека за 72 часа го забрзува слабеењето, го скротува апетитот и го подобрува здравјето на срцето. Правилото е крајно едноставно: три дена смеете да ...",
+      "url": "https://motika.mk/oslabev-35-kilogrami-za-tri-dena-jadejki-samo-edna-evtina-namirnica-no-eve-sto-pokazaa-analizite-na-krvta/",
+      "image": "https://motika.io/media/2026/12/17/img-31e0d212-7067-47cc-9151-b01a817816f9-1.jpg",
+      "date": "Thu, 17 Dec 2026 12:30:56 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Motika",
+      "title": "Оџачарка во Лондон пронашла 50 години старо писмо до Дедо Мраз скриено во оџак, а желбата на детето ги трогна сите",
+      "description": "Додека чистела оџак во куќа во лондонската населба Холовеј, 36-годишната оџачарка Луси Чемберлен наишла на неочекувано и длабоко трогателно откритие – рачно напишано писмо до Дедо Мраз старо речиси половина век. За разлика од вообичаените детски списоци преполни со играчки и скапи подароци, пораката напишана од дете по име Бени содржела само една едноставна, но ...",
+      "url": "https://motika.mk/ozacarka-vo-london-pronasla-50-godini-staro-pismo-do-dedo-mraz-skrieno-vo-ozak-a-zelbata-na-deteto-gi-trogna-site/",
+      "image": "https://motika.io/media/2026/12/17/img-bb2371b4-edc7-4787-a871-5fcc51ea30ff-1.jpg",
+      "date": "Thu, 17 Dec 2026 12:29:42 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Motika",
+      "title": "Прадедо ѝ бил гардист на кралот Никола, дедо ѝ завршил на Голи Оток, а татко ѝ Богдан бил доктор кој робијал 5 години: Еве каква желба денес има Мила Јововиќ",
+      "description": "Милица Богданова Јововиќ, во светот позната како Мила Јововиќ, е актерка со завидна холивудска кариера која влече корени од Србија и Црна Гора. Овој декември таа полни 51 година, а слободното време најмногу му го посветува на семејството и на своите три ќерки – Евер Габо (19), Дашиел Едан (11) и најмладата Ошин Ларк Елиот ...",
+      "url": "https://motika.mk/pradedo-i-bil-gardist-na-kralot-nikola-dedo-i-zavrsil-na-goli-otok-a-tatko-i-bogdan-bil-doktor-koj-robijal-5-godini-eve-kakva-zelba-denes-ima-mila-jovovik/",
+      "image": "https://motika.io/media/2026/12/17/img-6b6de616-6213-4ce8-9c7b-a271fb251f27-1.jpg",
+      "date": "Thu, 17 Dec 2026 12:28:35 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Motika",
+      "title": "Сликарката Баба Мозес не почнала да слика сè до 76 години, а нејзините снежни пејзажи сè уште се омилени за Божиќ",
+      "description": "Американската народна уметница Ана Мери Робертсон Мозес, ширум светот позната како Баба Мозес, е најдобар доказ дека никогаш не е доцна за нов почеток. Родена во Гринич, Њујорк, во 1860 година, таа го започнала својот живот како работничка на фарма, а го завршила како една од најуспешните американски сликарки на сите времиња. Мозес почнала сериозно ...",
+      "url": "https://motika.mk/slikarkata-baba-mozes-ne-pocnala-da-slika-se-do-76-godini-a-nejzinite-snezni-pejzazi-se-uste-se-omileni-za-bozik/",
+      "image": "https://motika.io/serve_video/59686138-1b6d-49e4-a145-b6c6c3b5335f/",
+      "date": "Thu, 17 Dec 2026 12:27:11 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Motika",
+      "title": "Ја прашале Енди Мекдауел какво е чувството „да ја изгуби убавината“, а нејзиното сожалување кон новинарката кажа сè",
+      "description": "Актерката и модел Енди Мекдауел никогаш не била личност што ги крие своите ставови. Токму таа искреност е дел од она што ја дополнува нејзината впечатлива убавина. Затоа не е никакво изненадување што краткото видео во кое таа раскажува за едно необично и дрско прашање за својата „убавина“ неодамна предизвика огромен одек на социјалните мрежи. ...",
+      "url": "https://motika.mk/ja-prasale-endi-mekdauel-kakvo-e-cuvstvoto-da-ja-izgubi-ubavinata-a-nejzinoto-sozaluvane-kon-novinarkata-kaza-se/",
+      "image": "https://motika.io/media/2026/12/17/img-30a31964-506e-4c52-abbc-2d12aba779d0-1.jpg",
+      "date": "Thu, 17 Dec 2026 12:23:11 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Motika",
+      "title": "Надживеа три држави и бугарска фашистичка окупација, а денес слави 100 години: Дедо Стојан од струмичко ги памети сите, но цел век остана горд Македонец",
+      "description": "Еден цел век живот, исполнет со бројни премрежја, историски пресврти и длабоки спомени. Стојан Коцев од струмичкото село Старо Коњарево го прославува својот 100-ти роденден, со што ја носи и титулата највозрасен жител на Општина Ново Село, пренесува „Струмица Денес“. За овој исклучителен животен јубилеј информираше градоначалникот на Општина Ново Село, Ѓорѓе Божинов, кој ја ...",
+      "url": "https://motika.mk/nadzivea-tri-drzavi-i-bugarska-fasisticka-okupacija-a-denes-slavi-100-godini-dedo-stojan-od-strumicko-gi-pameti-site-no-cel-vek-ostana-gord-makedonec/",
+      "image": "https://motika.io/media/2026/12/17/img-44451132-92c2-4e4e-8639-4b967d16aa0f-1.jpg",
+      "date": "Thu, 17 Dec 2026 12:20:53 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Motika",
+      "title": "Научници обновија 120 досега непознати стихови од древниот вавилонски еп за богот на војната Ера",
+      "description": "Во древната вавилонска поема, богот на војната Ера се заканува дека ќе ги сврти градовите еден против друг, братот против братот, па дури и дека ќе ги замени улогите на грабливците и нивниот плен. По негова волја, лисицата ќе стане посилна од лавот, а зајакот ќе го гони волкот. Токму сличноста меѓу два јазика – ...",
+      "url": "https://motika.mk/naucnici-obnovija-120-dosega-nepoznati-stihovi-od-drevniot-vavilonski-ep-za-bogot-na-vojnata-era/",
+      "image": "https://motika.io/media/2026/12/17/img-0fb533c3-3401-4341-b929-4e909ed3e72b-1.webp",
+      "date": "Thu, 17 Dec 2026 12:19:37 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Motika",
+      "title": "Македонка ги објави цените од маркетите во Англија и предизвика бура: Компири 38 денари, сланина 72 денари, а дебатата за платите и кириите ги подели граѓаните",
+      "description": "Серија фотографии од рафтовите на британските супермаркети (Morrisons, ASDA и Lidl), објавени на социјалните мрежи од Македонка која живее во Англија, предизвика лавина од стотици коментари и жестока дебата за животниот стандард, цените на храната и куповната моќ во Македонија наспроти Западна Европа. „Цени на некои производи во Англија, па споредете со Македонија“, напиша авторката ...",
+      "url": "https://motika.mk/makedonka-gi-objavi-cenite-od-marketite-vo-anglija-i-predizvika-bura-kompiri-38-denari-slanina-72-denari-a-debatata-za-platite-i-kiriite-gi-podeli-graganite/",
+      "image": "https://motika.io/media/2026/12/17/img-33b7f99c-7d5c-4c56-8902-36c2a71350b4-1.png",
+      "date": "Thu, 17 Dec 2026 12:18:12 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Motika",
+      "title": "Професор на МИТ цели 40 години го држел истото предавање „Како да зборувате“: Еве ги неговите 5 бисери на мудроста",
+      "description": "Патрик Винстон бил професор на Масачусетскиот институт за технологија (МИТ), каде што речиси 50 години се занимавал со вештачка интелигенција и начинот на кој луѓето ги разбираат приказните. На факултетот се приклучил во 1970 година и предавал сè до својата смрт во 2019 година, а повеќе од 40 години еднаш годишно го држел истото легендарно ...",
+      "url": "https://motika.mk/profesor-na-mit-celi-40-godini-go-drzel-istoto-predavane-kako-da-zboruvate-eve-gi-negovite-5-biseri-na-mudrosta/",
+      "image": "https://motika.io/media/2026/12/17/img-6e6b6f04-6f41-4db8-9ec0-5604aa79c9ca-1.jpg",
+      "date": "Thu, 17 Dec 2026 11:21:56 +0000"
     },
     {
       "category": "mkd",
@@ -126,150 +270,6 @@
       "url": "https://motika.mk/prilepski-humor-na-delo/",
       "image": "https://motika.mk/wp-content/uploads/2026/12/17/9de485b6-6ac4-41f1-966a-47a4ec1399ed.jpg",
       "date": "Thu, 17 Dec 2026 07:59:04 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Motika",
-      "title": "Ретко слатка РЕБУС роденденска честитка од Искра до својата сестра Милка",
-      "description": "Одлична идеја, но сега Милка има еден голем проблем. Дали да ја јаде честитката или да си ја чува?",
-      "url": "https://motika.mk/retko-slatka-rebus-rodendenska-cestitka-od-iskra-do-svojata-sestra-milka/",
-      "image": "https://motika.mk/wp-content/uploads/2026/12/17/723f2dd6-91a0-468b-bf2b-96c4f5fbfa9e.jpg",
-      "date": "Thu, 17 Dec 2026 07:57:08 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Motika",
-      "title": "Работи ли лифтот? Зависи колку ти е мил животот :)",
-      "description": "Да не биде после не сме кажале…",
-      "url": "https://motika.mk/raboti-li-liftot-zavisi-kolku-ti-e-mil-zivotot/",
-      "image": "https://motika.mk/wp-content/uploads/2026/12/17/f8ef8016-9ed6-4f3e-aca3-86dcd4120a04.jpg",
-      "date": "Thu, 17 Dec 2026 07:53:27 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Motika",
-      "title": "И после велат во Штип немало бесплатен паркинг",
-      "description": "Тоа е затоа што не знаеш како да се снајдеш. Ако си доволно храбар, цел Штип е паркинг.",
-      "url": "https://motika.mk/i-posle-velat-vo-stip-nemalo-besplaten-parking/",
-      "image": "https://motika.mk/wp-content/uploads/2026/12/17/0495474de26e4d26828022385696e267.jpg",
-      "date": "Thu, 17 Dec 2026 07:50:40 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Motika",
-      "title": "Спиеш ли мирно Илон Маск? Македонија од кога има возила на автопилот ти уште во пелени си бил, само не сакаме да се фалиме",
-      "description": "Еве ги нашите возила со автопилот на дело, сѐ уште може да се видат на улиците.",
-      "url": "https://motika.mk/spies-li-mirno-ilon-mask-makedonija-od-koga-ima-vozila-na-avtopilot-ti-uste-vo-peleni-si-bil-samo-ne-sakame-da-se-falime/",
-      "image": "https://motika.mk/wp-content/uploads/2026/12/17/61194930421348a2899034a2273f0dd5.jpg",
-      "date": "Thu, 17 Dec 2026 07:48:23 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Motika",
-      "title": "Убав момент од прославата на шампионската титула на македонскиот фудбалски тим од Австралија",
-      "description": "Ма, ма, ма, Македонија. Честитки уште еднаш и догодина уште поголем успех момци!",
-      "url": "https://motika.mk/ubav-moment-od-proslavata-na-sampionskata-titula-na-makedonskiot-fudbalski-tim-od-avstralija/",
-      "image": "https://motika.mk/wp-content/uploads/2026/12/17/mamamamakedonija-1200x675.jpg",
-      "date": "Thu, 17 Dec 2026 07:46:00 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Motika",
-      "title": "Вистината за свадбите кај нас и зошто сѐ повеќе млади решаваат да не прават свадба",
-      "description": "Заради ваквите комшии и пријатели 🙂",
-      "url": "https://motika.mk/vistinata-za-svadbite-kaj-nas-i-zosto-s%d1%90-poveke-mladi-resavaat-da-ne-pravat-svadba/",
-      "image": "https://motika.mk/wp-content/uploads/2026/12/17/72e3f98ee2c4415387211975ab838c80.jpg",
-      "date": "Thu, 17 Dec 2026 07:38:36 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Motika",
-      "title": "Зошто на старите им треба толку многу време за да се јават на телефон?",
-      "description": "Мистеријата конечно е откриена.",
-      "url": "https://motika.mk/zosto-na-starite-im-treba-tolku-mnogu-vreme-za-da-se-javat-na-telefon/",
-      "image": "https://motika.mk/wp-content/uploads/2026/12/17/bdd500ecc54946d381737af20aa5088d.jpg",
-      "date": "Thu, 17 Dec 2026 07:35:42 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Motika",
-      "title": "Ова е приказната за Перо, кој реши да прави куќна слава",
-      "description": "Прашањето кое се наметнува е колку Перовци има во Македонија?",
-      "url": "https://motika.mk/ova-e-prikaznata-za-pero-koj-resi-da-pravi-kukna-slava/",
-      "image": "https://motika.mk/wp-content/uploads/2026/12/17/pero-slava-1200x675.jpg",
-      "date": "Thu, 17 Dec 2026 07:33:28 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Motika",
-      "title": "Само уште еден обичен ден во Грција… Некој почнал со узото од сабајле или?",
-      "description": "Го збуни камиончето што сврте полукружно, а тој залетан и со полна приколка.",
-      "url": "https://motika.mk/samo-uste-eden-obicen-den-vo-grcija-nekoj-pocnal-so-uzoto-od-sabajle-ili/",
-      "image": "https://motika.mk/wp-content/uploads/2026/12/17/grcija-atina.jpeg",
-      "date": "Thu, 17 Dec 2026 07:26:37 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Motika",
-      "title": "Дедото за само 15 секунди направи психолошки профил на Македонецот и ни ја плесна вистината во лице",
-      "description": "Такви сме ние, су го чиуваме кубурот во појасот, за црни денови.",
-      "url": "https://motika.mk/dedoto-za-samo-15-sekundi-napravi-psiholoski-profil-na-makedonecot-i-ni-ja-plesna-vistinata-vo-lice/",
-      "image": "https://motika.mk/wp-content/uploads/2026/12/17/b291e8501df747a7b4cfa2be8d80e4d4.jpg",
-      "date": "Thu, 17 Dec 2026 07:09:14 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Motika",
-      "title": "Како растеше бројот на имигранти во Швајцарија од 1990 – 2026 и на кое место се Македонците",
-      "description": "Конечно на некоја табела и ние да сме во горниот дел и само напредуваме.",
-      "url": "https://motika.mk/kako-rastese-brojot-na-imigranti-vo-svajcarija-od-1990-2026-i-na-koe-mesto-se-makedoncite/",
-      "image": "https://motika.mk/wp-content/uploads/2026/12/17/ffddae8cc7bb480f9bd4ac7157ebd59a.jpg",
-      "date": "Thu, 17 Dec 2026 07:05:18 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Motika",
-      "title": "Репортерката на Пинк е спремна и да исплеска аутистично дете ако ѝ влезе во кадар",
-      "description": "Наместо прво со збор, да процени ситуација, да одреагира како цивилизиран човек, таа дирекно го турна на страна детето и ѝ се развика на мајката.",
-      "url": "https://motika.mk/reporterkata-na-pink-e-spremna-i-da-ispleska-autisticno-dete-ako-i-vleze-vo-kadar/",
-      "image": "https://motika.mk/wp-content/uploads/2026/12/17/4da312eb11f24d608faac7b193b10c97.jpg",
-      "date": "Thu, 17 Dec 2026 06:59:15 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Motika",
-      "title": "Видео од српскиот измамник кој лажел дека е од Барич за луѓето да му донираат пари, за тој потоа да ги искоцка",
-      "description": "Овој треба да добие оскар за глумењето и доживотен затвор за сценариото. Дури и се расплака, навистина да ти падне жал.",
-      "url": "https://motika.mk/video-od-srpskiot-izmamnik-koj-lazel-deka-e-od-baric-za-lugeto-da-mu-doniraat-pari-za-toj-potoa-da-gi-iskocka/",
-      "image": "https://motika.mk/wp-content/uploads/2026/12/17/izmamnik-1200x675.jpg",
-      "date": "Thu, 17 Dec 2026 06:52:42 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Motika",
-      "title": "Како за само девет години од Бугарија „исчезнале“ речиси 180.000 Македонци без војна и без иселување",
-      "description": "Во историјата на балканската демографија ретко се среќава пример каде една цела популација речиси целосно исчезнува од официјалните статистики за помалку од една деценија – и тоа без војна, природна катастрофа или масовно иселување. Токму тоа се случило во Бугарија помеѓу двата пописа на населението во 1956 и 1965 година. Овие официјални државни бројки, поткрепени ...",
-      "url": "https://motika.mk/kako-za-samo-devet-godini-od-bugarija-isceznale-recisi-180-000-makedonci-bez-vojna-i-bez-iseluvane/",
-      "image": "https://motika.io/serve_video/a0ab827d-26a1-41a2-80da-4a353765a003/",
-      "date": "Thu, 17 Dec 2026 06:44:06 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Motika",
-      "title": "Нов тренд на македонските свадби: Да ти дојде Дедо Мраз лично",
-      "description": "Македонец не е Македонец ако не најде начин како да биде во центарот на вниманието. Позитив на денот!",
-      "url": "https://motika.mk/nov-trend-na-makedonskite-svadbi-da-ti-dojde-dedo-mraz-licno/",
-      "image": "https://motika.mk/wp-content/uploads/2026/12/17/f01a1df3e0364b6a8211eff62218c128.jpg",
-      "date": "Thu, 17 Dec 2026 06:27:33 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Motika",
-      "title": "Дедото во 20 секунди објасни зошто од ова држава на бива",
-      "description": "Зборува за Србија, но муабетот важи и за Македонија 100%.",
-      "url": "https://motika.mk/dedoto-vo-20-sekundi-objasni-zosto-od-ova-drzava-na-biva/",
-      "image": "https://motika.mk/wp-content/uploads/2026/12/17/nemadanebide-1200x675.jpg",
-      "date": "Thu, 17 Dec 2026 06:18:16 +0000"
     }
   ],
   "de": [
@@ -458,6 +458,60 @@
     {
       "category": "eng",
       "source": "Gizmodo",
+      "title": "Behold ‘Warmly,’ an App That Turns Your Phone Into a Hand-Warmer. Is This Peak Innovation?",
+      "description": "If you hate yourself AND your phone, this is the app for you.",
+      "url": "https://gizmodo.com/behold-warmly-an-app-that-turns-your-phone-into-a-hand-warmer-is-this-peak-innovation-2000853493",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Warmly-1280x720.jpg",
+      "date": "Thu, 17 Dec 2026 15:50:34 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "LG’s Enormous New Monitor Gives Up Screen Space to AI Chatbots",
+      "description": "Or LG will let you dedicate that part of your screen to something that’s actually useful.",
+      "url": "https://gizmodo.com/lg-ultragear-ai-monitor-2000853797",
+      "image": "https://gizmodo.com/app/uploads/2026/12/LG-UltraGear-evo-GX9-Monitor-1280x853.jpg",
+      "date": "Thu, 17 Dec 2026 15:15:35 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "The 21 Best Sci-Fi, Horror, and Fantasy TV Moments of 2026",
+      "description": "Cocktail parties gone wrong, epic fight scenes, wild returns and reunions, and multiple magic rings helped make this a memorable year for genre on the small screen.",
+      "url": "https://gizmodo.com/the-21-best-sci-fi-horror-and-fantasy-tv-moments-of-2026-2000853459",
+      "image": "https://gizmodo.com/app/uploads/2026/12/YIR_TV_moments-1280x853.jpg",
+      "date": "Thu, 17 Dec 2026 15:00:01 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Kindle Click Review: The Best Page-Turner Remote for Kindles Because It’s the Only Option",
+      "description": "Amazon's first dedicated page-turner remote is, well, a page-turner remote.",
+      "url": "https://gizmodo.com/kindle-click-review-page-turner-remote-2000852872",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Amazon-Kindle-Click-review-5-1280x853.jpg",
+      "date": "Thu, 17 Dec 2026 12:00:34 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "‘Afterlife With Archie’ Casts ‘Sopranos’ Star Steve Schirripa",
+      "description": "Plus, Brandon Cronenberg's collaboration with Dan Abnett reportedly finished filming last spring.",
+      "url": "https://gizmodo.com/afterlife-with-archie-casts-sopranos-star-steve-schirripa-2000853649",
+      "image": "https://gizmodo.com/app/uploads/2026/11/afterlife-with-archie-main-1280x853.jpg",
+      "date": "Thu, 17 Dec 2026 12:00:30 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Here’s Why Everyone Is Talking About Howard Lutnick’s Senate Testimony",
+      "description": "The Nvidia scandal never fails to deliver entertainment.",
+      "url": "https://gizmodo.com/heres-why-everyone-is-talking-about-howard-lutnicks-senate-testimony-2000853712",
+      "image": "https://gizmodo.com/app/uploads/2026/02/howard-lutnick-feb-10-2026-1280x853.jpg",
+      "date": "Thu, 17 Dec 2026 10:00:39 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
       "title": "Senate Passes Its Own Version of Chinese Car Ban",
       "description": "We're one step closer to a ban on Chinese cars until 2042.",
       "url": "https://gizmodo.com/senate-passes-its-own-version-of-chinese-car-ban-2000853689",
@@ -583,57 +637,39 @@
     },
     {
       "category": "eng",
-      "source": "Gizmodo",
-      "title": "‘Dimension 20’ Reveals New ‘Heroless’ Cast and Release Date",
-      "description": "Angela Giarratana, Demi Adejuyigbe, Gianmarco Soresi, Jiavani, Lisa Gilroy, and Siobhan Thompson will join DM Brennan Lee Mulligan in the new miniseries, which premieres January 13 on Dropout.",
-      "url": "https://gizmodo.com/dimension-20-reveals-new-heroless-cast-and-release-date-2000852944",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Dimension-20-Heroless-1-crop-1280x853.jpg",
-      "date": "Wed, 16 Dec 2026 19:30:54 +0000"
+      "source": "Lifehacker",
+      "title": "I Used Claude to Build the iPhone Widgets I've Always Wanted",
+      "description": "Claude lets you create custom iPhone and Android widgets without coding.",
+      "url": "https://lifehacker.com/tech/i-used-claude-to-build-the-iphone-widgets-ive-always-wanted?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01MA1YF8NVC7SY35NMXSVG2ECC/hero-image.png",
+      "date": "Thu, 17 Dec 2026 14:30:00 +0000"
     },
     {
       "category": "eng",
-      "source": "Gizmodo",
-      "title": "Swiss City Plans Cocaine Vaping Trial to Wean Addicted Citizens Off Crack",
-      "description": "“Doing nothing is not an option.”",
-      "url": "https://gizmodo.com/swiss-city-plans-cocaine-vaping-trial-to-ween-addicted-citizens-off-crack-2000853478",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Crack-cocaine-pipes-US-Marshals--1280x853.jpeg",
-      "date": "Wed, 16 Dec 2026 19:30:29 +0000"
+      "source": "Lifehacker",
+      "title": "This Viral Dyson Airwrap Is $200 Off Right Now",
+      "description": "The Dyson Airwrap i.d. is down to $449.99 at Amazon, a $200 discount and the lowest price we've seen for it so far.",
+      "url": "https://lifehacker.com/tech/dyson-airwrap-id-sale-december-2026?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01MA1K71SX65PK877FB1KGTPEK/hero-image.jpg",
+      "date": "Thu, 17 Dec 2026 14:00:00 +0000"
     },
     {
       "category": "eng",
-      "source": "Gizmodo",
-      "title": "Neanderthals May Have Removed Meat From Their Dead—but Not for Food",
-      "description": "“Neanderthals never cease to surprise us.”",
-      "url": "https://gizmodo.com/neanderthals-may-have-removed-meat-from-their-dead-but-not-for-food-2000853273",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Experimental-archaeology-butchery-using-stone-tools-1280x853.jpg",
-      "date": "Wed, 16 Dec 2026 19:00:45 +0000"
+      "source": "Lifehacker",
+      "title": "Your Guide to Finding Every Single Animal in GTA 6",
+      "description": "With 170+ species of birds, cats, dogs, reptiles, and fish in the game, you'll need all the help you can get.",
+      "url": "https://lifehacker.com/entertainment/guide-to-finding-every-animal-in-gta-6?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01MA0DMJVMHVH6Z4VAFRHR7CA4/hero-image.png",
+      "date": "Thu, 17 Dec 2026 14:00:00 +0000"
     },
     {
       "category": "eng",
-      "source": "Gizmodo",
-      "title": "Guillermo del Toro Is Releasing an Extended Cut of ‘Frankenstein’",
-      "description": "'Frankenstein: The Reborn Cut' comes to Netflix on January 1, along with a new director commentary.",
-      "url": "https://gizmodo.com/guillermo-del-toro-is-releasing-an-extended-cut-of-frankenstein-2000853462",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Frankenstein-Reborn-Cut-Mia-Goth-1280x853.jpg",
-      "date": "Wed, 16 Dec 2026 18:45:36 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "‘The X-Men Art of Andy Kubert’ Spotlights the Work of a Comics Icon [Exclusive]",
-      "description": "One of Marvel's standout artists gets his due in this striking new book from Mad Cave Studios.",
-      "url": "https://gizmodo.com/the-x-men-art-of-andy-kubert-spotlights-the-work-of-a-comics-icon-exclusive-2000852871",
-      "image": "https://gizmodo.com/app/uploads/2026/12/The-X-Men-Art-of-Andy-Kubert-crop-1280x853.jpg",
-      "date": "Wed, 16 Dec 2026 18:00:04 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Howard Lutnick Denies Pressuring South Korea for a 15% Stake in Samsung",
-      "description": "\"The Fake News is now insulting the entire world!\" wrote Lutnick.",
-      "url": "https://gizmodo.com/howard-lutnick-denies-pressuring-south-korea-for-a-15-stake-in-samsung-2000853242",
-      "image": "https://gizmodo.com/app/uploads/2026/12/howard-lutnick-1280x853.jpg",
-      "date": "Wed, 16 Dec 2026 16:35:47 +0000"
+      "source": "Lifehacker",
+      "title": "You Can Get Google’s New Pixel Watch 5 for $100 Off Right Now",
+      "description": "Amazon has dropped the Google Pixel Watch 5 (45mm, LTE) to $429.99.",
+      "url": "https://lifehacker.com/tech/google-pixel-watch-5-sale-december-2026?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01M4AZC4YP4XR320N8AP5ZA7G1/hero-image.jpg",
+      "date": "Thu, 17 Dec 2026 13:30:00 +0000"
     },
     {
       "category": "eng",
@@ -688,42 +724,6 @@
       "url": "https://lifehacker.com/tech/apple-is-delaying-siri-recap-and-live-rewind?utm_medium=RSS",
       "image": "https://lifehacker.com/imagery/articles/01M9TY6E7105M1GHCHZRJJFMPM/hero-image.jpg",
       "date": "Wed, 16 Dec 2026 18:45:00 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "These E-Readers Make the Best Gifts",
-      "description": "Kindles are great, but there are many more e-readers out there.",
-      "url": "https://lifehacker.com/tech/best-e-readers-to-gift?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01M9ZQ2P66HAX9CT90YHESKGVK/hero-image.jpg",
-      "date": "Wed, 16 Dec 2026 18:30:21 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "The Best Smart Rings to Give as Gifts",
-      "description": "Maybe an Oura isn't your only option.",
-      "url": "https://lifehacker.com/health/best-smart-ring-gifts?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01M9ZS72QXBV4VAMK6D1NP21CH/hero-image.jpg",
-      "date": "Wed, 16 Dec 2026 18:00:51 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "How to Delete Your Amazon Browsing History When Shopping for Gifts",
-      "description": "Pause or delete your browsing history so you don't spoil the surprise.",
-      "url": "https://lifehacker.com/tech/delete-your-amazon-search-history-when-shopping-for-gifts?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01M9VARBV5T0G8AH3PPNT4EY8F/hero-image.png",
-      "date": "Wed, 16 Dec 2026 17:30:00 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "10 Backup Hacks Every Mac User Should Know",
-      "description": "Make sure you're saving the data that are important to you.",
-      "url": "https://lifehacker.com/tech/10-backup-hacks-every-mac-user-should-know?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01M9V6P1YM2AGMDT1XA90DXBVS/hero-image.jpg",
-      "date": "Wed, 16 Dec 2026 17:00:00 +0000"
     }
   ],
   "starwars": [
@@ -811,6 +811,15 @@
     {
       "category": "starwars",
       "source": "Star Wars Union",
+      "title": "10 Jahre Rogue One: Gareth Edwards blickt zurück",
+      "description": "Mit ILM.com spricht der Regisseur über seine Zusammenarbeit mit der Effektschmiede und das Vermächtnis seines Films.",
+      "url": "https://starwars-union.de/10-jahre-rogue-one-gareth-edwards-blickt-zurueck/",
+      "image": "https://swuimagestorage.s3.eu-central-1.amazonaws.com/2016/10/Jyn-Erso.jpg",
+      "date": "Thu, 17 Dec 2026 14:06:52 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Star Wars Union",
       "title": "Familientreffen: Die Rebels-Familie kommt in Ahsoka Staffel 2 wieder zusammen",
       "description": "Kurze Statements und ein neues Standbild vom Wiedersehen.",
       "url": "https://starwars-union.de/familientreffen-die-rebels-familie-kommt-in-ahsoka-staffel-2-wieder-zusammen/",
@@ -891,12 +900,66 @@
     },
     {
       "category": "starwars",
-      "source": "Star Wars Union",
-      "title": "Das Update „Speed Legends“ für Galactic Racer ist erschienen",
-      "description": "und bringt uns neue kostenlose und kostenpflichtige Inhalte",
-      "url": "https://starwars-union.de/das-update-speed-legends-fuer-galactic-racer-ist-erschienen/",
-      "image": "https://swuimagestorage.s3.eu-central-1.amazonaws.com/2026/12/20261207-galactic-racer.jpg",
-      "date": "Mon, 07 Dec 2026 17:12:28 +0000"
+      "source": "Jedi News",
+      "title": "Adam Scott Voicing Droid Ratchet (RT-CH8) in Star Wars: Starfighter",
+      "description": "Entertainment Weekly has exclusively revealed that Star Wars super fan and Severance actor Adam Scott will be voicing the droid Ratchet (RT-CH8) in Star Wars: Starfighter. The post Adam Scott Voicing Droid Ratchet (RT-CH8) in Star Wars: Starfighter appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/film-music-tv/articles/adam-scott-voicing-droid-ratchet-rt-ch8-in-star-wars-starfighter/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/Entertainment-Weekly-Starfighter-Preview-Dec26-300x201.jpg",
+      "date": "Thu, 17 Dec 2026 14:32:37 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Jedi News",
+      "title": "LEGO CITY and Marvel Advent Calendars 2026 – Day 17",
+      "description": "We open the seventeenth doors of the LEGO CITY (60510) and LEGO Marvel Advent (76340) Calendars for 2026. The post LEGO CITY and Marvel Advent Calendars 2026 – Day 17 appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/collecting/articles/lego-city-and-marvel-advent-calendars-2026-day-17/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2026/11/LEGO-CITY-Marvel-Advent-DAY-17-26-300x201.jpg",
+      "date": "Thu, 17 Dec 2026 14:00:56 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Jedi News",
+      "title": "The Armorer Trains The Mandalorian | Star Wars: The Book of Boba Fett | Official Clip",
+      "description": "Wielding the legendary Darksaber takes more than skill with a blade. As The Mandalorian struggles to control it, The Armorer steps in with an unexpected lesson: true mastery means connecting body and mind to the weapon itself. Stream The Book of Boba Fett on Disney+. The post The Armorer Trains The Mandalorian | Star Wars: The Book of Boba Fett | Official Clip appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/film-music-tv/articles/the-armorer-trains-the-mandalorian-star-wars-the-book-of-boba-fett-official-clip/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/maxresdefault-26-300x169.jpg",
+      "date": "Thu, 17 Dec 2026 13:13:19 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Jedi News",
+      "title": "Hasbro Pulse Star Wars Fanstream Event TODAY at 11am EST | 4pm GMT",
+      "description": "The final Hasbro Pulse Star Wars Fanstream event for 2026 takes place today, December 17th at 11am EST | 4pm BST, featuring the latest news, reveals, and updates from across the galaxy. The post Hasbro Pulse Star Wars Fanstream Event TODAY at 11am EST | 4pm GMT appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/collecting/articles/hasbro-pulse-star-wars-fanstream-event-today-at-11am-est-4pm-gmt/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/Hasbro-Pulse-Fanstream-Star-Wars-Dec26-300x201.jpg",
+      "date": "Thu, 17 Dec 2026 12:38:37 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Jedi News",
+      "title": "LEGO Disney Princess and Friends Advent Calendars 2026 – Day 17",
+      "description": "We open the seventeenth doors of the LEGO Disney Princess (43298) and LEGO Friends (42698) Advent Calendars for 2026. The post LEGO Disney Princess and Friends Advent Calendars 2026 – Day 17 appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/collecting/articles/lego-disney-princess-and-friends-advent-calendars-2026-day-17/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2026/11/LEGO-Disney-Friends-Advent-DAY-17-26-300x201.jpg",
+      "date": "Thu, 17 Dec 2026 12:00:23 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Jedi News",
+      "title": "Making Tracks #273: Sixteen questions: Q&A episode",
+      "description": "Fantha Tracks Radio is back with episode 273 of their flagship show Making Tracks, discussing all the latest Star Wars news. The post Making Tracks #273: Sixteen questions: Q&A episode appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/podcasts/articles/making-tracks-273-sixteen-questions-qa-episode/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2018/05/Making-Tracks-300x201.jpg",
+      "date": "Thu, 17 Dec 2026 07:23:23 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Jedi News",
+      "title": "Train Like a Jedi ⚔️ Star Wars Lightsaber Training with Ahsoka, Ezra & Sabine",
+      "description": "Train like a Jedi! Relive epic lightsaber training moments with Ahsoka, Ezra, Sabine, Kanan, and more. Stream Star Wars: Tales of the Jedi, Star Wars Rebels, Star Wars: Forces of Destiny and Star Wars: The Clone Wars on Disney+. The post Train Like a Jedi ⚔️ Star Wars Lightsaber Training with Ahsoka, Ezra & Sabine appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/film-music-tv/articles/train-like-a-jedi-%e2%9a%94%ef%b8%8f-star-wars-lightsaber-training-with-ahsoka-ezra-sabine/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/maxresdefault-25-300x169.jpg",
+      "date": "Thu, 17 Dec 2026 00:17:20 +0000"
     },
     {
       "category": "starwars",
@@ -933,72 +996,18 @@
       "url": "https://www.jedinews.com/apparel/articles/columbia-x-star-wars-the-cassian-andor-collection-available-now/",
       "image": "https://www.jedinews.com/wp-content/uploads/2026/12/Columbia-Cassian-Andor-Collection-Featured-Dec26-300x201.jpg",
       "date": "Wed, 16 Dec 2026 15:00:28 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "LEGO CITY and Marvel Advent Calendars 2026 – Day 16",
-      "description": "We open the sixteenth doors of the LEGO CITY (60510) and LEGO Marvel Advent (76340) Calendars for 2026. The post LEGO CITY and Marvel Advent Calendars 2026 – Day 16 appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/collecting/articles/lego-city-and-marvel-advent-calendars-2026-day-16/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/11/LEGO-CITY-Marvel-Advent-DAY-16-26-300x201.jpg",
-      "date": "Wed, 16 Dec 2026 14:00:10 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "LEGO Disney Princess and Friends Advent Calendars 2026 – Day 16",
-      "description": "We open the sixteenth doors of the LEGO Disney Princess (43298) and LEGO Friends (42698) Advent Calendars for 2026. The post LEGO Disney Princess and Friends Advent Calendars 2026 – Day 16 appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/collecting/articles/lego-disney-princess-and-friends-advent-calendars-2026-day-16/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/11/LEGO-Disney-Friends-Advent-DAY-16-26-300x201.jpg",
-      "date": "Wed, 16 Dec 2026 12:00:29 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "Podcast Stardust #1,117: 2026 Year in Review",
-      "description": "First-generation Star Wars fans, Dennis Keithly and Jay Krebs, host episode 1,117 of Podcast Stardust. The post Podcast Stardust #1,117: 2026 Year in Review appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/podcasts/articles/podcast-stardust-1117-2026-year-in-review/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2020/05/Podcast-Stardust-300x201.jpg",
-      "date": "Wed, 16 Dec 2026 11:17:02 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "Cozy Star Wars Ambience: Hot Cocoa with the Rebels on Hoth | 10 Hours",
-      "description": "Settle in at Echo Base for 10 hours of cozy Star Wars ambience, perfect for work, study, relaxing, or unwinding during the Christmas season. The post Cozy Star Wars Ambience: Hot Cocoa with the Rebels on Hoth | 10 Hours appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/film-music-tv/articles/cozy-star-wars-ambience-hot-cocoa-with-the-rebels-on-hoth-10-hours/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/maxresdefault-24-300x169.jpg",
-      "date": "Wed, 16 Dec 2026 00:16:06 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "Shawn Levy Says Star Wars: Starfighter Requires No Homework for Audiences",
-      "description": "In a new interview with Empire Magazine for their 2027 preview, Star Wars: Starfighter director Shawn Levy shares that “there’s no homework required for Starfighter”, adding “it’s a timeframe that’s not been in any shows or movies”. The post Shawn Levy Says Star Wars: Starfighter Requires No Homework for Audiences appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/film-music-tv/articles/shawn-levy-says-star-wars-starfighter-requires-no-homework-for-audiences/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/star-wars-starfighter-bts-empire-Dec26-300x201.jpg",
-      "date": "Tue, 15 Dec 2026 19:27:25 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "Enjoy Stuff: Enjoy (Stocking) Stuff(-er) 2026",
-      "description": "Jovial Jay and Shua bring you the latest episode of Enjoy Stuff: A TechnoRetro Podcast. The post Enjoy Stuff: Enjoy (Stocking) Stuff(-er) 2026 appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/podcasts/articles/enjoy-stuff-enjoy-stocking-stuff-er-2026/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2021/05/RetroZap-Enjoy-Stuff-Techno-Retro-Featured-Image-300x201.jpg",
-      "date": "Tue, 15 Dec 2026 18:54:44 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "LEGO Star Wars Advent Calendar 2026 – Day 15",
-      "description": "We open the fifteenth door of the LEGO Star Wars 2026 Advent Calendar (75456). The post LEGO Star Wars Advent Calendar 2026 – Day 15 appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/collecting/articles/lego-star-wars-advent-calendar-2026-day-15/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/11/LEGO-Star-Wars-Advent-DAY-15-26-300x201.jpg",
-      "date": "Tue, 15 Dec 2026 16:00:22 +0000"
     }
   ],
   "youtube": [
+    {
+      "category": "youtube",
+      "source": "Hood Informatik",
+      "title": "BSI Warnung über eine Backdoor ?! #informatik #cybersecurity #backdoor #news #code",
+      "description": "",
+      "url": "https://www.youtube.com/shorts/TeuEzm0uL9A",
+      "image": "https://i.ytimg.com/vi/TeuEzm0uL9A/hqdefault.jpg",
+      "date": "2026-12-17T13:30:27+00:00"
+    },
     {
       "category": "youtube",
       "source": "Hood Informatik",
@@ -1079,15 +1088,6 @@
       "url": "https://www.youtube.com/shorts/CM0vRdKbxWQ",
       "image": "https://i.ytimg.com/vi/CM0vRdKbxWQ/hqdefault.jpg",
       "date": "2026-12-06T15:49:30+00:00"
-    },
-    {
-      "category": "youtube",
-      "source": "Hood Informatik",
-      "title": "Der Tag, den es in Samoa nie gab... #informatik #software #code #date",
-      "description": "",
-      "url": "https://www.youtube.com/shorts/EJm8VK0cPps",
-      "image": "https://i.ytimg.com/vi/EJm8VK0cPps/hqdefault.jpg",
-      "date": "2026-12-05T10:45:06+00:00"
     },
     {
       "category": "youtube",
