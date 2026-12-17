@@ -1,96 +1,6 @@
 {
-  "updated": "2026-12-16T22:05:39.434111+00:00",
+  "updated": "2026-12-17T02:41:13.249284+00:00",
   "mkd": [
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Windows 11 и macOS сега можат да ги користат „клучевите за пристап“ зачувани во Bitwarden",
-      "description": "Bitwarden, еден од најдобрите и најпознати менаџери за лозинки со отворен код, сега може да се избере како место каде Windows 11 и macOS ги создаваат и ги чуваат клучевите за пристап, односно „passkeys“. Тоа значи дека прозорецот на самиот систем, кога некоја страница или апликација бара клуч, ќе ги понуди и оние од сефот […]",
-      "url": "https://smartportal.mk/novosti/veb-i-bezbednost/windows-11-i-macos-passkeys-bitwarden/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/HZmJKowXoAEt5tI-150x150.webp",
-      "date": "Wed, 16 Dec 2026 14:45:05 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Како да ја изберете идеалната правосмукалка: Традиционален модел наспроти безжичен стик модел, моќност на вшмукување и паметно чистење со вештачка интелигенција",
-      "description": "Скопје, 23 декември 2026 година – Изборот на вистинската правосмукалка е клучен за одржување беспрекорно чист и здрав дом со минимален напор. Како што технологијата за нега на подот напредува, а безжичните модели денес ја достигнуваат, па дури и ја надминуваат моќта на традиционалните уреди, пронаоѓањето на идеалната правосмукалка се сведува на пет суштински фактори: […]",
-      "url": "https://smartportal.mk/novosti/uredi/kako-da-ja-izberete-idealnata-pravosmukalka/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/Bespoke-AI-Jet-Lite-in-a-living-room-Santorini-Beige-150x150.webp",
-      "date": "Wed, 16 Dec 2026 14:04:40 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Следната верзија на Windows 11 нема да се инсталира на компјутери со стар „BIOS“",
-      "description": "Microsoft објави дека следната верзија на Windows 11 и на Windows Server нема да може да се инсталира на компјутери и виртуелни машини што стартуваат во стариот „BIOS“ режим, познат и како „CSM“. Делот од системот за стартување преку „BIOS“ ќе биде целосно отстранет, па според компанијата нема да има поддржан начин ова да се […]",
-      "url": "https://smartportal.mk/novosti/operativni-sistemi/sledna-verzija-windows-11-nema-da-se-instalira-na-pc-so-star-bios/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/08/daniel-romero-MBm5AtVdiVY-unsplash-f-150x150.webp",
-      "date": "Wed, 16 Dec 2026 10:09:06 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Firefox сега директно ги пренесува податоците од Arc, прелистувачот кој наскоро престанува да работи",
-      "description": "До гаснењето на Arc остануваат уште недела дена, а Mozilla се реши отворено да се обиде да дојде до неговите корисници. Во Firefox 162, кој беше пуштен на 8 декември, е додаден вградено префрлување на податоците од Arc, а компанијата оваа недела за тоа објави и посебен водич. Според Mozilla, се пренесуваат историјата, лозинките и […]",
-      "url": "https://smartportal.mk/novosti/softver-prog/firefox-direktno-prenesuva-podatoci-arc/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/cJBXcJ7d-f-150x150.webp",
-      "date": "Tue, 15 Dec 2026 17:28:06 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Apple ги пушти новите ажурирања за своите уреди со редизајнирана Health апликација и поспособна Siri AI",
-      "description": "Apple на 14 декември ги пушти iOS 27.3, iPadOS 27.3, macOS 27.3 и ажурирањата за Apple Watch, Vision Pro, Apple TV, HomePod и HomeView. Ажурирањата се бесплатни, а во објавата на Apple на прво место е Siri AI. За неа пишуваме во посебна статија, па повеќе можете да прочитате тука. Накратко, Siri AI сега може […]",
-      "url": "https://smartportal.mk/novosti/operativni-sistemi/apple-27-3-azuriranja/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/Apple-Siri-AI-hero-150x150.webp",
-      "date": "Tue, 15 Dec 2026 13:58:02 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Siri AI сега наеднаш подредува до илјада имејл пораки и доби нови можности во апликациите",
-      "description": "Apple на 14 декември ги пушти ажурирањата 27.3 за iPhone, iPad, Mac и другите уреди, а голем дел од новитетите се однесуваат на Siri AI. Таа сега, според Apple, може да изврши групни дејства на најмногу илјада ставки наеднаш, меѓу другото. Тоа значи дека со едно барање може да ги премести сите имејл пораки за […]",
-      "url": "https://smartportal.mk/novosti/ai/siri-ai-novi-moznosti/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/11/siri-ai-apple-150x150.webp",
-      "date": "Tue, 15 Dec 2026 13:36:48 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Google го претстави новиот Gemini агент што сам завршува задачи, засега во четири земји",
-      "description": "Google го претстави новиот Gemini агент, кој прашањата, плановите и задачите во позадина ги собира во еден постојан разговор. Агентот се наоѓа во новиот дел Agent во левото мени на апликацијата, а според Google се нуди бесплатно за корисниците што ги исполнуваат условите. Најголемата промена е што Gemini сега сам почнува да „разговара“. Секое утро […]",
-      "url": "https://smartportal.mk/novosti/ai/google-go-pretstavi-gemini-agent/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/04/Gemini_for_MacOS_01_Hero_16x9.width-1200.format-webp-150x150.webp",
-      "date": "Tue, 15 Dec 2026 13:07:39 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Технолошки водич за новогодишните резолуции: Како да го извлечете максимумот од Galaxy Z Fold8 и Galaxy Watch Ultra2 за работа, баланс и врвна форма",
-      "description": "Секој јануари започнува со истите амбициозни планови: да бидеме попродуктивни на работа без да „прегориме“, да воспоставиме подобар баланс меѓу обврските и слободното време, да го подобриме сонот и конечно да влеземе во топ-форма. Проблемот ретко е во недостигот на волја. Најчесто ни недостасува систем кој тие цели ги претвора во мерливи, секојдневни навики. Кога […]",
-      "url": "https://smartportal.mk/novosti/smartfoni/tehnoloski-vodic-za-novogodisnite-rezolucii-galaxy-z-fold8/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/219-lifestyle-galaxy-watch-ultra2-watch9-hero-product-1-150x150.webp",
-      "date": "Tue, 15 Dec 2026 12:48:45 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Claude сега може да прави „виџети“ на телефоните, но засега не за бесплатните корисници",
-      "description": "Anthropic овозможи во мобилната апликација Claude да се прават сопствени „виџети“ за почетниот екран на iPhone, iPad и Android уредите. Во разговор се опишува што треба да се гледа и како да изгледа, а Claude го прави „виџетот“, на пример белешки за следниот состанок или ретро семафор за резултатите од некој спортски настан. Функцијата засега […]",
-      "url": "https://smartportal.mk/novosti/softver-prog/claude-pravi-sopstveni-vidzeti/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/claude-widgets-1-150x150.webp",
-      "date": "Tue, 15 Dec 2026 10:16:40 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Од вештачка интелигенција до цената на јаглеродот: Economist MeetUp ги отвора петте прашања за наредната година",
-      "description": "Скопје, 15 декември, 2026 – Вештачката интелигенција влегува во секоја компанија, плаќањата се селат на нови платформи, енергијата станува стратешки ресурс, а загадувањето добива цена. Секоја од овие промени сама по себе бара одлука. Во 2027 тие ќе се случуваат истовремено. Ова се петте прашања околу кои е изградена програмата на Economist MeetUp 2027, кој […]",
-      "url": "https://smartportal.mk/novosti/nastani/economist-meetup-2027/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/FI_2026_za_Press-01-150x150.webp",
-      "date": "Tue, 15 Dec 2026 10:00:43 +0000"
-    },
     {
       "category": "mkd",
       "source": "Motika",
@@ -270,191 +180,136 @@
       "url": "https://motika.mk/gest-sto-ja-voodusevi-italija-iznajmil-avion-za-studentite-i-rabotnicite-da-go-pominat-bozik-so-semejstvata/",
       "image": "https://motika.io/media/2026/12/16/img-60f2a5a5-542f-4f6f-8df9-3c534c8d2c0b-1.jpg",
       "date": "Wed, 16 Dec 2026 09:27:28 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Ohrid1",
+      "title": "Охрид со богата Новогодишна програма за дочекот на 2027 година",
+      "description": "Охрид ќе ја пречека Новата 2027 година со богата музичка програма на Градскиот плоштад, во која ќе настапат повеќе познати македонски музички имиња. Новогодишната програма започнува на 31-ви декември, со настапи на DJ Jana Slayy, Татјана Стефановска, Миле Кузмановски, 2 Бона, Елена Ристеска и DJ Yuxel. Забавата продолжува и на 1-ви јануари 2027 година, кога […]",
+      "url": "https://ohrid1.com/archives/129865",
+      "image": "https://ohrid1.com/wp-content/uploads/2026/12/programa-.jpg",
+      "date": "Wed, 16 Dec 2026 22:50:44 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Ohrid1",
+      "title": "Времен режим на сообраќај на дел од ул. „Даме Груев“",
+      "description": "Поради градежни активности од утре, 17.12. 2026 г. ќе биде воведен времен режим на сообраќај на дел од улица „Даме Груев“ во период од 8 до 16 часот. Времениот сообраќај ќе се применува до завршување на градежниот зафат. Реконструирана ќе биде дел од ул. „Даме Груев“ од кружната крстосница на ул. „Јане Сандански“ со ул. […]",
+      "url": "https://ohrid1.com/archives/129863",
+      "image": "https://ohrid1.com/wp-content/uploads/2022/03/rabota-na-pat.jpg",
+      "date": "Wed, 16 Dec 2026 22:47:06 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Ohrid1",
+      "title": "Николоски: Стратешката соработка на Македонија со САД е важна како од економски аспект така и во рамките на НАТО партнерството",
+      "description": "Денеска заедно со Министерот за одбрана Владо Мисајловски, Началникот на Генералштабот Лафчиски и Државниот секретар од министерството за финансии Андријана Матлиоска остваривме средба со Даниел Џ. Лотон, заменик-помошник државен секретар во Бирото за европски и евроазиски прашања на САД, и Никол Варнс, в.д. амбасадор на САД во Македонија, објави на социјалните мрежи, заменик претседателот на […]",
+      "url": "https://ohrid1.com/archives/129860",
+      "image": "https://republika.mk/wp-content/uploads/2026/12/nikoloski2-1024x714.jpg",
+      "date": "Wed, 16 Dec 2026 18:53:17 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Ohrid1",
+      "title": "Нова медицинска опрема во ЈЗУ здравствен дом Вевчани",
+      "description": "ЈЗУ Здравствен дом Вевчани набави нов современ ултразвучен апарат со современи сонди за потребите на службата за кардиологија и интерно. Современиот апарат нуди одлични можности за дијагностика преку ехокардиографија,доплер на периферна циркулацијата,доплер на каротиди,современа медицинска опрема и поквалитетна здравствена услуга за пациентите. Ехо апаратот е во вредност од 6.192.640,00 денари и е дел од вкупната […]",
+      "url": "https://ohrid1.com/archives/129856",
+      "image": "https://ohrid1.com/wp-content/uploads/2026/12/oprema.jpg",
+      "date": "Wed, 16 Dec 2026 14:23:47 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Ohrid1",
+      "title": "Претрес во Охрид, пронајдена дрога, лишено од слобода едно лице",
+      "description": "На 15.12.2026 во 13:05 часот во Охрид, полициски службеници од криминалистичката полиција при СВР Охрид го лишија од слобода лице на (30) од Охрид. При претрес во неговиот дом, извршен со судска наредба, како и на терен во атарот на охридските села Велестово и Шипокно, полициските службеници пронајдоа и одзедоа марихуана и предмети со остатоци […]",
+      "url": "https://ohrid1.com/archives/129854",
+      "image": "https://ohrid1.com/wp-content/uploads/2026/02/droga.jpg",
+      "date": "Wed, 16 Dec 2026 11:17:12 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Ohrid1",
+      "title": "Голем успех на ПК„Струга“ на Меѓународниот пливачки митинг „Santa Claus 2026“ Куманово",
+      "description": "На 13.12.2026 година, Пливачкиот клуб „СТРУГА“ учествуваше на меѓународниот пливачки митинг „International Swim Meeting Santa Claus 2026“ во Куманово, каде нашите пливачи остварија одлични резултати и освоија вкупно: 10 ЗЛАТНИ МЕДАЛИ 10 СРЕБРЕНИ МЕДАЛИ 5 БРОНЗЕНИ МЕДАЛИ ВКУПНО 25 МЕДАЛИ! ПРВИ МЕСТА – ЗЛАТНИ МЕДАЛИ – Антонија Чакар – 50 м градно и 100 м […]",
+      "url": "https://ohrid1.com/archives/129850",
+      "image": "https://ohrid1.com/wp-content/uploads/2026/12/plivaci.jpg",
+      "date": "Wed, 16 Dec 2026 07:24:43 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Ohrid1",
+      "title": "Денес се празнува Светиот пророк Софониј",
+      "description": "Родум од гората Саварат, од племето Симеоново. Живееше и пророкуваше во 7 век пред Христа, за време на благочестивиот цар Јосија. Современик на Пророкот Јеремија. Имајќи голема смерност и чист ум воздигнат кон Бога, се удостои со проѕирање во иднината. Го прорече денот на гневот Божји; казната над Газа, Аскалон, Азот, Акарон, Ниневејија, Ерусалим, […]",
+      "url": "https://ohrid1.com/archives/129848",
+      "image": "https://ohrid1.com/wp-content/uploads/2025/12/sv-sofonij.png",
+      "date": "Wed, 16 Dec 2026 07:16:20 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Ohrid1",
+      "title": "Работилница за трансфер на знаења и добри практики во рамки на проектот „Recircle med“",
+      "description": "Во организација на Општина Охрид денеска се одржа работилница за трансфер на знаења и добри практики (Transferring Workshop), во рамки на проектот RECIRCLE MED – „Поддршка на имплементацијата на синиот и циркуларниот туризам во Медитеранот“. Целта на работилницата е унапредување на знаењата и капацитетите на локалните засегнати страни за примена на принципите на сината и […]",
+      "url": "https://ohrid1.com/archives/129844",
+      "image": "https://ohrid1.com/wp-content/uploads/2026/12/rabotilnica-.jpg",
+      "date": "Tue, 15 Dec 2026 20:45:37 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Ohrid1",
+      "title": "ЗЛАТЕН МЕДАЛ И три бронзени медали за М.Т.Т.Ф.”12 КИНГ ОФ ТАЕКВОН-ДО” во Солун, Грција",
+      "description": "Македонската Традиционална Таеквон-до Федерација ( ИТФ ), под водство на претседателот Марјанчо Лазаревски и националниот селектор Саша Поповски на М.Т.Т.Ф.,викендов од11-14.12 2026 учествуваше на Европски Таеквон-до ИТФ куп “12 КИНГ ОФ ТАЕКВОН-ДО” во Солун, Грција, кој е еден од најјаките натпревари во светов, каде учествуваа над 1300 натпреварувачи од 22 земји ширум светот. М.Т.Т.Ф. ја […]",
+      "url": "https://ohrid1.com/archives/129838",
+      "image": "https://ohrid1.com/wp-content/uploads/2026/12/king3.jpg",
+      "date": "Tue, 15 Dec 2026 15:59:39 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Ohrid1",
+      "title": "Денес се празнува Светиот пророк Авакум",
+      "description": "Син Асафатов, од племето Симеоново. Пророкуваше 600 години пред Христа, за време на царот Манасија. Му прорече опустошување на Ерусалим. Кога вавилонскиот цар Навуходоносор го нападна Ерусалим, Авакум се засолни во Исмаилската земја, од каде што потоа повторно се врати и живееше како земјоделец. Еден ден им носеше ручек на работниците на нива, кога […]",
+      "url": "https://ohrid1.com/archives/129835",
+      "image": "https://ohrid1.com/wp-content/uploads/2024/12/sv-avakum.png",
+      "date": "Tue, 15 Dec 2026 07:20:13 +0000"
     }
   ],
-  "de": [
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "Microsoft-365-Phishing: Hacker kapern Konten trotz MFA in 18 Sekunden",
-      "description": "Microsoft-365-Phishing mit Hostile Harbor: Hacker übernehmen Konten trotz MFA in 18 Sekunden. Auch ein Passwortwechsel reicht nicht aus. Der Artikel Microsoft-365-Phishing: Hacker kapern Konten trotz MFA in 18 Sekunden erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/artikel/it-sicherheit/malware/microsoft-365-phishing-hostile-harbor-337172.html",
-      "image": "https://cdn.tarnkappe.info/wpimg/microsoft-365-phishing-hostile-harbor",
-      "date": "Wed, 16 Dec 2026 15:21:04 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "GTA 6 für PC: Fake-Downloads stehlen Passwörter und kapern PCs",
-      "description": "GTA 6 für PC: Fake-Downloads stehlen Passwörter, Krypto-Wallets und Gaming-Zugänge. Huntress warnt vor neuen Angriffen. Der Artikel GTA 6 für PC: Fake-Downloads stehlen Passwörter und kapern PCs erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/artikel/gaming/gta-6-fuer-pc-fake-downloads-malware-passwortdiebstahl-337129.html",
-      "image": "https://cdn.tarnkappe.info/wpimg/gta-6-fuer-pc-fake-downloads-malware-passwortdiebstahl",
-      "date": "Tue, 15 Dec 2026 16:00:09 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "HDCP-Schlüssel geleakt: KI hebelt 4K-Kopierschutz aus",
-      "description": "HDCP-Schlüssel geleakt: Ein KI-Agent findet zwölf geheime Schlüssel in Monitor-Firmwares. 303 Modelle betroffen, Netflix in 4K entschlüsselt Der Artikel HDCP-Schlüssel geleakt: KI hebelt 4K-Kopierschutz aus erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/artikel/it-sicherheit/hdcp-schluessel-geleakt-4k-kopierschutz-337108.html",
-      "image": "https://cdn.tarnkappe.info/wpimg/hdcp-schluessel-geleakt-4k-kopierschutz",
-      "date": "Mon, 14 Dec 2026 13:45:53 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "Werbung: Duckier – der Multihoster mit Download-Garantie",
-      "description": "Duckier bietet garantierte Downloads dank direkter Sharehoster-Kooperationen. Multihoster, VPN und Torrents: alles in einem Browser. Der Artikel Werbung: Duckier – der Multihoster mit Download-Garantie erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/werbung/werbung-duckier-der-multihoster-mit-download-garantie-337084.html",
-      "image": "https://cdn.tarnkappe.info/wp-content/uploads/Duckier_-Multihoster.png",
-      "date": "Mon, 14 Dec 2026 13:34:08 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "PS1 spielen: Der PSP-Emulator PPSSPP 2.0 macht es möglich",
-      "description": "PS1 spielen mit dem PPSSPP 2.0: Der kostenlose PSP-Emulator unterstützt Sonys Original-Firmware. Doch es gibt noch ein paar Einschränkungen. Der Artikel PS1 spielen: Der PSP-Emulator PPSSPP 2.0 macht es möglich erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/artikel/gaming/ps1-spielen-psp-emulator-ppsspp-2-0-337086.html",
-      "image": "https://cdn.tarnkappe.info/wp-content/uploads/ps1-spielen-mit-dem-ppsspp.png",
-      "date": "Mon, 14 Dec 2026 08:38:18 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "Switch-2-Spiele: Hack macht alte Switch fit für neue Games",
-      "description": "Switch-2-Spiele auf der alten Nintendo Switch? Ounce2NX macht es möglich. Drei Titel laufen bereits rund mit ca. 30 FPS. Der Artikel Switch-2-Spiele: Hack macht alte Switch fit für neue Games erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/artikel/gaming/switch-2-spiele-alte-switch-ounce2nx-337074.html",
-      "image": "https://cdn.tarnkappe.info/wpimg/switch-2-spiele-alte-switch-ounce2nx",
-      "date": "Sun, 13 Dec 2026 16:26:44 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "Natsue: Denuvo hat einen neuen Herausforderer",
-      "description": "Natsue fordert Denuvo heraus: Ein völlig unbekannter Cracker hat den Kopierschutz von Persona 4 Golden erfolgreich geknackt. Der Artikel Natsue: Denuvo hat einen neuen Herausforderer erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/artikel/denuvo/natsue-denuvo-hat-einen-neuen-herausforderer-337062.html",
-      "image": "https://cdn.tarnkappe.info/wp-content/uploads/Persona_4_Gold_cracked_by_Natsue.png",
-      "date": "Sun, 13 Dec 2026 08:24:13 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "Internetfreiheit in Gefahr: Proton warnt EU, Cloudflare kappt 1.1.1.1",
-      "description": "Internetfreiheit in Gefahr: Proton warnt vor EU-Plänen gegen VPNs. Cloudflare zieht 1.1.1.1 wegen Piraterie-Sperren aus Belgien zurück. Der Artikel Internetfreiheit in Gefahr: Proton warnt EU, Cloudflare kappt 1.1.1.1 erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/artikel/rechtssachen/internetfreiheit-proton-cloudflare-dns-sperren-belgien-337046.html",
-      "image": "https://cdn.tarnkappe.info/wpimg/internetfreiheit-proton-cloudflare-dns-sperren-belgien",
-      "date": "Sat, 12 Dec 2026 16:51:35 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "GEEKOM Air12 2026 im Test: Was leistet dieser kompakte Mini-PC?",
-      "description": "Der GEEKOM Air12 2026 im Praxistest: Wie schlägt sich der Mini-PC bei Office, 4K-Streaming, Retro-Gaming und unter Linux? Der Artikel GEEKOM Air12 2026 im Test: Was leistet dieser kompakte Mini-PC? erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/test/geekom-air12-2026-im-test-was-leistet-dieser-kompakte-mini-pc-337027.html",
-      "image": "https://cdn.tarnkappe.info/wp-content/uploads/GEEKOM_Air12_2026_Test.jpg",
-      "date": "Sat, 12 Dec 2026 11:26:49 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "Apple zieht die Daumenschrauben an: App-Sperren für säumige Zahler",
-      "description": "Apple ermöglicht Kreditgebern, iPhone-Apps bei Zahlungsverzug aus der Ferne zu sperren. Wäre das auch in Deutschland rechtlich denkbar? Der Artikel Apple zieht die Daumenschrauben an: App-Sperren für säumige Zahler erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/artikel/smartphones/iphone-fernsperre-336937.html",
-      "image": "https://cdn.tarnkappe.info/wp-content/uploads/apple-hardware-auf-pump-scaled.jpeg",
-      "date": "Fri, 11 Dec 2026 15:11:31 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "Falsches Sicherheitsgefühl: 20 Apps zum Aufspüren versteckter Kameras versagten",
-      "description": "Die EFF testete 20 Apps (Android und iOS), um versteckte Kameras aufzuspüren. Viele sind kostenpflichtig, keine funktionierte zuverlässig. Der Artikel Falsches Sicherheitsgefühl: 20 Apps zum Aufspüren versteckter Kameras versagten erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/artikel/it-sicherheit/datenschutz/falsches-sicherheitsgefuehl-20-apps-zum-aufspueren-versteckter-kameras-versagten-336926.html",
-      "image": "https://cdn.tarnkappe.info/wp-content/uploads/blick-durch-das-guckloch.jpg",
-      "date": "Fri, 11 Dec 2026 11:58:23 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "NordVPN muss Piraterie blockieren: Gericht ordnet Netzsperren an",
-      "description": "NordVPN muss in Italien illegale Fußball-Streams blockieren. Ein Gericht verpflichtet den VPN-Anbieter zu Netzsperren. Der Artikel NordVPN muss Piraterie blockieren: Gericht ordnet Netzsperren an erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/artikel/rechtssachen/nordvpn-piraterie-netzsperren-italien-336917.html",
-      "image": "https://cdn.tarnkappe.info/wpimg/nordvpn-piraterie-netzsperren-italien",
-      "date": "Thu, 10 Dec 2026 14:18:25 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "Alte Fotos restaurieren, Bilder hochskalieren: Aiarty Weihnachtsaktion mit 52 % Rabatt + 2 Geschenken (Anzeige)",
-      "description": "Mit Aiarty Image Enhancer alte Fotos restaurieren, Bilder hochskalieren und schärfen. Unsere Weihnachtsaktion mit 52 % Rabatt. Der Artikel Alte Fotos restaurieren, Bilder hochskalieren: Aiarty Weihnachtsaktion mit 52 % Rabatt + 2 Geschenken (Anzeige) erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/werbung/alte-fotos-restaurieren-bilder-hochskalieren-aiarty-weihnachtsaktion-mit-52-rabatt-2-geschenken-anzeige-336899.html",
-      "image": "https://cdn.tarnkappe.info/wp-content/uploads/Aiarty-Beitragsbild-2.jpg",
-      "date": "Thu, 10 Dec 2026 11:21:21 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "MSFS 2024: Raubkopien gefährden Xbox-Account",
-      "description": "MSFS 2024: Nutzer illegaler Flugzeug-Add-ons berichten von Xbox-Sperren. Droht Piraten der Verlust ihres Microsoft-Kontos? Der Artikel MSFS 2024: Raubkopien gefährden Xbox-Account erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/artikel/gaming/msfs-2024-raubkopien-xbox-account-sperren-336887.html",
-      "image": "https://cdn.tarnkappe.info/wpimg/msfs-2024-raubkopien-xbox-account-sperren",
-      "date": "Wed, 09 Dec 2026 15:27:16 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "Anti-Piracy-Branche im Umbruch: Warum der Kampf gegen Warez kein Ende nehmen darf",
-      "description": "Geschlossene Bereiche des Internets geraten zunehmend in den Fokus der Anti-Piracy-Maßnahmen. Sollen sie eigentlich jemals aufhören? Der Artikel Anti-Piracy-Branche im Umbruch: Warum der Kampf gegen Warez kein Ende nehmen darf erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/artikel/szene/warez/anti-piracy-branche-im-umbruch-warum-der-kampf-gegen-warez-kein-ende-nehmen-darf-336868.html",
-      "image": "https://cdn.tarnkappe.info/wp-content/uploads/everytime-you-torrent-god-kills-a-cinema.jpg",
-      "date": "Wed, 09 Dec 2026 11:57:54 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "CashtoCode offline: Keine diskreten Einkäufe mehr möglich",
-      "description": "CashtoCode ist offline. Egal wo, damit kann man nichts mehr kaufen. Es war ein Dienst für anonyme Online-Zahlungen mit Bargeld. Der Artikel CashtoCode offline: Keine diskreten Einkäufe mehr möglich erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/artikel/szene/warez/sharehoster/cashtocode-offline-keine-diskreten-einkaeufe-mehr-moeglich-336855.html",
-      "image": "https://cdn.tarnkappe.info/wp-content/uploads/CashtoCode_offline_-Kasse_zwischen_Monero_und_cashlib.png",
-      "date": "Tue, 08 Dec 2026 14:01:45 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "PS5-Jailbreak: Sony patcht, Hacker kontern",
-      "description": "PS5-Jailbreak angekündigt: Sony veröffentlicht Firmware-Updates im Akkord. Ein Hacker plant den nächsten Exploit für den 1. Januar 2027. Der Artikel PS5-Jailbreak: Sony patcht, Hacker kontern erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/artikel/jailbreaks/ps5-jailbreak-sony-updates-hacker-kontern-336823.html",
-      "image": "https://cdn.tarnkappe.info/wpimg/ps5-jailbreak-sony-updates-hacker-kontern",
-      "date": "Mon, 07 Dec 2026 16:06:28 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "Plisio.net: Krypto-Zahlungsdienstleister für immer verschwunden",
-      "description": "Der Krypto-Zahlungsdienstleister Plisio.net ist zu lange offline. Das Umfeld vermutet einen Exit-Scam und den Totalverlust aller Einlagen. Der Artikel Plisio.net: Krypto-Zahlungsdienstleister für immer verschwunden erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/artikel/krypto/plisio-net-krypto-zahlungsdienstleister-fuer-immer-verschwunden-336802.html",
-      "image": "https://cdn.tarnkappe.info/wp-content/uploads/plisio.net-older-screenshot.png",
-      "date": "Sun, 06 Dec 2026 16:03:29 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "GTA 6 PC-Port: FitGirl, ElAmigos und der Wettlauf gegen Rockstar",
-      "description": "GTA 6 PC-Port: FitGirl und ElAmigos bieten den geleakten Xbox-Build samt Americas Launcher an – mit 147,4 bzw. 192,19 GB. Der Artikel GTA 6 PC-Port: FitGirl, ElAmigos und der Wettlauf gegen Rockstar erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/artikel/gaming/gta-6-pc-port-fitgirl-elamigos-rockstar-336770.html",
-      "image": "https://cdn.tarnkappe.info/wpimg/gta-6-pc-port-fitgirl-elamigos-rockstar",
-      "date": "Sun, 06 Dec 2026 11:59:18 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "fastRSS im Interview: Was leistet der JDownloader-Konkurrent?",
-      "description": "fastRSS ist ein RSS-Reader mit einem Link-Sammler und Download-Manager. Der Geschäftsführer hat sich unseren Fragen gestellt. Der Artikel fastRSS im Interview: Was leistet der JDownloader-Konkurrent? erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/artikel/interviews/fastrss-im-interview-was-leistet-der-jdownloader-konkurrent-336759.html",
-      "image": "https://cdn.tarnkappe.info/wp-content/uploads/fastRSS_Alternative_zum_JDownloader.png",
-      "date": "Sun, 06 Dec 2026 09:10:49 +0000"
-    }
-  ],
+  "de": [],
   "eng": [
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Senate Passes Its Own Version of Chinese Car Ban",
+      "description": "We're one step closer to a ban on Chinese cars until 2042.",
+      "url": "https://gizmodo.com/senate-passes-its-own-version-of-chinese-car-ban-2000853689",
+      "image": "https://gizmodo.com/app/uploads/2026/12/BYD-2025-1280x853.jpg",
+      "date": "Thu, 17 Dec 2026 02:10:14 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "‘Paradise’ Season 3 Reveals a Few Hints and a Return Date",
+      "description": "The Hulu thriller will get even more into 'apocalyptic sci-fi' in its final season, according to creator Dan Fogelman.",
+      "url": "https://gizmodo.com/paradise-season-3-reveals-a-few-hints-and-a-return-date-2000853675",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Paradise_S2_Xavier-1280x853.jpg",
+      "date": "Wed, 16 Dec 2026 23:00:48 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Please Just Eat Some Fruit, Sprawling International Team of Medical Experts Implores Public",
+      "description": "Decades of global dietary data confirm it: 99% of people won’t eat fruit to save their lives.",
+      "url": "https://gizmodo.com/please-just-eat-some-fruit-sprawling-international-team-of-medical-experts-implore-public-2000853640",
+      "image": "https://gizmodo.com/app/uploads/2026/04/Fresh-fruit-and-veggies-1280x853.jpg",
+      "date": "Wed, 16 Dec 2026 22:15:44 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "How Will We Know When the AI Bubble Has Burst?",
+      "description": "Everyone's waiting for the AI bubble to pop. A prediction market says it already has.",
+      "url": "https://gizmodo.com/how-will-we-know-when-the-ai-bubble-has-burst-2000853017",
+      "image": "https://gizmodo.com/app/uploads/2026/12/GettyImages-1132639483-1280x854.jpg",
+      "date": "Wed, 16 Dec 2026 22:15:14 +0000"
+    },
     {
       "category": "eng",
       "source": "Gizmodo",
@@ -601,39 +456,12 @@
     },
     {
       "category": "eng",
-      "source": "Gizmodo",
-      "title": "Pet Raccoon at Florida Home Daycare Mauled 4-Month-Old Girl to Death, Authorities Say",
-      "description": "The raccoon, named Meeko, had reportedly bitten another family's child prior to the incident.",
-      "url": "https://gizmodo.com/pet-raccoon-at-florida-home-daycare-mauled-4-month-old-girl-to-death-authorities-say-2000853259",
-      "image": "https://gizmodo.com/app/uploads/2026/12/raccoon-digging-through-trash-1280x853.jpg",
-      "date": "Wed, 16 Dec 2026 16:30:02 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Micro RGB TVs Aren’t Going Away—They’re Getting Even More Colorful",
-      "description": "Oh great, LG has another new TV technology you’ll never fully appreciate.",
-      "url": "https://gizmodo.com/lg-micro-rgb-tv-cyan-2000853357",
-      "image": "https://gizmodo.com/app/uploads/2026/12/LG-Quad-Color-Micro-RGB-1280x855.jpg",
-      "date": "Wed, 16 Dec 2026 16:20:24 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "AI Giants Are ‘Playing Russian Roulette’ With Our Lives, States Allege in Bid to Halt Development",
-      "description": "“These executives have the ability to act responsibly, yet they consistently choose not to,” the attorneys general of four U.S. states write in a complaint filed Wednesday.",
-      "url": "https://gizmodo.com/ai-giants-are-playing-russian-roulette-with-our-lives-states-allege-in-bid-to-halt-development-2000853331",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Altman-1280x854.jpeg",
-      "date": "Wed, 16 Dec 2026 16:05:41 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "The ‘Avengers: Doomsday’ End Credits Scene Won’t Be in Every Theater",
-      "description": "The Marvel Cinematic Universe loves an end credits scene but the latest will only be in InfinityVision screenings of 'Avengers: Doomsday.'",
-      "url": "https://gizmodo.com/the-avengers-doomsday-end-credits-scene-wont-be-in-every-theater-2000853260",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Avengers-Doomsday-Chris-Evans-1280x853.jpg",
-      "date": "Wed, 16 Dec 2026 16:00:20 +0000"
+      "source": "Lifehacker",
+      "title": "These Hisense QLED TVs Are up to 50% Off at Best Buy Right Now",
+      "description": "This is a great opportunity to gift these 2026 QLED TVs (for someone else or yourself).",
+      "url": "https://lifehacker.com/ad/tech/hisense-tvs-best-buy-deal-december-2026?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01MA0EM7SPTQV4EKVG8FEXK1QD/hero-image.png",
+      "date": "Wed, 16 Dec 2026 22:40:21 +0000"
     },
     {
       "category": "eng",
@@ -715,15 +543,6 @@
       "url": "https://lifehacker.com/tech/10-backup-hacks-every-mac-user-should-know?utm_medium=RSS",
       "image": "https://lifehacker.com/imagery/articles/01M9V6P1YM2AGMDT1XA90DXBVS/hero-image.jpg",
       "date": "Wed, 16 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "I Tried Claude's New AI Agent, and It's Surprisingly Useful (but Pricey)",
-      "description": "Anthropic's proactive AI assistant finds things to do without being asked, but all that enthusiasm comes at a cost.",
-      "url": "https://lifehacker.com/tech/i-tried-claude-duet-and-its-surprisingly-useful-but-pricey?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01M9WS5693GB2ADHGJR79FAXM8/hero-image.jpg",
-      "date": "Wed, 16 Dec 2026 16:30:00 +0000"
     }
   ],
   "starwars": [
