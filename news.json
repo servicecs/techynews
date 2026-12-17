@@ -1,278 +1,459 @@
 {
-  "updated": "2026-12-17T02:41:13.249284+00:00",
+  "updated": "2026-12-17T09:23:21.259646+00:00",
   "mkd": [
     {
       "category": "mkd",
-      "source": "Motika",
-      "title": "Мајка загубила 252.000 долари во софистицирана измама преку е-пошта што е речиси невозможно да се препознае",
-      "description": "Мајка од Голд Коуст во Австралија, која загубила 252.000 австралиски долари поради само една лажна електронска порака, предупредува дека граѓаните не смеат да се потпираат на никого освен на себе за да ги заштитат своите пари од сајбер-криминалците. Четириесет и шестгодишната Сара Робинсон и нејзиниот сопруг Лејн биле во постапка на купување семејна куќа кога ...",
-      "url": "https://motika.mk/majka-zagubila-252-000-dolari-vo-sofisticirana-izmama-preku-e-posta-sto-e-recisi-nevozmozno-da-se-prepoznae/",
-      "image": "https://motika.io/media/2026/12/16/img-1890e27d-cbf4-42aa-9630-3890be28cc05-1.jpg",
-      "date": "Wed, 16 Dec 2026 12:46:35 +0000"
+      "source": "SmartPortal",
+      "title": "Windows 11 и macOS сега можат да ги користат „клучевите за пристап“ зачувани во Bitwarden",
+      "description": "Bitwarden, еден од најдобрите и најпознати менаџери за лозинки со отворен код, сега може да се избере како место каде Windows 11 и macOS ги создаваат и ги чуваат клучевите за пристап, односно „passkeys“. Тоа значи дека прозорецот на самиот систем, кога некоја страница или апликација бара клуч, ќе ги понуди и оние од сефот […]",
+      "url": "https://smartportal.mk/novosti/veb-i-bezbednost/windows-11-i-macos-passkeys-bitwarden/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/HZmJKowXoAEt5tI-150x150.webp",
+      "date": "Wed, 16 Dec 2026 14:45:05 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "Како да ја изберете идеалната правосмукалка: Традиционален модел наспроти безжичен стик модел, моќност на вшмукување и паметно чистење со вештачка интелигенција",
+      "description": "Скопје, 23 декември 2026 година – Изборот на вистинската правосмукалка е клучен за одржување беспрекорно чист и здрав дом со минимален напор. Како што технологијата за нега на подот напредува, а безжичните модели денес ја достигнуваат, па дури и ја надминуваат моќта на традиционалните уреди, пронаоѓањето на идеалната правосмукалка се сведува на пет суштински фактори: […]",
+      "url": "https://smartportal.mk/novosti/uredi/kako-da-ja-izberete-idealnata-pravosmukalka/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/Bespoke-AI-Jet-Lite-in-a-living-room-Santorini-Beige-150x150.webp",
+      "date": "Wed, 16 Dec 2026 14:04:40 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "Следната верзија на Windows 11 нема да се инсталира на компјутери со стар „BIOS“",
+      "description": "Microsoft објави дека следната верзија на Windows 11 и на Windows Server нема да може да се инсталира на компјутери и виртуелни машини што стартуваат во стариот „BIOS“ режим, познат и како „CSM“. Делот од системот за стартување преку „BIOS“ ќе биде целосно отстранет, па според компанијата нема да има поддржан начин ова да се […]",
+      "url": "https://smartportal.mk/novosti/operativni-sistemi/sledna-verzija-windows-11-nema-da-se-instalira-na-pc-so-star-bios/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/08/daniel-romero-MBm5AtVdiVY-unsplash-f-150x150.webp",
+      "date": "Wed, 16 Dec 2026 10:09:06 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "Firefox сега директно ги пренесува податоците од Arc, прелистувачот кој наскоро престанува да работи",
+      "description": "До гаснењето на Arc остануваат уште недела дена, а Mozilla се реши отворено да се обиде да дојде до неговите корисници. Во Firefox 162, кој беше пуштен на 8 декември, е додаден вградено префрлување на податоците од Arc, а компанијата оваа недела за тоа објави и посебен водич. Според Mozilla, се пренесуваат историјата, лозинките и […]",
+      "url": "https://smartportal.mk/novosti/softver-prog/firefox-direktno-prenesuva-podatoci-arc/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/cJBXcJ7d-f-150x150.webp",
+      "date": "Tue, 15 Dec 2026 17:28:06 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "Apple ги пушти новите ажурирања за своите уреди со редизајнирана Health апликација и поспособна Siri AI",
+      "description": "Apple на 14 декември ги пушти iOS 27.3, iPadOS 27.3, macOS 27.3 и ажурирањата за Apple Watch, Vision Pro, Apple TV, HomePod и HomeView. Ажурирањата се бесплатни, а во објавата на Apple на прво место е Siri AI. За неа пишуваме во посебна статија, па повеќе можете да прочитате тука. Накратко, Siri AI сега може […]",
+      "url": "https://smartportal.mk/novosti/operativni-sistemi/apple-27-3-azuriranja/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/Apple-Siri-AI-hero-150x150.webp",
+      "date": "Tue, 15 Dec 2026 13:58:02 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "Siri AI сега наеднаш подредува до илјада имејл пораки и доби нови можности во апликациите",
+      "description": "Apple на 14 декември ги пушти ажурирањата 27.3 за iPhone, iPad, Mac и другите уреди, а голем дел од новитетите се однесуваат на Siri AI. Таа сега, според Apple, може да изврши групни дејства на најмногу илјада ставки наеднаш, меѓу другото. Тоа значи дека со едно барање може да ги премести сите имејл пораки за […]",
+      "url": "https://smartportal.mk/novosti/ai/siri-ai-novi-moznosti/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/11/siri-ai-apple-150x150.webp",
+      "date": "Tue, 15 Dec 2026 13:36:48 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "Google го претстави новиот Gemini агент што сам завршува задачи, засега во четири земји",
+      "description": "Google го претстави новиот Gemini агент, кој прашањата, плановите и задачите во позадина ги собира во еден постојан разговор. Агентот се наоѓа во новиот дел Agent во левото мени на апликацијата, а според Google се нуди бесплатно за корисниците што ги исполнуваат условите. Најголемата промена е што Gemini сега сам почнува да „разговара“. Секое утро […]",
+      "url": "https://smartportal.mk/novosti/ai/google-go-pretstavi-gemini-agent/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/04/Gemini_for_MacOS_01_Hero_16x9.width-1200.format-webp-150x150.webp",
+      "date": "Tue, 15 Dec 2026 13:07:39 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "Технолошки водич за новогодишните резолуции: Како да го извлечете максимумот од Galaxy Z Fold8 и Galaxy Watch Ultra2 за работа, баланс и врвна форма",
+      "description": "Секој јануари започнува со истите амбициозни планови: да бидеме попродуктивни на работа без да „прегориме“, да воспоставиме подобар баланс меѓу обврските и слободното време, да го подобриме сонот и конечно да влеземе во топ-форма. Проблемот ретко е во недостигот на волја. Најчесто ни недостасува систем кој тие цели ги претвора во мерливи, секојдневни навики. Кога […]",
+      "url": "https://smartportal.mk/novosti/smartfoni/tehnoloski-vodic-za-novogodisnite-rezolucii-galaxy-z-fold8/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/219-lifestyle-galaxy-watch-ultra2-watch9-hero-product-1-150x150.webp",
+      "date": "Tue, 15 Dec 2026 12:48:45 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "Claude сега може да прави „виџети“ на телефоните, но засега не за бесплатните корисници",
+      "description": "Anthropic овозможи во мобилната апликација Claude да се прават сопствени „виџети“ за почетниот екран на iPhone, iPad и Android уредите. Во разговор се опишува што треба да се гледа и како да изгледа, а Claude го прави „виџетот“, на пример белешки за следниот состанок или ретро семафор за резултатите од некој спортски настан. Функцијата засега […]",
+      "url": "https://smartportal.mk/novosti/softver-prog/claude-pravi-sopstveni-vidzeti/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/claude-widgets-1-150x150.webp",
+      "date": "Tue, 15 Dec 2026 10:16:40 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "Од вештачка интелигенција до цената на јаглеродот: Economist MeetUp ги отвора петте прашања за наредната година",
+      "description": "Скопје, 15 декември, 2026 – Вештачката интелигенција влегува во секоја компанија, плаќањата се селат на нови платформи, енергијата станува стратешки ресурс, а загадувањето добива цена. Секоја од овие промени сама по себе бара одлука. Во 2027 тие ќе се случуваат истовремено. Ова се петте прашања околу кои е изградена програмата на Economist MeetUp 2027, кој […]",
+      "url": "https://smartportal.mk/novosti/nastani/economist-meetup-2027/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/FI_2026_za_Press-01-150x150.webp",
+      "date": "Tue, 15 Dec 2026 10:00:43 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Морничава измама во Словенија: 8 години го криел мумифицираното тело на мајка си за да подига над 92.000 евра од нејзината пензија",
-      "description": "Окружниот суд во Љубљана го осуди 73-годишниот Антон Ковачиќ на три години и еден месец затвор затоа што цели осум години го криел телото на својата почината мајка за да може непречено да подига пари од нејзината банкарска сметка. Покрај затворската казна, тој ќе мора да врати нешто повеќе од 51.000 евра на Словенечкиот институт ...",
-      "url": "https://motika.mk/mornicava-izmama-vo-slovenija-8-godini-go-kriel-mumificiranoto-telo-na-majka-si-za-da-podiga-nad-92-000-evra-od-nejzinata-penzija/",
-      "image": "https://motika.io/media/2026/12/16/img-0270f66b-64c8-4d35-9482-69cf6699db12-1.webp",
-      "date": "Wed, 16 Dec 2026 12:45:07 +0000"
+      "title": "Роден во Албанија, но со македонско срце: Скулпторот Генци Кадриу две години го вајал делото „Македонија“ и порачува дека јазикот не познава граници",
+      "description": "Иако е роден во албанскиот град Фиер, Генци Кадриу никогаш не ги изгубил своите корени. Македонскиот јазик, кој го научил од своите родители, станал мостот преку кој ја открил, ја зачувал и ја потврдил својата македонска припадност. Содржина: Корените од селото Требиште во Голо Брдо Две години посветил на скулптуралната композиција „Македонија“ Уметнички израз на ...",
+      "url": "https://motika.mk/roden-vo-albanija-no-so-makedonsko-srce-skulptorot-genci-kadriu-dve-godini-go-vajal-deloto-makedonija-i-poracuva-deka-jazikot-ne-poznava-granici/",
+      "image": "https://motika.io/media/2026/12/17/img-6154abb1-97f2-4019-a09b-8d5ddb259493-1.jpg",
+      "date": "Thu, 17 Dec 2026 08:23:00 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Маж (62) започнал врска со 28-годишна девојка, а потоа ја запросил пред камери по само еден месец",
-      "description": "Шеесет и двегодишниот сопственик на ранч во Аризона, Џош Кармајкл, и 28-годишната Норвежанка Џулијан Каусланд го привлекоа вниманието на јавноста откако отворено проговорија за својата врска со разлика од 34 години – а во текот на самото снимање следуваше и неочекувано запросување пред камери. Џош претходно 33 години работел како актер во Лос Анџелес, се ...",
-      "url": "https://motika.mk/maz-62-zapocnal-vrska-so-28-godisna-devojka-a-potoa-ja-zaprosil-pred-kameri-po-samo-eden-mesec/",
-      "image": "https://motika.io/media/2026/12/16/img-872edd30-e80e-461f-a9d3-30fd503ad426-1.jpg",
-      "date": "Wed, 16 Dec 2026 12:44:03 +0000"
+      "title": "Само во Охрид, кога сакаш да се сликаш со елката, елката доаѓа кај тебе",
+      "description": "Охриѓани знаат и од шега да направат бизнис 🙂",
+      "url": "https://motika.mk/samo-vo-ohrid-koga-sakas-da-se-slikas-so-elkata-elkata-doaga-kaj-tebe/",
+      "image": "https://motika.mk/wp-content/uploads/2026/12/17/ae665119-df01-4211-a1ab-ced071873587.jpg",
+      "date": "Thu, 17 Dec 2026 08:02:50 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Вака мало италијанско село веќе 65 години го слави Божиќ на единствен начин: Сè започнало во 1961 година кога Марио му дал ветување на својот татко",
-      "description": "До 10 јануари 2027 година, сите посетители на италијанското село Манарола навечер ќе можат да уживаат во глетка што изгледа речиси филмски. Уште на почетокот на декември, на падината над селото се поставени околу 250 фигури кои формираат огромни божиќни јасли. Во оваа импресивна светлечка поставка е прикажан моментот на раѓањето на Исус Христос, како ...",
-      "url": "https://motika.mk/vaka-malo-italijansko-selo-veke-65-godini-go-slavi-bozik-na-edinstven-nacin-se-zapocnalo-vo-1961-godina-koga-mario-mu-dal-vetuvane-na-svojot-tatko/",
-      "image": "https://motika.io/media/2026/12/16/img-d6875182-2535-4c2d-ad2c-c5eb26adcb6b-1.jpg",
-      "date": "Wed, 16 Dec 2026 12:42:52 +0000"
+      "title": "Готово и неготинчани го украсија плоштадот",
+      "description": "Работата беше завршена експресно брзо, затоа што работниците мора да одат да се напијат по една ж’та даа.",
+      "url": "https://motika.mk/gotovo-i-negotincani-go-ukrasija-plostadot/",
+      "image": "https://motika.mk/wp-content/uploads/2026/12/17/57521e51-8013-49af-b12a-652e07227b60.jpg",
+      "date": "Thu, 17 Dec 2026 08:00:56 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "„Жив е, тоа е најважно“: Мачорот му го спасил животот во експлозиите во Барич, а потоа го чекал меѓу урнатините",
-      "description": "Додека разорните експлозии во Барич оставаа зад себе уништени домови, една неочекувана средба му донесе на Срѓан барем малку олеснување по сè што преживеа. Тој се вратил до семејната куќа, која се наоѓа на околу 800 метри од фабриката на наменската индустрија „Прва искра“, и таму затекнал глетка на која не се надевал – неговиот ...",
-      "url": "https://motika.mk/ziv-e-toa-e-najvazno-macorot-mu-go-spasil-zivotot-vo-eksploziite-vo-baric-a-potoa-go-cekal-megu-urnatinite/",
-      "image": "https://motika.io/media/2026/12/16/img-cfb9aeca-e70c-4dab-bc46-b871214856ce-1.jpg",
-      "date": "Wed, 16 Dec 2026 12:41:49 +0000"
+      "title": "Прилепски хумор на дело",
+      "description": "Не за џабе викаат „Во Прилеп мајмун не игра“.",
+      "url": "https://motika.mk/prilepski-humor-na-delo/",
+      "image": "https://motika.mk/wp-content/uploads/2026/12/17/9de485b6-6ac4-41f1-966a-47a4ec1399ed.jpg",
+      "date": "Thu, 17 Dec 2026 07:59:04 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Тинејџери кои претрпеа тешки изгореници во новогодишниот пожар во швајцарскиот ноќен клуб се вљубија додека закрепнуваа заедно во болница",
-      "description": "Двајца италијански тинејџери кои претрпеа тешки изгореници во новогодишниот пожар во швајцарското скијалиште Кран-Монтана открија дека се вљубиле еден во друг додека заедно се лекувале во болница. Седумнаесетгодишните Софија Донадио и Леонардо Бове со месеци биле згрижени на истото одделение за изгореници по смртоносниот пожар во ноќниот клуб „Le Constellation“, во кој загинаа 41 лице, ...",
-      "url": "https://motika.mk/tinejzeri-koi-pretrpea-teski-izgorenici-vo-novogodisniot-pozar-vo-svajcarskiot-noken-klub-se-vlubija-dodeka-zakrepnuvaa-zaedno-vo-bolnica/",
-      "image": "https://motika.io/media/2026/12/16/img-12a33c95-2bce-4b1d-898e-f7abbda9d140-1.jpg",
-      "date": "Wed, 16 Dec 2026 12:39:55 +0000"
+      "title": "Ретко слатка РЕБУС роденденска честитка од Искра до својата сестра Милка",
+      "description": "Одлична идеја, но сега Милка има еден голем проблем. Дали да ја јаде честитката или да си ја чува?",
+      "url": "https://motika.mk/retko-slatka-rebus-rodendenska-cestitka-od-iskra-do-svojata-sestra-milka/",
+      "image": "https://motika.mk/wp-content/uploads/2026/12/17/723f2dd6-91a0-468b-bf2b-96c4f5fbfa9e.jpg",
+      "date": "Thu, 17 Dec 2026 07:57:08 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "„Не можам да бидам во целибат“: Најзгодниот свештеник во регионот одлучи да ја соблече мантијата и сега бара работа и жена",
-      "description": "Младиот свештеник од Каштела во Хрватска стана вистинска интернет-сензација на ТикТок и Инстаграм, каде што со духовити видеа за верата, спортот и секојдневието привлече десетици илјади луѓе, а поради својот атрактивен изглед често добиваше и бројни комплименти од жени. Сепак, по три месеци целосна тишина на социјалните мрежи, Томислав откри дека неговото срце не е ...",
-      "url": "https://motika.mk/ne-mozam-da-bidam-vo-celibat-najzgodniot-svestenik-vo-regionot-odluci-da-ja-soblece-mantijata-i-sega-bara-rabota-i-zena/",
-      "image": "https://motika.io/media/2026/12/16/img-dfc9eaee-41f5-472e-a252-095361373f09-1.jpg",
-      "date": "Wed, 16 Dec 2026 12:37:42 +0000"
+      "title": "Работи ли лифтот? Зависи колку ти е мил животот :)",
+      "description": "Да не биде после не сме кажале…",
+      "url": "https://motika.mk/raboti-li-liftot-zavisi-kolku-ti-e-mil-zivotot/",
+      "image": "https://motika.mk/wp-content/uploads/2026/12/17/f8ef8016-9ed6-4f3e-aca3-86dcd4120a04.jpg",
+      "date": "Thu, 17 Dec 2026 07:53:27 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Како омразата на една жена кон „Сунѓерот Боб“ помогнала да се спаси животот на нејзиниот сопруг",
-      "description": "Никогаш не треба да се потцени колку добро ве познава вашиот брачен партнер. Во јуни, возач на „Убер“ во Бразил се нашол во смртоносна опасност откако бил киднапиран од група криминалци кои се преправале дека се обични патници. Напаѓачите го однеле 48-годишниот маж во шумовит предел во Сумаре, во сојузната држава Сао Паоло, каде што ...",
-      "url": "https://motika.mk/kako-omrazata-na-edna-zena-kon-sungerot-bob-pomognala-da-se-spasi-zivotot-na-nejziniot-soprug/",
-      "image": "https://motika.io/media/2026/12/16/img-22f608c8-8c58-499a-a059-125834f51e76-1.jpg",
-      "date": "Wed, 16 Dec 2026 12:35:40 +0000"
+      "title": "И после велат во Штип немало бесплатен паркинг",
+      "description": "Тоа е затоа што не знаеш како да се снајдеш. Ако си доволно храбар, цел Штип е паркинг.",
+      "url": "https://motika.mk/i-posle-velat-vo-stip-nemalo-besplaten-parking/",
+      "image": "https://motika.mk/wp-content/uploads/2026/12/17/0495474de26e4d26828022385696e267.jpg",
+      "date": "Thu, 17 Dec 2026 07:50:40 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Странски патници воодушевени од Македонија: Охрид и банкнотата од 1.000 денари се „Божиќната тајна на Европа“",
-      "description": "Охрид е вистинско зимско откритие за странските туристи. Познатата патувачка брачна двојка „The Budget Savvy Travelers“, која патува низ светот и споделува препораки за интересни дестинации, ја претставува Македонија како една од недоволно откриените туристички приказни во Европа и вистинска божиќна тајна на континентот. Во нивната објава посветена на земјата, тие нагласуваат дека Охрид нуди ...",
-      "url": "https://motika.mk/stranski-patnici-vooduseveni-od-makedonija-ohrid-i-banknotata-od-1-000-denari-se-boziknata-tajna-na-evropa/",
-      "image": "https://motika.io/media/2026/12/16/75094ea0-59ec-4539-966b-5624211b1884.jpg",
-      "date": "Wed, 16 Dec 2026 10:45:57 +0000"
+      "title": "Спиеш ли мирно Илон Маск? Македонија од кога има возила на автопилот ти уште во пелени си бил, само не сакаме да се фалиме",
+      "description": "Еве ги нашите возила со автопилот на дело, сѐ уште може да се видат на улиците.",
+      "url": "https://motika.mk/spies-li-mirno-ilon-mask-makedonija-od-koga-ima-vozila-na-avtopilot-ti-uste-vo-peleni-si-bil-samo-ne-sakame-da-se-falime/",
+      "image": "https://motika.mk/wp-content/uploads/2026/12/17/61194930421348a2899034a2273f0dd5.jpg",
+      "date": "Thu, 17 Dec 2026 07:48:23 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Урош од Нова Варош ја расплака Србија: Десетгодишно момче им го подари на децата од Барич сето она што го заштедило",
-      "description": "Србија и регионот плачеа заедно со десетгодишниот Урош Дулановиќ од Нова Варош, кој во телевизиско вклучување искрено и низ солзи изјави дека своите 1.920 динари, заработени од продажба на нараквици, ќе им ги подари на дечињата чии домови беа урнати во несреќата во Барич. Неговите зборови, изговорени без никаква задршка и со огромна детска емпатија, ...",
-      "url": "https://motika.mk/uros-od-nova-varos-ja-rasplaka-srbija-desetgodisno-momce-im-go-podari-na-decata-od-baric-seto-ona-sto-go-zastedilo/",
-      "image": "https://motika.io/media/2026/12/16/img-94888dd9-3cca-435e-b797-a70b8a52af96-1.jpg",
-      "date": "Wed, 16 Dec 2026 10:40:18 +0000"
+      "title": "Убав момент од прославата на шампионската титула на македонскиот фудбалски тим од Австралија",
+      "description": "Ма, ма, ма, Македонија. Честитки уште еднаш и догодина уште поголем успех момци!",
+      "url": "https://motika.mk/ubav-moment-od-proslavata-na-sampionskata-titula-na-makedonskiot-fudbalski-tim-od-avstralija/",
+      "image": "https://motika.mk/wp-content/uploads/2026/12/17/mamamamakedonija-1200x675.jpg",
+      "date": "Thu, 17 Dec 2026 07:46:00 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Златната маска од Корошишта конечно излегува пред јавноста по 2.500 години – што крие древниот војнички гроб?",
-      "description": "На 17 декември 2026 година, од 13:30 до 18 часот, во Археолошкиот музеј во Скопје за првпат пред јавноста ќе биде изложена златната погребна маска од архајската некропола Расница кај струшкото село Корошишта. Нејзиното претставување е дел од презентацијата на резултатите од археолошките истражувања во Македонија во 2026 година, која ќе започне во 11 часот. ...",
-      "url": "https://motika.mk/zlatnata-maska-od-korosista-konecno-izleguva-pred-javnosta-po-2-500-godini-sto-krie-drevniot-vojnicki-grob/",
-      "image": "https://motika.io/media/2026/12/16/img-e8487faf-44b4-4113-bff2-36a529e6f98b-1.webp",
-      "date": "Wed, 16 Dec 2026 10:35:47 +0000"
+      "title": "Вистината за свадбите кај нас и зошто сѐ повеќе млади решаваат да не прават свадба",
+      "description": "Заради ваквите комшии и пријатели 🙂",
+      "url": "https://motika.mk/vistinata-za-svadbite-kaj-nas-i-zosto-s%d1%90-poveke-mladi-resavaat-da-ne-pravat-svadba/",
+      "image": "https://motika.mk/wp-content/uploads/2026/12/17/72e3f98ee2c4415387211975ab838c80.jpg",
+      "date": "Thu, 17 Dec 2026 07:38:36 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Смешно стрипче за дискриминацијата",
-      "description": "Не судете за никого само според неговиот надворешен изглед.",
-      "url": "https://motika.mk/smesno-stripce-za-disriminacijata/",
-      "image": "https://motika.mk/wp-content/uploads/2026/12/16/4a1cc17c-68fb-455c-b3ed-6009084ae4d3.jpg",
-      "date": "Wed, 16 Dec 2026 10:18:50 +0000"
+      "title": "Зошто на старите им треба толку многу време за да се јават на телефон?",
+      "description": "Мистеријата конечно е откриена.",
+      "url": "https://motika.mk/zosto-na-starite-im-treba-tolku-mnogu-vreme-za-da-se-javat-na-telefon/",
+      "image": "https://motika.mk/wp-content/uploads/2026/12/17/bdd500ecc54946d381737af20aa5088d.jpg",
+      "date": "Thu, 17 Dec 2026 07:35:42 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Подрани денес душо (смешно стрипче)",
-      "description": "Кармата има чудни начини да ги доведе работите повторно во ред.",
-      "url": "https://motika.mk/podrani-denes-duso-smesno-stripce/",
-      "image": "https://motika.mk/wp-content/uploads/2026/12/16/96164d95-5c79-4012-b65a-4e4922b682e9.jpg",
-      "date": "Wed, 16 Dec 2026 10:15:28 +0000"
+      "title": "Ова е приказната за Перо, кој реши да прави куќна слава",
+      "description": "Прашањето кое се наметнува е колку Перовци има во Македонија?",
+      "url": "https://motika.mk/ova-e-prikaznata-za-pero-koj-resi-da-pravi-kukna-slava/",
+      "image": "https://motika.mk/wp-content/uploads/2026/12/17/pero-slava-1200x675.jpg",
+      "date": "Thu, 17 Dec 2026 07:33:28 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Полицаецот не забележа разлика (смешно стрипче)",
-      "description": "Базирано на вистинска приказна 🙂",
-      "url": "https://motika.mk/policaecot-ne-zabeleza-razlika-smesno-stripce/",
-      "image": "https://motika.mk/wp-content/uploads/2026/12/16/cd9902a6-e04d-45f6-a518-b86a710d6b29.jpg",
-      "date": "Wed, 16 Dec 2026 10:10:25 +0000"
+      "title": "Само уште еден обичен ден во Грција… Некој почнал со узото од сабајле или?",
+      "description": "Го збуни камиончето што сврте полукружно, а тој залетан и со полна приколка.",
+      "url": "https://motika.mk/samo-uste-eden-obicen-den-vo-grcija-nekoj-pocnal-so-uzoto-od-sabajle-ili/",
+      "image": "https://motika.mk/wp-content/uploads/2026/12/17/grcija-atina.jpeg",
+      "date": "Thu, 17 Dec 2026 07:26:37 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Конечно им текна на Фереро да направат и Балканско празнично Киндер јајце",
-      "description": "Да може и ние да се зарадуваме кога ќе ни се падне нешто вредно, а не само кинеска пластика.",
-      "url": "https://motika.mk/konecno-im-tekna-na-ferero-da-napravat-i-balkansko-praznicno-kinder-jajce/",
-      "image": "https://motika.mk/wp-content/uploads/2026/12/16/1ae7da98-c4f0-42d2-a14f-a54902fb4f36.jpg",
-      "date": "Wed, 16 Dec 2026 09:47:08 +0000"
+      "title": "Дедото за само 15 секунди направи психолошки профил на Македонецот и ни ја плесна вистината во лице",
+      "description": "Такви сме ние, су го чиуваме кубурот во појасот, за црни денови.",
+      "url": "https://motika.mk/dedoto-za-samo-15-sekundi-napravi-psiholoski-profil-na-makedonecot-i-ni-ja-plesna-vistinata-vo-lice/",
+      "image": "https://motika.mk/wp-content/uploads/2026/12/17/b291e8501df747a7b4cfa2be8d80e4d4.jpg",
+      "date": "Thu, 17 Dec 2026 07:09:14 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Исповед на еден коцкар: „Како еден психијатар ми ја откри тајната вистина за коцкарите“",
-      "description": "Вистина е ова што го кажува. Затоа толку малку луѓе успеваат да го решат проблемот со зависноста од коцкање.",
-      "url": "https://motika.mk/ispoved-na-eden-kockar-kako-eden-psihijatar-mi-ja-otkri-tajnata-vistina-za-kockarite/",
-      "image": "https://motika.mk/wp-content/uploads/2026/12/16/kockar.jpg",
-      "date": "Wed, 16 Dec 2026 09:42:17 +0000"
+      "title": "Како растеше бројот на имигранти во Швајцарија од 1990 – 2026 и на кое место се Македонците",
+      "description": "Конечно на некоја табела и ние да сме во горниот дел и само напредуваме.",
+      "url": "https://motika.mk/kako-rastese-brojot-na-imigranti-vo-svajcarija-od-1990-2026-i-na-koe-mesto-se-makedoncite/",
+      "image": "https://motika.mk/wp-content/uploads/2026/12/17/ffddae8cc7bb480f9bd4ac7157ebd59a.jpg",
+      "date": "Thu, 17 Dec 2026 07:05:18 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Поранешен криминалец тврди дека умрел и завршил во пеколот: „Косата на главата ми се крена кога слушнав што ми викаат пријателите од пламенот“",
-      "description": "„Ме возеа во болница со возило на итна помош. Се сеќавам како болничарот се наведна над мене и рече: „Во навистина лоша состојба сте, морате да го повикате Бога“. Знаете ли што направив потоа? Ги собрав последните остатоци од силата и едноставно го проколнав тој лекар. Да имав можност, ќе го удрев. Го проколнав и ...",
-      "url": "https://motika.mk/poranesen-kriminalec-tvrdi-deka-umrel-i-zavrsil-vo-pekolot-kosata-na-glavata-mi-se-krena-koga-slusnav-sto-mi-vikaat-prijatelite-od-plamenot/",
-      "image": "https://motika.io/media/2026/12/16/img-a357e740-a61c-40dd-87af-76b7d497ee4b-1.jpg",
-      "date": "Wed, 16 Dec 2026 09:37:07 +0000"
+      "title": "Репортерката на Пинк е спремна и да исплеска аутистично дете ако ѝ влезе во кадар",
+      "description": "Наместо прво со збор, да процени ситуација, да одреагира како цивилизиран човек, таа дирекно го турна на страна детето и ѝ се развика на мајката.",
+      "url": "https://motika.mk/reporterkata-na-pink-e-spremna-i-da-ispleska-autisticno-dete-ako-i-vleze-vo-kadar/",
+      "image": "https://motika.mk/wp-content/uploads/2026/12/17/4da312eb11f24d608faac7b193b10c97.jpg",
+      "date": "Thu, 17 Dec 2026 06:59:15 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Брајан Меј од „Квин“ претвори 635 декари приватно земјиште во резерват со 100.000 дрвја и засолниште за животни",
-      "description": "Брајан Меј е најпознат како легендарниот гитарист на групата „Квин“, но заштитата на природата зазема подеднакво важно место во неговиот живот. Меј, кој има и докторат по астрофизика и соработувал со НАСА, бескрајно ја сака планетата и нејзиниот див свет, а во 2023 година беше прогласен за витез и денес ја носи титулата Сер Брајан ...",
-      "url": "https://motika.mk/brajan-mej-od-kvin-pretvori-635-dekari-privatno-zemjiste-vo-rezervat-so-100-000-drvja-i-zasolniste-za-zivotni/",
-      "image": "https://motika.io/media/2026/12/16/img-f455056d-9eb6-4e72-96be-363c03ee1199-1.jpg",
-      "date": "Wed, 16 Dec 2026 09:34:59 +0000"
+      "title": "Видео од српскиот измамник кој лажел дека е од Барич за луѓето да му донираат пари, за тој потоа да ги искоцка",
+      "description": "Овој треба да добие оскар за глумењето и доживотен затвор за сценариото. Дури и се расплака, навистина да ти падне жал.",
+      "url": "https://motika.mk/video-od-srpskiot-izmamnik-koj-lazel-deka-e-od-baric-za-lugeto-da-mu-doniraat-pari-za-toj-potoa-da-gi-iskocka/",
+      "image": "https://motika.mk/wp-content/uploads/2026/12/17/izmamnik-1200x675.jpg",
+      "date": "Thu, 17 Dec 2026 06:52:42 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Жена била клинички мртва 45 минути на операциона маса: „Кога ме турнаа назад во телото, не сакав да се вратам“",
-      "description": "Приказната на Пем Рејнолдс Лауери со децении предизвикува жестоки расправи меѓу лекарите, психолозите и истражувачите на феномените блиску до смртта. За време на крајно ризична операција на мозокот, таа била клинички мртва цели 45 минути на операционата маса, а она што подоцна го опишала ги оставило без зборови дури и хирурзите. Пред интервенцијата, Пем имала ...",
-      "url": "https://motika.mk/zena-bila-klinicki-mrtva-45-minuti-na-operaciona-masa-koga-me-turnaa-nazad-vo-teloto-ne-sakav-da-se-vratam/",
-      "image": "https://motika.io/media/2026/12/16/img-6b7c3052-edfb-48b2-9bfb-5c2307d004f6-1.jpg",
-      "date": "Wed, 16 Dec 2026 09:30:40 +0000"
+      "title": "Како за само девет години од Бугарија „исчезнале“ речиси 180.000 Македонци без војна и без иселување",
+      "description": "Во историјата на балканската демографија ретко се среќава пример каде една цела популација речиси целосно исчезнува од официјалните статистики за помалку од една деценија – и тоа без војна, природна катастрофа или масовно иселување. Токму тоа се случило во Бугарија помеѓу двата пописа на населението во 1956 и 1965 година. Овие официјални државни бројки, поткрепени ...",
+      "url": "https://motika.mk/kako-za-samo-devet-godini-od-bugarija-isceznale-recisi-180-000-makedonci-bez-vojna-i-bez-iseluvane/",
+      "image": "https://motika.io/serve_video/a0ab827d-26a1-41a2-80da-4a353765a003/",
+      "date": "Thu, 17 Dec 2026 06:44:06 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Гест што ја воодушеви Италија: Изнајмил авион за студентите и работниците да го поминат Божиќ со семејствата",
-      "description": "Сицилијански политичар изнајми авион „Ербас А320“ за бесплатно да ги превезе дома за Божиќ студентите и работниците кои живеат на северот на Италија, откако цените на авионските билети нагло скокнаа и патувањето стана недостижно за многумина. Последниве години цените на божиќните авионски билети од северна Италија кон Сицилија драстично се зголемија, поради што враќањето дома ...",
-      "url": "https://motika.mk/gest-sto-ja-voodusevi-italija-iznajmil-avion-za-studentite-i-rabotnicite-da-go-pominat-bozik-so-semejstvata/",
-      "image": "https://motika.io/media/2026/12/16/img-60f2a5a5-542f-4f6f-8df9-3c534c8d2c0b-1.jpg",
-      "date": "Wed, 16 Dec 2026 09:27:28 +0000"
+      "title": "Нов тренд на македонските свадби: Да ти дојде Дедо Мраз лично",
+      "description": "Македонец не е Македонец ако не најде начин како да биде во центарот на вниманието. Позитив на денот!",
+      "url": "https://motika.mk/nov-trend-na-makedonskite-svadbi-da-ti-dojde-dedo-mraz-licno/",
+      "image": "https://motika.mk/wp-content/uploads/2026/12/17/f01a1df3e0364b6a8211eff62218c128.jpg",
+      "date": "Thu, 17 Dec 2026 06:27:33 +0000"
     },
     {
       "category": "mkd",
-      "source": "Ohrid1",
-      "title": "Охрид со богата Новогодишна програма за дочекот на 2027 година",
-      "description": "Охрид ќе ја пречека Новата 2027 година со богата музичка програма на Градскиот плоштад, во која ќе настапат повеќе познати македонски музички имиња. Новогодишната програма започнува на 31-ви декември, со настапи на DJ Jana Slayy, Татјана Стефановска, Миле Кузмановски, 2 Бона, Елена Ристеска и DJ Yuxel. Забавата продолжува и на 1-ви јануари 2027 година, кога […]",
-      "url": "https://ohrid1.com/archives/129865",
-      "image": "https://ohrid1.com/wp-content/uploads/2026/12/programa-.jpg",
-      "date": "Wed, 16 Dec 2026 22:50:44 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Ohrid1",
-      "title": "Времен режим на сообраќај на дел од ул. „Даме Груев“",
-      "description": "Поради градежни активности од утре, 17.12. 2026 г. ќе биде воведен времен режим на сообраќај на дел од улица „Даме Груев“ во период од 8 до 16 часот. Времениот сообраќај ќе се применува до завршување на градежниот зафат. Реконструирана ќе биде дел од ул. „Даме Груев“ од кружната крстосница на ул. „Јане Сандански“ со ул. […]",
-      "url": "https://ohrid1.com/archives/129863",
-      "image": "https://ohrid1.com/wp-content/uploads/2022/03/rabota-na-pat.jpg",
-      "date": "Wed, 16 Dec 2026 22:47:06 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Ohrid1",
-      "title": "Николоски: Стратешката соработка на Македонија со САД е важна како од економски аспект така и во рамките на НАТО партнерството",
-      "description": "Денеска заедно со Министерот за одбрана Владо Мисајловски, Началникот на Генералштабот Лафчиски и Државниот секретар од министерството за финансии Андријана Матлиоска остваривме средба со Даниел Џ. Лотон, заменик-помошник државен секретар во Бирото за европски и евроазиски прашања на САД, и Никол Варнс, в.д. амбасадор на САД во Македонија, објави на социјалните мрежи, заменик претседателот на […]",
-      "url": "https://ohrid1.com/archives/129860",
-      "image": "https://republika.mk/wp-content/uploads/2026/12/nikoloski2-1024x714.jpg",
-      "date": "Wed, 16 Dec 2026 18:53:17 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Ohrid1",
-      "title": "Нова медицинска опрема во ЈЗУ здравствен дом Вевчани",
-      "description": "ЈЗУ Здравствен дом Вевчани набави нов современ ултразвучен апарат со современи сонди за потребите на службата за кардиологија и интерно. Современиот апарат нуди одлични можности за дијагностика преку ехокардиографија,доплер на периферна циркулацијата,доплер на каротиди,современа медицинска опрема и поквалитетна здравствена услуга за пациентите. Ехо апаратот е во вредност од 6.192.640,00 денари и е дел од вкупната […]",
-      "url": "https://ohrid1.com/archives/129856",
-      "image": "https://ohrid1.com/wp-content/uploads/2026/12/oprema.jpg",
-      "date": "Wed, 16 Dec 2026 14:23:47 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Ohrid1",
-      "title": "Претрес во Охрид, пронајдена дрога, лишено од слобода едно лице",
-      "description": "На 15.12.2026 во 13:05 часот во Охрид, полициски службеници од криминалистичката полиција при СВР Охрид го лишија од слобода лице на (30) од Охрид. При претрес во неговиот дом, извршен со судска наредба, како и на терен во атарот на охридските села Велестово и Шипокно, полициските службеници пронајдоа и одзедоа марихуана и предмети со остатоци […]",
-      "url": "https://ohrid1.com/archives/129854",
-      "image": "https://ohrid1.com/wp-content/uploads/2026/02/droga.jpg",
-      "date": "Wed, 16 Dec 2026 11:17:12 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Ohrid1",
-      "title": "Голем успех на ПК„Струга“ на Меѓународниот пливачки митинг „Santa Claus 2026“ Куманово",
-      "description": "На 13.12.2026 година, Пливачкиот клуб „СТРУГА“ учествуваше на меѓународниот пливачки митинг „International Swim Meeting Santa Claus 2026“ во Куманово, каде нашите пливачи остварија одлични резултати и освоија вкупно: 10 ЗЛАТНИ МЕДАЛИ 10 СРЕБРЕНИ МЕДАЛИ 5 БРОНЗЕНИ МЕДАЛИ ВКУПНО 25 МЕДАЛИ! ПРВИ МЕСТА – ЗЛАТНИ МЕДАЛИ – Антонија Чакар – 50 м градно и 100 м […]",
-      "url": "https://ohrid1.com/archives/129850",
-      "image": "https://ohrid1.com/wp-content/uploads/2026/12/plivaci.jpg",
-      "date": "Wed, 16 Dec 2026 07:24:43 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Ohrid1",
-      "title": "Денес се празнува Светиот пророк Софониј",
-      "description": "Родум од гората Саварат, од племето Симеоново. Живееше и пророкуваше во 7 век пред Христа, за време на благочестивиот цар Јосија. Современик на Пророкот Јеремија. Имајќи голема смерност и чист ум воздигнат кон Бога, се удостои со проѕирање во иднината. Го прорече денот на гневот Божји; казната над Газа, Аскалон, Азот, Акарон, Ниневејија, Ерусалим, […]",
-      "url": "https://ohrid1.com/archives/129848",
-      "image": "https://ohrid1.com/wp-content/uploads/2025/12/sv-sofonij.png",
-      "date": "Wed, 16 Dec 2026 07:16:20 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Ohrid1",
-      "title": "Работилница за трансфер на знаења и добри практики во рамки на проектот „Recircle med“",
-      "description": "Во организација на Општина Охрид денеска се одржа работилница за трансфер на знаења и добри практики (Transferring Workshop), во рамки на проектот RECIRCLE MED – „Поддршка на имплементацијата на синиот и циркуларниот туризам во Медитеранот“. Целта на работилницата е унапредување на знаењата и капацитетите на локалните засегнати страни за примена на принципите на сината и […]",
-      "url": "https://ohrid1.com/archives/129844",
-      "image": "https://ohrid1.com/wp-content/uploads/2026/12/rabotilnica-.jpg",
-      "date": "Tue, 15 Dec 2026 20:45:37 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Ohrid1",
-      "title": "ЗЛАТЕН МЕДАЛ И три бронзени медали за М.Т.Т.Ф.”12 КИНГ ОФ ТАЕКВОН-ДО” во Солун, Грција",
-      "description": "Македонската Традиционална Таеквон-до Федерација ( ИТФ ), под водство на претседателот Марјанчо Лазаревски и националниот селектор Саша Поповски на М.Т.Т.Ф.,викендов од11-14.12 2026 учествуваше на Европски Таеквон-до ИТФ куп “12 КИНГ ОФ ТАЕКВОН-ДО” во Солун, Грција, кој е еден од најјаките натпревари во светов, каде учествуваа над 1300 натпреварувачи од 22 земји ширум светот. М.Т.Т.Ф. ја […]",
-      "url": "https://ohrid1.com/archives/129838",
-      "image": "https://ohrid1.com/wp-content/uploads/2026/12/king3.jpg",
-      "date": "Tue, 15 Dec 2026 15:59:39 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Ohrid1",
-      "title": "Денес се празнува Светиот пророк Авакум",
-      "description": "Син Асафатов, од племето Симеоново. Пророкуваше 600 години пред Христа, за време на царот Манасија. Му прорече опустошување на Ерусалим. Кога вавилонскиот цар Навуходоносор го нападна Ерусалим, Авакум се засолни во Исмаилската земја, од каде што потоа повторно се врати и живееше како земјоделец. Еден ден им носеше ручек на работниците на нива, кога […]",
-      "url": "https://ohrid1.com/archives/129835",
-      "image": "https://ohrid1.com/wp-content/uploads/2024/12/sv-avakum.png",
-      "date": "Tue, 15 Dec 2026 07:20:13 +0000"
+      "source": "Motika",
+      "title": "Дедото во 20 секунди објасни зошто од ова држава на бива",
+      "description": "Зборува за Србија, но муабетот важи и за Македонија 100%.",
+      "url": "https://motika.mk/dedoto-vo-20-sekundi-objasni-zosto-od-ova-drzava-na-biva/",
+      "image": "https://motika.mk/wp-content/uploads/2026/12/17/nemadanebide-1200x675.jpg",
+      "date": "Thu, 17 Dec 2026 06:18:16 +0000"
     }
   ],
-  "de": [],
+  "de": [
+    {
+      "category": "de",
+      "source": "Tarnkappe",
+      "title": "Anna’s Archive: Populärste Schattenbibliothek gibt nach vier Jahren auf",
+      "description": "Anna's Archive offline: Die Betreiber der Schattenbibliothek haben den Zugriff auf ihre Server, Daten und Spendengelder verloren. Der Artikel Anna’s Archive: Populärste Schattenbibliothek gibt nach vier Jahren auf erschien zuerst auf TARNKAPPE.INFO",
+      "url": "https://tarnkappe.info/artikel/e-books/annas-archive-populaerste-schattenbibliothek-gibt-nach-vier-jahren-auf-337189.html",
+      "image": "https://cdn.tarnkappe.info/wp-content/uploads/das_Licht_am_Ende_des_Tunnels.jpg",
+      "date": "Thu, 17 Dec 2026 08:16:17 +0000"
+    },
+    {
+      "category": "de",
+      "source": "Tarnkappe",
+      "title": "Microsoft-365-Phishing: Hacker kapern Konten trotz MFA in 18 Sekunden",
+      "description": "Microsoft-365-Phishing mit Hostile Harbor: Hacker übernehmen Konten trotz MFA in 18 Sekunden. Auch ein Passwortwechsel reicht nicht aus. Der Artikel Microsoft-365-Phishing: Hacker kapern Konten trotz MFA in 18 Sekunden erschien zuerst auf TARNKAPPE.INFO",
+      "url": "https://tarnkappe.info/artikel/it-sicherheit/malware/microsoft-365-phishing-hostile-harbor-337172.html",
+      "image": "https://cdn.tarnkappe.info/wpimg/microsoft-365-phishing-hostile-harbor",
+      "date": "Wed, 16 Dec 2026 15:21:04 +0000"
+    },
+    {
+      "category": "de",
+      "source": "Tarnkappe",
+      "title": "GTA 6 für PC: Fake-Downloads stehlen Passwörter und kapern PCs",
+      "description": "GTA 6 für PC: Fake-Downloads stehlen Passwörter, Krypto-Wallets und Gaming-Zugänge. Huntress warnt vor neuen Angriffen. Der Artikel GTA 6 für PC: Fake-Downloads stehlen Passwörter und kapern PCs erschien zuerst auf TARNKAPPE.INFO",
+      "url": "https://tarnkappe.info/artikel/gaming/gta-6-fuer-pc-fake-downloads-malware-passwortdiebstahl-337129.html",
+      "image": "https://cdn.tarnkappe.info/wpimg/gta-6-fuer-pc-fake-downloads-malware-passwortdiebstahl",
+      "date": "Tue, 15 Dec 2026 16:00:09 +0000"
+    },
+    {
+      "category": "de",
+      "source": "Tarnkappe",
+      "title": "HDCP-Schlüssel geleakt: KI hebelt 4K-Kopierschutz aus",
+      "description": "HDCP-Schlüssel geleakt: Ein KI-Agent findet zwölf geheime Schlüssel in Monitor-Firmwares. 303 Modelle betroffen, Netflix in 4K entschlüsselt Der Artikel HDCP-Schlüssel geleakt: KI hebelt 4K-Kopierschutz aus erschien zuerst auf TARNKAPPE.INFO",
+      "url": "https://tarnkappe.info/artikel/it-sicherheit/hdcp-schluessel-geleakt-4k-kopierschutz-337108.html",
+      "image": "https://cdn.tarnkappe.info/wpimg/hdcp-schluessel-geleakt-4k-kopierschutz",
+      "date": "Mon, 14 Dec 2026 13:45:53 +0000"
+    },
+    {
+      "category": "de",
+      "source": "Tarnkappe",
+      "title": "Werbung: Duckier – der Multihoster mit Download-Garantie",
+      "description": "Duckier bietet garantierte Downloads dank direkter Sharehoster-Kooperationen. Multihoster, VPN und Torrents: alles in einem Browser. Der Artikel Werbung: Duckier – der Multihoster mit Download-Garantie erschien zuerst auf TARNKAPPE.INFO",
+      "url": "https://tarnkappe.info/werbung/werbung-duckier-der-multihoster-mit-download-garantie-337084.html",
+      "image": "https://cdn.tarnkappe.info/wp-content/uploads/Duckier_-Multihoster.png",
+      "date": "Mon, 14 Dec 2026 13:34:08 +0000"
+    },
+    {
+      "category": "de",
+      "source": "Tarnkappe",
+      "title": "PS1 spielen: Der PSP-Emulator PPSSPP 2.0 macht es möglich",
+      "description": "PS1 spielen mit dem PPSSPP 2.0: Der kostenlose PSP-Emulator unterstützt Sonys Original-Firmware. Doch es gibt noch ein paar Einschränkungen. Der Artikel PS1 spielen: Der PSP-Emulator PPSSPP 2.0 macht es möglich erschien zuerst auf TARNKAPPE.INFO",
+      "url": "https://tarnkappe.info/artikel/gaming/ps1-spielen-psp-emulator-ppsspp-2-0-337086.html",
+      "image": "https://cdn.tarnkappe.info/wp-content/uploads/ps1-spielen-mit-dem-ppsspp.png",
+      "date": "Mon, 14 Dec 2026 08:38:18 +0000"
+    },
+    {
+      "category": "de",
+      "source": "Tarnkappe",
+      "title": "Switch-2-Spiele: Hack macht alte Switch fit für neue Games",
+      "description": "Switch-2-Spiele auf der alten Nintendo Switch? Ounce2NX macht es möglich. Drei Titel laufen bereits rund mit ca. 30 FPS. Der Artikel Switch-2-Spiele: Hack macht alte Switch fit für neue Games erschien zuerst auf TARNKAPPE.INFO",
+      "url": "https://tarnkappe.info/artikel/gaming/switch-2-spiele-alte-switch-ounce2nx-337074.html",
+      "image": "https://cdn.tarnkappe.info/wpimg/switch-2-spiele-alte-switch-ounce2nx",
+      "date": "Sun, 13 Dec 2026 16:26:44 +0000"
+    },
+    {
+      "category": "de",
+      "source": "Tarnkappe",
+      "title": "Natsue: Denuvo hat einen neuen Herausforderer",
+      "description": "Natsue fordert Denuvo heraus: Ein völlig unbekannter Cracker hat den Kopierschutz von Persona 4 Golden erfolgreich geknackt. Der Artikel Natsue: Denuvo hat einen neuen Herausforderer erschien zuerst auf TARNKAPPE.INFO",
+      "url": "https://tarnkappe.info/artikel/denuvo/natsue-denuvo-hat-einen-neuen-herausforderer-337062.html",
+      "image": "https://cdn.tarnkappe.info/wp-content/uploads/Persona_4_Gold_cracked_by_Natsue.png",
+      "date": "Sun, 13 Dec 2026 08:24:13 +0000"
+    },
+    {
+      "category": "de",
+      "source": "Tarnkappe",
+      "title": "Internetfreiheit in Gefahr: Proton warnt EU, Cloudflare kappt 1.1.1.1",
+      "description": "Internetfreiheit in Gefahr: Proton warnt vor EU-Plänen gegen VPNs. Cloudflare zieht 1.1.1.1 wegen Piraterie-Sperren aus Belgien zurück. Der Artikel Internetfreiheit in Gefahr: Proton warnt EU, Cloudflare kappt 1.1.1.1 erschien zuerst auf TARNKAPPE.INFO",
+      "url": "https://tarnkappe.info/artikel/rechtssachen/internetfreiheit-proton-cloudflare-dns-sperren-belgien-337046.html",
+      "image": "https://cdn.tarnkappe.info/wpimg/internetfreiheit-proton-cloudflare-dns-sperren-belgien",
+      "date": "Sat, 12 Dec 2026 16:51:35 +0000"
+    },
+    {
+      "category": "de",
+      "source": "Tarnkappe",
+      "title": "GEEKOM Air12 2026 im Test: Was leistet dieser kompakte Mini-PC?",
+      "description": "Der GEEKOM Air12 2026 im Praxistest: Wie schlägt sich der Mini-PC bei Office, 4K-Streaming, Retro-Gaming und unter Linux? Der Artikel GEEKOM Air12 2026 im Test: Was leistet dieser kompakte Mini-PC? erschien zuerst auf TARNKAPPE.INFO",
+      "url": "https://tarnkappe.info/test/geekom-air12-2026-im-test-was-leistet-dieser-kompakte-mini-pc-337027.html",
+      "image": "https://cdn.tarnkappe.info/wp-content/uploads/GEEKOM_Air12_2026_Test.jpg",
+      "date": "Sat, 12 Dec 2026 11:26:49 +0000"
+    },
+    {
+      "category": "de",
+      "source": "Tarnkappe",
+      "title": "Apple zieht die Daumenschrauben an: App-Sperren für säumige Zahler",
+      "description": "Apple ermöglicht Kreditgebern, iPhone-Apps bei Zahlungsverzug aus der Ferne zu sperren. Wäre das auch in Deutschland rechtlich denkbar? Der Artikel Apple zieht die Daumenschrauben an: App-Sperren für säumige Zahler erschien zuerst auf TARNKAPPE.INFO",
+      "url": "https://tarnkappe.info/artikel/smartphones/iphone-fernsperre-336937.html",
+      "image": "https://cdn.tarnkappe.info/wp-content/uploads/apple-hardware-auf-pump-scaled.jpeg",
+      "date": "Fri, 11 Dec 2026 15:11:31 +0000"
+    },
+    {
+      "category": "de",
+      "source": "Tarnkappe",
+      "title": "Falsches Sicherheitsgefühl: 20 Apps zum Aufspüren versteckter Kameras versagten",
+      "description": "Die EFF testete 20 Apps (Android und iOS), um versteckte Kameras aufzuspüren. Viele sind kostenpflichtig, keine funktionierte zuverlässig. Der Artikel Falsches Sicherheitsgefühl: 20 Apps zum Aufspüren versteckter Kameras versagten erschien zuerst auf TARNKAPPE.INFO",
+      "url": "https://tarnkappe.info/artikel/it-sicherheit/datenschutz/falsches-sicherheitsgefuehl-20-apps-zum-aufspueren-versteckter-kameras-versagten-336926.html",
+      "image": "https://cdn.tarnkappe.info/wp-content/uploads/blick-durch-das-guckloch.jpg",
+      "date": "Fri, 11 Dec 2026 11:58:23 +0000"
+    },
+    {
+      "category": "de",
+      "source": "Tarnkappe",
+      "title": "NordVPN muss Piraterie blockieren: Gericht ordnet Netzsperren an",
+      "description": "NordVPN muss in Italien illegale Fußball-Streams blockieren. Ein Gericht verpflichtet den VPN-Anbieter zu Netzsperren. Der Artikel NordVPN muss Piraterie blockieren: Gericht ordnet Netzsperren an erschien zuerst auf TARNKAPPE.INFO",
+      "url": "https://tarnkappe.info/artikel/rechtssachen/nordvpn-piraterie-netzsperren-italien-336917.html",
+      "image": "https://cdn.tarnkappe.info/wpimg/nordvpn-piraterie-netzsperren-italien",
+      "date": "Thu, 10 Dec 2026 14:18:25 +0000"
+    },
+    {
+      "category": "de",
+      "source": "Tarnkappe",
+      "title": "Alte Fotos restaurieren, Bilder hochskalieren: Aiarty Weihnachtsaktion mit 52 % Rabatt + 2 Geschenken (Anzeige)",
+      "description": "Mit Aiarty Image Enhancer alte Fotos restaurieren, Bilder hochskalieren und schärfen. Unsere Weihnachtsaktion mit 52 % Rabatt. Der Artikel Alte Fotos restaurieren, Bilder hochskalieren: Aiarty Weihnachtsaktion mit 52 % Rabatt + 2 Geschenken (Anzeige) erschien zuerst auf TARNKAPPE.INFO",
+      "url": "https://tarnkappe.info/werbung/alte-fotos-restaurieren-bilder-hochskalieren-aiarty-weihnachtsaktion-mit-52-rabatt-2-geschenken-anzeige-336899.html",
+      "image": "https://cdn.tarnkappe.info/wp-content/uploads/Aiarty-Beitragsbild-2.jpg",
+      "date": "Thu, 10 Dec 2026 11:21:21 +0000"
+    },
+    {
+      "category": "de",
+      "source": "Tarnkappe",
+      "title": "MSFS 2024: Raubkopien gefährden Xbox-Account",
+      "description": "MSFS 2024: Nutzer illegaler Flugzeug-Add-ons berichten von Xbox-Sperren. Droht Piraten der Verlust ihres Microsoft-Kontos? Der Artikel MSFS 2024: Raubkopien gefährden Xbox-Account erschien zuerst auf TARNKAPPE.INFO",
+      "url": "https://tarnkappe.info/artikel/gaming/msfs-2024-raubkopien-xbox-account-sperren-336887.html",
+      "image": "https://cdn.tarnkappe.info/wpimg/msfs-2024-raubkopien-xbox-account-sperren",
+      "date": "Wed, 09 Dec 2026 15:27:16 +0000"
+    },
+    {
+      "category": "de",
+      "source": "Tarnkappe",
+      "title": "Anti-Piracy-Branche im Umbruch: Warum der Kampf gegen Warez kein Ende nehmen darf",
+      "description": "Geschlossene Bereiche des Internets geraten zunehmend in den Fokus der Anti-Piracy-Maßnahmen. Sollen sie eigentlich jemals aufhören? Der Artikel Anti-Piracy-Branche im Umbruch: Warum der Kampf gegen Warez kein Ende nehmen darf erschien zuerst auf TARNKAPPE.INFO",
+      "url": "https://tarnkappe.info/artikel/szene/warez/anti-piracy-branche-im-umbruch-warum-der-kampf-gegen-warez-kein-ende-nehmen-darf-336868.html",
+      "image": "https://cdn.tarnkappe.info/wp-content/uploads/everytime-you-torrent-god-kills-a-cinema.jpg",
+      "date": "Wed, 09 Dec 2026 11:57:54 +0000"
+    },
+    {
+      "category": "de",
+      "source": "Tarnkappe",
+      "title": "CashtoCode offline: Keine diskreten Einkäufe mehr möglich",
+      "description": "CashtoCode ist offline. Egal wo, damit kann man nichts mehr kaufen. Es war ein Dienst für anonyme Online-Zahlungen mit Bargeld. Der Artikel CashtoCode offline: Keine diskreten Einkäufe mehr möglich erschien zuerst auf TARNKAPPE.INFO",
+      "url": "https://tarnkappe.info/artikel/szene/warez/sharehoster/cashtocode-offline-keine-diskreten-einkaeufe-mehr-moeglich-336855.html",
+      "image": "https://cdn.tarnkappe.info/wp-content/uploads/CashtoCode_offline_-Kasse_zwischen_Monero_und_cashlib.png",
+      "date": "Tue, 08 Dec 2026 14:01:45 +0000"
+    },
+    {
+      "category": "de",
+      "source": "Tarnkappe",
+      "title": "PS5-Jailbreak: Sony patcht, Hacker kontern",
+      "description": "PS5-Jailbreak angekündigt: Sony veröffentlicht Firmware-Updates im Akkord. Ein Hacker plant den nächsten Exploit für den 1. Januar 2027. Der Artikel PS5-Jailbreak: Sony patcht, Hacker kontern erschien zuerst auf TARNKAPPE.INFO",
+      "url": "https://tarnkappe.info/artikel/jailbreaks/ps5-jailbreak-sony-updates-hacker-kontern-336823.html",
+      "image": "https://cdn.tarnkappe.info/wpimg/ps5-jailbreak-sony-updates-hacker-kontern",
+      "date": "Mon, 07 Dec 2026 16:06:28 +0000"
+    },
+    {
+      "category": "de",
+      "source": "Tarnkappe",
+      "title": "Plisio.net: Krypto-Zahlungsdienstleister für immer verschwunden",
+      "description": "Der Krypto-Zahlungsdienstleister Plisio.net ist zu lange offline. Das Umfeld vermutet einen Exit-Scam und den Totalverlust aller Einlagen. Der Artikel Plisio.net: Krypto-Zahlungsdienstleister für immer verschwunden erschien zuerst auf TARNKAPPE.INFO",
+      "url": "https://tarnkappe.info/artikel/krypto/plisio-net-krypto-zahlungsdienstleister-fuer-immer-verschwunden-336802.html",
+      "image": "https://cdn.tarnkappe.info/wp-content/uploads/plisio.net-older-screenshot.png",
+      "date": "Sun, 06 Dec 2026 16:03:29 +0000"
+    },
+    {
+      "category": "de",
+      "source": "Tarnkappe",
+      "title": "GTA 6 PC-Port: FitGirl, ElAmigos und der Wettlauf gegen Rockstar",
+      "description": "GTA 6 PC-Port: FitGirl und ElAmigos bieten den geleakten Xbox-Build samt Americas Launcher an – mit 147,4 bzw. 192,19 GB. Der Artikel GTA 6 PC-Port: FitGirl, ElAmigos und der Wettlauf gegen Rockstar erschien zuerst auf TARNKAPPE.INFO",
+      "url": "https://tarnkappe.info/artikel/gaming/gta-6-pc-port-fitgirl-elamigos-rockstar-336770.html",
+      "image": "https://cdn.tarnkappe.info/wpimg/gta-6-pc-port-fitgirl-elamigos-rockstar",
+      "date": "Sun, 06 Dec 2026 11:59:18 +0000"
+    }
+  ],
   "eng": [
     {
       "category": "eng",
@@ -720,6 +901,42 @@
     {
       "category": "starwars",
       "source": "Jedi News",
+      "title": "Full Of Sith Episode DCLX: Starfighters with Dr. Chris Kempshall and Michael A. Stackpole",
+      "description": "It's time to join the team for episode DCLX of Full of Sith. The post Full Of Sith Episode DCLX: Starfighters with Dr. Chris Kempshall and Michael A. Stackpole appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/podcasts/articles/full-of-sith-episode-dclx-starfighters-with-dr-chris-kempshall-and-michael-a-stackpole/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2018/04/full-of-sith-network-300x201.jpg",
+      "date": "Wed, 16 Dec 2026 19:20:55 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Jedi News",
+      "title": "Build the Millennium Falcon: The Review",
+      "description": "Now the dust has settled on their 3 year long project. Mark and his daughter Ember, reflect on building their very own version of the iconic YT-1300 freighter. The post Build the Millennium Falcon: The Review appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/collecting/articles/build-the-millennium-falcon-the-review/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2024/01/Build-the-Millennium-Falcon-FI-300x201.jpg",
+      "date": "Wed, 16 Dec 2026 17:01:45 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Jedi News",
+      "title": "LEGO Star Wars Advent Calendar 2026 – Day 16",
+      "description": "We open the sixteenth door of the LEGO Star Wars 2026 Advent Calendar (75456). The post LEGO Star Wars Advent Calendar 2026 – Day 16 appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/collecting/articles/lego-star-wars-advent-calendar-2026-day-16/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2026/11/LEGO-Star-Wars-Advent-DAY-16-26-300x201.jpg",
+      "date": "Wed, 16 Dec 2026 16:00:45 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Jedi News",
+      "title": "Columbia x Star Wars – The Cassian Andor Collection Available Now",
+      "description": "In celebration of 10 years of Columbia | Star Wars Collaborations, Columbia has launched The Cassian Andor Collection, a limited-edition release featuring several new Cassian Andor inspired designs built for the outdoors, available now whilst stocks last. The post Columbia x Star Wars – The Cassian Andor Collection Available Now appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/apparel/articles/columbia-x-star-wars-the-cassian-andor-collection-available-now/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/Columbia-Cassian-Andor-Collection-Featured-Dec26-300x201.jpg",
+      "date": "Wed, 16 Dec 2026 15:00:28 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Jedi News",
       "title": "LEGO CITY and Marvel Advent Calendars 2026 – Day 16",
       "description": "We open the sixteenth doors of the LEGO CITY (60510) and LEGO Marvel Advent (76340) Calendars for 2026. The post LEGO CITY and Marvel Advent Calendars 2026 – Day 16 appeared first on Jedi News .",
       "url": "https://www.jedinews.com/collecting/articles/lego-city-and-marvel-advent-calendars-2026-day-16/",
@@ -779,42 +996,6 @@
       "url": "https://www.jedinews.com/collecting/articles/lego-star-wars-advent-calendar-2026-day-15/",
       "image": "https://www.jedinews.com/wp-content/uploads/2026/11/LEGO-Star-Wars-Advent-DAY-15-26-300x201.jpg",
       "date": "Tue, 15 Dec 2026 16:00:22 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "LEGO CITY and Marvel Advent Calendars 2026 – Day 15",
-      "description": "We open the fifteenth doors of the LEGO CITY (60510) and LEGO Marvel Advent (76340) Calendars for 2026. The post LEGO CITY and Marvel Advent Calendars 2026 – Day 15 appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/collecting/articles/lego-city-and-marvel-advent-calendars-2026-day-15/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/11/LEGO-CITY-Marvel-Advent-DAY-15-26-300x201.jpg",
-      "date": "Tue, 15 Dec 2026 14:00:56 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "Salacious B. Crumb Legacy Sketches by Tony McVey Available Later Today from Regal Robot",
-      "description": "This is a reminder that the very limited Salacious B. Crumb standalone Legacy Sketches by Tony McVey, with just 83 pieces available, will be available from noon EST | 5pm BST later today from Regal Robot and are likely to sell through very quickly. The post Salacious B. Crumb Legacy Sketches by Tony McVey Available Later Today from Regal Robot appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/film-music-tv/articles/salacious-b-crumb-legacy-sketches-by-tony-mcvey-available-later-today-from-regal-robot/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/Regal-Robot-Tony-McVey-Legacy-Sketches-01-Dec26-300x201.jpg",
-      "date": "Tue, 15 Dec 2026 12:38:45 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "LEGO Disney Princess and Friends Advent Calendars 2026 – Day 15",
-      "description": "We open the fifteenth doors of the LEGO Disney Princess (43298) and LEGO Friends (42698) Advent Calendars for 2026. The post LEGO Disney Princess and Friends Advent Calendars 2026 – Day 15 appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/collecting/articles/lego-disney-princess-and-friends-advent-calendars-2026-day-15/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/11/LEGO-Disney-Friends-Advent-DAY-15-26-300x201.jpg",
-      "date": "Tue, 15 Dec 2026 12:00:22 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "LEGO Ideas Hope Assembles Fan Vote Open: Mash-ups of Star Wars and Marvel Universes",
-      "description": "Voting for the LEGO Ideas Hope Assembles challenges is now open! Help choose which mash-ups from the Star Wars and Marvel Universes you would like to see become office LEGO sets. The post LEGO Ideas Hope Assembles Fan Vote Open: Mash-ups of Star Wars and Marvel Universes appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/lego/articles/lego-ideas-hope-assembles-fan-vote-open-mash-ups-of-star-wars-and-marvel-universes/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/10/LEGO-Marvel-Star-Wars-Hope-Assembles-Full-Oct26-300x201.jpg",
-      "date": "Tue, 15 Dec 2026 10:00:35 +0000"
     }
   ],
   "youtube": [
