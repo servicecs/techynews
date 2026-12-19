@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T00:16:22.388917+00:00",
+  "updated": "2026-12-19T05:36:57.609639+00:00",
   "mkd": [
     {
       "category": "mkd",
@@ -458,6 +458,24 @@
     {
       "category": "eng",
       "source": "Gizmodo",
+      "title": "Maduro Raid Soldier Who Won $400,000 in Polymarket Bets Convicted of Wire Fraud",
+      "description": "Four other charges didn't stick.",
+      "url": "https://gizmodo.com/maduro-raid-soldier-who-won-400000-in-polymarket-bets-convicted-of-wire-fraud-2000854522",
+      "image": "https://gizmodo.com/app/uploads/2026/12/GettyImages-2253851943-1280x853.jpg",
+      "date": "Sat, 19 Dec 2026 05:22:51 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Google DeepMind Safety Researcher Resigns, Warns of ‘AI Chernobyl’",
+      "description": "Neel Nanda joins a growing list of resignations from frontier labs over AI safety.",
+      "url": "https://gizmodo.com/google-deepmind-engineer-resigns-warns-of-ai-chernobyl-2000854503",
+      "image": "https://gizmodo.com/app/uploads/2026/10/Google-DeepMind-1280x853.jpg",
+      "date": "Sat, 19 Dec 2026 04:02:57 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
       "title": "Whistleblower Says FAA’s AI Tools Are Making Flying More Dangerous",
       "description": "Anyway, safe travels this holiday season.",
       "url": "https://gizmodo.com/whistleblower-says-faas-ai-tools-are-making-flying-more-dangerous-2000854394",
@@ -616,24 +634,6 @@
       "url": "https://gizmodo.com/scientists-made-glow-in-the-dark-wood-using-fungus-and-it-lights-up-for-years-2000853895",
       "image": "https://gizmodo.com/app/uploads/2026/12/glowing-wood-4-1280x853.jpg",
       "date": "Fri, 18 Dec 2026 16:00:21 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Those Rumored OpenAI Earbuds Really Weren’t OpenAI Earbuds at All",
-      "description": "Thinking Machines features the shiny wireless earbuds that surfaced in February in its latest launch video.",
-      "url": "https://gizmodo.com/openai-earbuds-thinking-machines-ai-gadget-2000854161",
-      "image": "https://gizmodo.com/app/uploads/2026/12/thinking-machines-earbuds-1280x853.jpg",
-      "date": "Fri, 18 Dec 2026 15:30:30 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Physicists Finally Cracked ‘Room-Temperature’ Superconductivity—but It’s Still a Bit Chilly",
-      "description": "Three institutions independently confirmed what’s apparently the first-ever material to carry an electrical current, without resistance, at just around the freezing point of water.",
-      "url": "https://gizmodo.com/physicists-finally-cracked-room-temperature-superconductivity-but-its-still-a-bit-chilly-2000854096",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Diamond-Anvil-Cell-Germany-1280x853.jpg",
-      "date": "Fri, 18 Dec 2026 15:25:12 +0000"
     },
     {
       "category": "eng",
@@ -998,276 +998,5 @@
       "date": "Fri, 18 Dec 2026 07:40:37 +0000"
     }
   ],
-  "youtube": [
-    {
-      "category": "youtube",
-      "source": "Hood Informatik",
-      "title": "1Password wurde gehackt und angefangen hat alles mit einem Bewerbungsgespräch für einen Job...",
-      "description": "",
-      "url": "https://www.youtube.com/shorts/OQeZzuEhD5Y",
-      "image": "https://i.ytimg.com/vi/OQeZzuEhD5Y/hqdefault.jpg",
-      "date": "2026-12-18T15:15:14+00:00"
-    },
-    {
-      "category": "youtube",
-      "source": "Hood Informatik",
-      "title": "Episode 14 - Operation Black Tulip",
-      "description": "",
-      "url": "https://www.youtube.com/watch?v=2MdOFUR5DgM",
-      "image": "https://i.ytimg.com/vi/2MdOFUR5DgM/hqdefault.jpg",
-      "date": "2026-12-18T04:30:16+00:00"
-    },
-    {
-      "category": "youtube",
-      "source": "Hood Informatik",
-      "title": "BSI Warnung über eine Backdoor ?! #informatik #cybersecurity #backdoor #news #code",
-      "description": "",
-      "url": "https://www.youtube.com/shorts/TeuEzm0uL9A",
-      "image": "https://i.ytimg.com/vi/TeuEzm0uL9A/hqdefault.jpg",
-      "date": "2026-12-17T13:30:27+00:00"
-    },
-    {
-      "category": "youtube",
-      "source": "Hood Informatik",
-      "title": "Vom Cookie zu root: 5 Fehler, 0 Exploits",
-      "description": "",
-      "url": "https://www.youtube.com/watch?v=7gIPqlDVygM",
-      "image": "https://i.ytimg.com/vi/7gIPqlDVygM/hqdefault.jpg",
-      "date": "2026-12-16T17:00:00+00:00"
-    },
-    {
-      "category": "youtube",
-      "source": "Hood Informatik",
-      "title": "Chat GPT 6.3 Astra kann deine PIN erraten ?! #informatik #cybersecurity #openai #pin #news",
-      "description": "",
-      "url": "https://www.youtube.com/shorts/t9KtVoGzQq4",
-      "image": "https://i.ytimg.com/vi/t9KtVoGzQq4/hqdefault.jpg",
-      "date": "2026-12-16T11:00:20+00:00"
-    },
-    {
-      "category": "youtube",
-      "source": "Hood Informatik",
-      "title": "Prüft deine App auf sauber auf Access Rights ?! #informatik #code #cybersecurity #software",
-      "description": "",
-      "url": "https://www.youtube.com/shorts/aUVXugDezEU",
-      "image": "https://i.ytimg.com/vi/aUVXugDezEU/hqdefault.jpg",
-      "date": "2026-12-15T19:48:53+00:00"
-    },
-    {
-      "category": "youtube",
-      "source": "Hood Informatik",
-      "title": "Habt ihr schon mal so ein Game gezockt ? Jetzt wisst ihr, wie es funktioniert",
-      "description": "",
-      "url": "https://www.youtube.com/shorts/smtQSreLY-k",
-      "image": "https://i.ytimg.com/vi/smtQSreLY-k/hqdefault.jpg",
-      "date": "2026-12-14T17:09:51+00:00"
-    },
-    {
-      "category": "youtube",
-      "source": "Hood Informatik",
-      "title": "Wenn die Pässe nur eine Bing Suche entfernt sind... #cybersecurity #informatik #news #code",
-      "description": "",
-      "url": "https://www.youtube.com/shorts/oDMgX4xz1hQ",
-      "image": "https://i.ytimg.com/vi/oDMgX4xz1hQ/hqdefault.jpg",
-      "date": "2026-12-13T11:36:42+00:00"
-    },
-    {
-      "category": "youtube",
-      "source": "Hood Informatik",
-      "title": "Eine URL die Code auf Windows Servern ausführt. Was hat es mit NemesIIS auf sich ? #informatik",
-      "description": "",
-      "url": "https://www.youtube.com/shorts/GCV7_9mPqEU",
-      "image": "https://i.ytimg.com/vi/GCV7_9mPqEU/hqdefault.jpg",
-      "date": "2026-12-11T16:00:30+00:00"
-    },
-    {
-      "category": "youtube",
-      "source": "Hood Informatik",
-      "title": "Whatsapp Konto Übernahmen und Geldanfragen an Freunde.... was hat es damit auf sich ?",
-      "description": "",
-      "url": "https://www.youtube.com/shorts/6ecyUjlWPtI",
-      "image": "https://i.ytimg.com/vi/6ecyUjlWPtI/hqdefault.jpg",
-      "date": "2026-12-10T15:00:39+00:00"
-    },
-    {
-      "category": "youtube",
-      "source": "Modded Warfare",
-      "title": "Set Off Alarms in Abandoned Paper Mill",
-      "description": "",
-      "url": "https://www.youtube.com/watch?v=_2m_nAVaYSg",
-      "image": "https://i.ytimg.com/vi/_2m_nAVaYSg/hqdefault.jpg",
-      "date": "2026-09-30T17:00:15+00:00"
-    },
-    {
-      "category": "youtube",
-      "source": "Modded Warfare",
-      "title": "Exploring The Last Coal Power Plant in Connecticut Bridgeport Harbor Station",
-      "description": "",
-      "url": "https://www.youtube.com/watch?v=CR84XRBKBzs",
-      "image": "https://i.ytimg.com/vi/CR84XRBKBzs/hqdefault.jpg",
-      "date": "2026-08-27T17:00:39+00:00"
-    },
-    {
-      "category": "youtube",
-      "source": "Modded Warfare",
-      "title": "Rocketdyne Santa Susana Field Laboratory Abandoned America Space Race (1948)",
-      "description": "",
-      "url": "https://www.youtube.com/watch?v=0lka-0REQrQ",
-      "image": "https://i.ytimg.com/vi/0lka-0REQrQ/hqdefault.jpg",
-      "date": "2026-04-23T17:00:00+00:00"
-    },
-    {
-      "category": "youtube",
-      "source": "Modded Warfare",
-      "title": "Abandoned Mall Westfield Promenade Demolition AMC Seats And Screens Left Behind",
-      "description": "",
-      "url": "https://www.youtube.com/watch?v=UnG29VothuQ",
-      "image": "https://i.ytimg.com/vi/UnG29VothuQ/hqdefault.jpg",
-      "date": "2026-03-27T21:09:35+00:00"
-    },
-    {
-      "category": "youtube",
-      "source": "Modded Warfare",
-      "title": "Abandoned Mall Westfield Promenade Demolition Fly by In And Out",
-      "description": "",
-      "url": "https://www.youtube.com/watch?v=fDnOH8ZsfTg",
-      "image": "https://i.ytimg.com/vi/fDnOH8ZsfTg/hqdefault.jpg",
-      "date": "2026-03-27T20:40:08+00:00"
-    },
-    {
-      "category": "youtube",
-      "source": "Modded Warfare",
-      "title": "AMC Westfield Promenade Mall Raw Demolition Drone Footage",
-      "description": "",
-      "url": "https://www.youtube.com/shorts/5iA5R3Jq4g0",
-      "image": "https://i.ytimg.com/vi/5iA5R3Jq4g0/hqdefault.jpg",
-      "date": "2026-03-27T18:03:29+00:00"
-    },
-    {
-      "category": "youtube",
-      "source": "Modded Warfare",
-      "title": "Abandoned Mall Westfield Promenade Demolition AMC Coming Down First!",
-      "description": "",
-      "url": "https://www.youtube.com/watch?v=SAxjFGjTiHQ",
-      "image": "https://i.ytimg.com/vi/SAxjFGjTiHQ/hqdefault.jpg",
-      "date": "2026-03-23T17:42:38+00:00"
-    },
-    {
-      "category": "youtube",
-      "source": "Modded Warfare",
-      "title": "Abandoned Beautiful Art Deco Theater",
-      "description": "",
-      "url": "https://www.youtube.com/watch?v=ccfU0LSmkj8",
-      "image": "https://i.ytimg.com/vi/ccfU0LSmkj8/hqdefault.jpg",
-      "date": "2026-03-11T20:00:00+00:00"
-    },
-    {
-      "category": "youtube",
-      "source": "Modded Warfare",
-      "title": "Decommissioned Power Station #synthwave #synth #retrowave #abandonedplaces",
-      "description": "",
-      "url": "https://www.youtube.com/shorts/mOUbNSMoBJs",
-      "image": "https://i.ytimg.com/vi/mOUbNSMoBJs/hqdefault.jpg",
-      "date": "2025-06-17T17:55:51+00:00"
-    },
-    {
-      "category": "youtube",
-      "source": "Modded Warfare",
-      "title": "Wheel of Misfortune Three Kids Mine Demolition",
-      "description": "",
-      "url": "https://www.youtube.com/watch?v=VXRselqoN-8",
-      "image": "https://i.ytimg.com/vi/VXRselqoN-8/hqdefault.jpg",
-      "date": "2025-06-17T17:45:42+00:00"
-    },
-    {
-      "category": "youtube",
-      "source": "MrMario2011",
-      "title": "How to Update Peer Pressure on Xbox 360 - Softmod Update Guide",
-      "description": "",
-      "url": "https://www.youtube.com/watch?v=e-9uas5LPEc",
-      "image": "https://i.ytimg.com/vi/e-9uas5LPEc/hqdefault.jpg",
-      "date": "2026-12-17T18:00:28+00:00"
-    },
-    {
-      "category": "youtube",
-      "source": "MrMario2011",
-      "title": "Frameshift for PS3 & IPTVHaxx for Xbox 360 Hypervisor Exploit Double-Feature! - ModChat 152",
-      "description": "",
-      "url": "https://www.youtube.com/watch?v=pJmFvxZzR48",
-      "image": "https://i.ytimg.com/vi/pJmFvxZzR48/hqdefault.jpg",
-      "date": "2026-12-14T18:00:17+00:00"
-    },
-    {
-      "category": "youtube",
-      "source": "MrMario2011",
-      "title": "How to Jailbreak Your PS4 on Firmware 14.02 or Lower with WebKitty!",
-      "description": "",
-      "url": "https://www.youtube.com/watch?v=Ih4ZBINn4Wo",
-      "image": "https://i.ytimg.com/vi/Ih4ZBINn4Wo/hqdefault.jpg",
-      "date": "2026-12-12T18:00:06+00:00"
-    },
-    {
-      "category": "youtube",
-      "source": "MrMario2011",
-      "title": "PS3 Hypervisor Exploit, Switch 2 Jailbreak Bricks, Switch 2 Games Running on Switch 1 - ModChat 151",
-      "description": "",
-      "url": "https://www.youtube.com/watch?v=LdPkhtDEh-w",
-      "image": "https://i.ytimg.com/vi/LdPkhtDEh-w/hqdefault.jpg",
-      "date": "2026-12-09T18:00:04+00:00"
-    },
-    {
-      "category": "youtube",
-      "source": "MrMario2011",
-      "title": "How to Update ARK-5 CFW on PSP!",
-      "description": "",
-      "url": "https://www.youtube.com/watch?v=VGx0SnFO2WQ",
-      "image": "https://i.ytimg.com/vi/VGx0SnFO2WQ/hqdefault.jpg",
-      "date": "2026-12-05T18:00:00+00:00"
-    },
-    {
-      "category": "youtube",
-      "source": "MrMario2011",
-      "title": "Crash Team Racing on Xbox 360: Homebrew Port Setup Guide!",
-      "description": "",
-      "url": "https://www.youtube.com/watch?v=yMJNRM1hiw8",
-      "image": "https://i.ytimg.com/vi/yMJNRM1hiw8/hqdefault.jpg",
-      "date": "2026-11-28T18:00:06+00:00"
-    },
-    {
-      "category": "youtube",
-      "source": "MrMario2011",
-      "title": "Mario's Minute 107 - Grand Theft Auto VI First Impressions: All Great or All Hype?",
-      "description": "",
-      "url": "https://www.youtube.com/watch?v=PrCtJz5L7H4",
-      "image": "https://i.ytimg.com/vi/PrCtJz5L7H4/hqdefault.jpg",
-      "date": "2026-11-25T18:00:25+00:00"
-    },
-    {
-      "category": "youtube",
-      "source": "MrMario2011",
-      "title": "How to Add Custom Cover Art in Aurora on a Modded Xbox 360 with Aurora Asset Editor!",
-      "description": "",
-      "url": "https://www.youtube.com/watch?v=8JBHoINpXAc",
-      "image": "https://i.ytimg.com/vi/8JBHoINpXAc/hqdefault.jpg",
-      "date": "2026-11-21T18:00:04+00:00"
-    },
-    {
-      "category": "youtube",
-      "source": "MrMario2011",
-      "title": "Using Peer Pressure's Extras Installer to Bundle Your Own Applications! - Xbox 360 Softmod Extras",
-      "description": "",
-      "url": "https://www.youtube.com/watch?v=kSXJ6c-aq8Q",
-      "image": "https://i.ytimg.com/vi/kSXJ6c-aq8Q/hqdefault.jpg",
-      "date": "2026-11-14T18:00:24+00:00"
-    },
-    {
-      "category": "youtube",
-      "source": "MrMario2011",
-      "title": "DashLaunch for Bad Update & ABadAvatar - Setup & Usage",
-      "description": "",
-      "url": "https://www.youtube.com/watch?v=BaPPjKhVYh4",
-      "image": "https://i.ytimg.com/vi/BaPPjKhVYh4/hqdefault.jpg",
-      "date": "2026-11-07T18:00:15+00:00"
-    }
-  ]
+  "youtube": []
 }
