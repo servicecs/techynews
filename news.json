@@ -1,96 +1,6 @@
 {
-  "updated": "2026-12-20T19:28:31.086869+00:00",
+  "updated": "2026-12-20T22:43:23.679360+00:00",
   "mkd": [
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Google го претстави Gemini Titanium, модел за сајбер одбрана достапен само за проверени партнери",
-      "description": "Google во средата го претстави Gemini Titanium, модел наменет исклучиво за сајбер безбедност. Обичните корисници и програмерите засега не го добиваат. Пристапот оди преку Fairwind Beacon, ново и построго ниво на програмата Fairwind, резервирано за одобрени оператори на критична инфраструктура, влади и овластени компании за безбедносно тестирање. Највпечатливиот податок е од раното тестирање. Според Google, […]",
-      "url": "https://smartportal.mk/novosti/ai/google-go-pretstavi-gemini-titanium/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/gemini-titanium-1-150x150.webp",
-      "date": "Fri, 18 Dec 2026 17:54:26 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Lovable сега прави апликации за iPhone и Android и ги подготвува за објава во продавниците",
-      "description": "Lovable, шведската платформа за правење апликации преку разговор со вештачка интелигенција, досега правеше само веб-страници и веб апликации. Од вчера со неа може да се прават и мобилни апликации за iPhone и Android, да се тестираат и да се испратат до App Store и Google Play. Lovable ја потпишува апликацијата, ги подготвува иконата, описот, клучните […]",
-      "url": "https://smartportal.mk/novosti/ai/lovable-sega-pravi-mobilni-aplikacii/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/prompt-to-finished-app-150x150.webp",
-      "date": "Fri, 18 Dec 2026 12:25:32 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Флорина Танасе е новиот Главен извршен директор на Македонски Телеком",
-      "description": "Флорина Танасе ќе ја преземе функцијата Главен извршен директор на Македонски Телеком од 1 јануари 2027 година. Со повеќе од 20 години професионално искуство главно во телекомуникациската индустрија, таа има експертиза којашто опфаќа менаџмент, водење вкрстено-функционални деловни трансформации, и корпоративно управување. Во текот на својата кариера, Танасе извршувала високи извршни функции во Telekom Romania Mobile, Telekom […]",
-      "url": "https://smartportal.mk/novosti/kompanii-institucii/florina-tanase-e-noviot-ceo-na-telekom/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/NAD_9239-Edit-150x150.webp",
-      "date": "Fri, 18 Dec 2026 11:53:31 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Perplexity стана агент за програмирање што менува модели од различни компании во иста задача",
-      "description": "Perplexity, познати по пребарувањето и по системот Computer, сега влегува и во програмирањето. Компанијата вчера го претстави Perplexity for Engineering, агент за програмирање што работи на локалниот компјутер, на далечински машини и во „облакот“. Наместо на еден модел, Perplexity се потпира на моделите од различни компании. Програмерот може да избере модел за секоја задача, па […]",
-      "url": "https://smartportal.mk/novosti/ai/perplexity-for-engineering/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/perplexity-engineering-150x150.webp",
-      "date": "Fri, 18 Dec 2026 11:41:52 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "ChatGPT стигна на Apple Watch, но само за разговор со агентите dots",
-      "description": "OpenAI ја објави првата апликација на ChatGPT за Apple Watch, но таа не служи за обичните разговори со асистентот. Наместо тоа, часовникот е поврзан само со dot, личниот агент што компанијата го претстави на крајот на септември. Според белешките за новите верзии, на часовникот се читаат пораките од агентот, му се одговара со пишување или […]",
-      "url": "https://smartportal.mk/novosti/ai/chatgpt-stigna-na-apple-watch/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/apple-watch-series-4-new-Depositphotos_230443138_XL-150x150.webp",
-      "date": "Fri, 18 Dec 2026 11:07:30 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "EMKICE KIC и ACRID Network отвораат можности за европско финансирање на македонските медиуми во 2027 година",
-      "description": "EMKICE KIC и ACRID Network иницираат соработка со македонските медиуми, телевизии, радиостаници, веб-портали, новински агенции, продукциски куќи и претставници на креативните индустрии, со цел формирање меѓународни партнерства и подготовка на заеднички проекти за аплицирање на европските програми за финансирање во 2027 година. Во рамките на иницијативата се идентификувани повеќе отворени и претстојни повици на Европската […]",
-      "url": "https://smartportal.mk/novosti/kompanii-institucii/emkice-kic-acrid-network-evropsko-finansiranje-mediumi-2027/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/emkice-Mediumi-150x150.webp",
-      "date": "Fri, 18 Dec 2026 10:25:52 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Booking предупредува дека напаѓачи можеби пристапиле до личните документи и „селфи“ сликите на дел од корисниците",
-      "description": "Ако некогаш сте го потврдувале својот идентитет на Booking.com со фотографија од пасош или лична карта и „селфи“, вреди да ја проверите е-поштата. Компанијата оваа недела почна да ги известува корисниците дека неовластено лице можеби пристапило до дел од тие податоци и тоа кај независна фирма за проверка на идентитет што ја користи. Во пораката […]",
-      "url": "https://smartportal.mk/novosti/servisi/booking-com-predupreduva-napagjaci-pristap-licni-dokumenti/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/sankt-petersburg-russia-september-2018-Depositphotos_217916394_XL-150x150.webp",
-      "date": "Fri, 18 Dec 2026 09:55:00 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Официјалниот WordPress додаток сега е достапен и за Firefox, четири месеци по Chrome и Safari",
-      "description": "Корисниците на Firefox чекаа четири месеци, но официјалниот додаток на WordPress сега е достапен и за нивниот прелистувач на компјутерите. Верзиите за Chrome и другите прелистувачи базирани на Chromium, како и за Safari на macOS, излегоа во август. Според WordPress, верзијата за Firefox е направена од истиот „open source“ код и ги има истите функции. […]",
-      "url": "https://smartportal.mk/novosti/softver-prog/wordpress-dodatok-firefox/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/firefox-newsroom-cropped.png_-150x150.webp",
-      "date": "Fri, 18 Dec 2026 09:12:57 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Apple Maps ги шири Look Around и Flyover до нови градови, но не и во Македонија",
-      "description": "Apple Maps во последниве недели ја прошири покриеноста на Look Around, погледот од ниво на улица и на Flyover, тродимензионалниот преглед на градовите од воздух. Од новите додавања кај нас засега не стигна ништо, иако Apple оваа година снимаше кај повеќето наши соседи. Најголемата промена е во Велика Британија, каде Look Around досега работеше само […]",
-      "url": "https://smartportal.mk/novosti/servisi/apple-maps-gi-siri-look-around-i-flyover/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/dhaka-bangladesh-dec-2025-close-Depositphotos_886596082_XL-150x150.webp",
-      "date": "Thu, 17 Dec 2026 17:53:14 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Microsoft ја продолжи поддршката за класичниот Outlook за Windows најмалку до 2035 година",
-      "description": "Класичниот Outlook за Windows ќе има поддршка најмалку до 2035 година, шест години подолго од досегашниот рок. Microsoft ја објави промената во известувањето до администраторите на Microsoft 365, каде наведува дека новиот рок е усогласен со поддршката за Exchange Server што организациите го чуваат на сопствени сервери. Пред една недела пишувавме дека Microsoft тивко ја […]",
-      "url": "https://smartportal.mk/novosti/softver-prog/microsoft-prodolzi-poddrska-klasicen-outlook-do-2035/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/dhaka-bangladesh-oct-2024-microsoft-Depositphotos_752766084_XL-150x150.webp",
-      "date": "Thu, 17 Dec 2026 15:48:19 +0000"
-    },
     {
       "category": "mkd",
       "source": "Motika",
@@ -272,189 +182,35 @@
       "date": "Sun, 20 Dec 2026 09:11:51 +0000"
     }
   ],
-  "de": [
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "OpenAI Astra: KI legt selbst verborgene Informationen offen",
-      "description": "OpenAI Astra erkennt Schrift ohne sie zu sehen und rekonstruiert geschredderte Dokumente. Was bedeutet das für unsere Privatsphäre? Der Artikel OpenAI Astra: KI legt selbst verborgene Informationen offen erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/artikel/kuenstliche-intelligenz/openai-astra-verborgene-informationen-337239.html",
-      "image": "https://cdn.tarnkappe.info/wpimg/openai-astra-verborgene-informationen",
-      "date": "Sun, 20 Dec 2026 13:14:58 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "Vorratsdatenspeicherung: Bundestag beschließt 3-monatige IP-Speicherfrist",
-      "description": "Die Vorratsdatenspeicherung kommt zurück. Der Bundestag beschließt eine dreimonatige Speicherpflicht für IP-Adressen. Der Artikel Vorratsdatenspeicherung: Bundestag beschließt 3-monatige IP-Speicherfrist erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/artikel/netzpolitik/vorratsdatenspeicherung-ip-speicherfrist-337210.html",
-      "image": "https://cdn.tarnkappe.info/wpimg/vorratsdatenspeicherung-ip-speicherfrist",
-      "date": "Sat, 19 Dec 2026 15:47:15 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "ChatGPT Skydive: KI übernimmt den PC – wollen wir das wirklich?",
-      "description": "ChatGPT Skydive steuert den PC per Sprache und Text. OpenAI verspricht mehr Tempo. Doch wie sicher ist die KI? Der Artikel ChatGPT Skydive: KI übernimmt den PC – wollen wir das wirklich? erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/artikel/kuenstliche-intelligenz/chatgpt-skydive-pc-steuerung-337196.html",
-      "image": "https://cdn.tarnkappe.info/wpimg/chatgpt-skydive-pc-steuerung",
-      "date": "Thu, 17 Dec 2026 16:50:56 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "Anna’s Archive: Populärste Schattenbibliothek gibt nach vier Jahren auf",
-      "description": "Anna's Archive offline: Die Betreiber der Schattenbibliothek haben den Zugriff auf ihre Server, Daten und Spendengelder verloren. Der Artikel Anna’s Archive: Populärste Schattenbibliothek gibt nach vier Jahren auf erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/artikel/e-books/annas-archive-populaerste-schattenbibliothek-gibt-nach-vier-jahren-auf-337189.html",
-      "image": "https://cdn.tarnkappe.info/wp-content/uploads/das_Licht_am_Ende_des_Tunnels.jpg",
-      "date": "Thu, 17 Dec 2026 08:16:17 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "Microsoft-365-Phishing: Hacker kapern Konten trotz MFA in 18 Sekunden",
-      "description": "Microsoft-365-Phishing mit Hostile Harbor: Hacker übernehmen Konten trotz MFA in 18 Sekunden. Auch ein Passwortwechsel reicht nicht aus. Der Artikel Microsoft-365-Phishing: Hacker kapern Konten trotz MFA in 18 Sekunden erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/artikel/it-sicherheit/malware/microsoft-365-phishing-hostile-harbor-337172.html",
-      "image": "https://cdn.tarnkappe.info/wpimg/microsoft-365-phishing-hostile-harbor",
-      "date": "Wed, 16 Dec 2026 15:21:04 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "GTA 6 für PC: Fake-Downloads stehlen Passwörter und kapern PCs",
-      "description": "GTA 6 für PC: Fake-Downloads stehlen Passwörter, Krypto-Wallets und Gaming-Zugänge. Huntress warnt vor neuen Angriffen. Der Artikel GTA 6 für PC: Fake-Downloads stehlen Passwörter und kapern PCs erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/artikel/gaming/gta-6-fuer-pc-fake-downloads-malware-passwortdiebstahl-337129.html",
-      "image": "https://cdn.tarnkappe.info/wpimg/gta-6-fuer-pc-fake-downloads-malware-passwortdiebstahl",
-      "date": "Tue, 15 Dec 2026 16:00:09 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "HDCP-Schlüssel geleakt: KI hebelt 4K-Kopierschutz aus",
-      "description": "HDCP-Schlüssel geleakt: Ein KI-Agent findet zwölf geheime Schlüssel in Monitor-Firmwares. 303 Modelle betroffen, Netflix in 4K entschlüsselt Der Artikel HDCP-Schlüssel geleakt: KI hebelt 4K-Kopierschutz aus erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/artikel/it-sicherheit/hdcp-schluessel-geleakt-4k-kopierschutz-337108.html",
-      "image": "https://cdn.tarnkappe.info/wpimg/hdcp-schluessel-geleakt-4k-kopierschutz",
-      "date": "Mon, 14 Dec 2026 13:45:53 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "Werbung: Duckier – der Multihoster mit Download-Garantie",
-      "description": "Duckier bietet garantierte Downloads dank direkter Sharehoster-Kooperationen. Multihoster, VPN und Torrents: alles in einem Browser. Der Artikel Werbung: Duckier – der Multihoster mit Download-Garantie erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/werbung/werbung-duckier-der-multihoster-mit-download-garantie-337084.html",
-      "image": "https://cdn.tarnkappe.info/wp-content/uploads/Duckier_-Multihoster.png",
-      "date": "Mon, 14 Dec 2026 13:34:08 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "PS1 spielen: Der PSP-Emulator PPSSPP 2.0 macht es möglich",
-      "description": "PS1 spielen mit dem PPSSPP 2.0: Der kostenlose PSP-Emulator unterstützt Sonys Original-Firmware. Doch es gibt noch ein paar Einschränkungen. Der Artikel PS1 spielen: Der PSP-Emulator PPSSPP 2.0 macht es möglich erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/artikel/gaming/ps1-spielen-psp-emulator-ppsspp-2-0-337086.html",
-      "image": "https://cdn.tarnkappe.info/wp-content/uploads/ps1-spielen-mit-dem-ppsspp.png",
-      "date": "Mon, 14 Dec 2026 08:38:18 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "Switch-2-Spiele: Hack macht alte Switch fit für neue Games",
-      "description": "Switch-2-Spiele auf der alten Nintendo Switch? Ounce2NX macht es möglich. Drei Titel laufen bereits rund mit ca. 30 FPS. Der Artikel Switch-2-Spiele: Hack macht alte Switch fit für neue Games erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/artikel/gaming/switch-2-spiele-alte-switch-ounce2nx-337074.html",
-      "image": "https://cdn.tarnkappe.info/wpimg/switch-2-spiele-alte-switch-ounce2nx",
-      "date": "Sun, 13 Dec 2026 16:26:44 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "Natsue: Denuvo hat einen neuen Herausforderer",
-      "description": "Natsue fordert Denuvo heraus: Ein völlig unbekannter Cracker hat den Kopierschutz von Persona 4 Golden erfolgreich geknackt. Der Artikel Natsue: Denuvo hat einen neuen Herausforderer erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/artikel/denuvo/natsue-denuvo-hat-einen-neuen-herausforderer-337062.html",
-      "image": "https://cdn.tarnkappe.info/wp-content/uploads/Persona_4_Gold_cracked_by_Natsue.png",
-      "date": "Sun, 13 Dec 2026 08:24:13 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "Internetfreiheit in Gefahr: Proton warnt EU, Cloudflare kappt 1.1.1.1",
-      "description": "Internetfreiheit in Gefahr: Proton warnt vor EU-Plänen gegen VPNs. Cloudflare zieht 1.1.1.1 wegen Piraterie-Sperren aus Belgien zurück. Der Artikel Internetfreiheit in Gefahr: Proton warnt EU, Cloudflare kappt 1.1.1.1 erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/artikel/rechtssachen/internetfreiheit-proton-cloudflare-dns-sperren-belgien-337046.html",
-      "image": "https://cdn.tarnkappe.info/wpimg/internetfreiheit-proton-cloudflare-dns-sperren-belgien",
-      "date": "Sat, 12 Dec 2026 16:51:35 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "GEEKOM Air12 2026 im Test: Was leistet dieser kompakte Mini-PC?",
-      "description": "Der GEEKOM Air12 2026 im Praxistest: Wie schlägt sich der Mini-PC bei Office, 4K-Streaming, Retro-Gaming und unter Linux? Der Artikel GEEKOM Air12 2026 im Test: Was leistet dieser kompakte Mini-PC? erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/test/geekom-air12-2026-im-test-was-leistet-dieser-kompakte-mini-pc-337027.html",
-      "image": "https://cdn.tarnkappe.info/wp-content/uploads/GEEKOM_Air12_2026_Test.jpg",
-      "date": "Sat, 12 Dec 2026 11:26:49 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "Apple zieht die Daumenschrauben an: App-Sperren für säumige Zahler",
-      "description": "Apple ermöglicht Kreditgebern, iPhone-Apps bei Zahlungsverzug aus der Ferne zu sperren. Wäre das auch in Deutschland rechtlich denkbar? Der Artikel Apple zieht die Daumenschrauben an: App-Sperren für säumige Zahler erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/artikel/smartphones/iphone-fernsperre-336937.html",
-      "image": "https://cdn.tarnkappe.info/wp-content/uploads/apple-hardware-auf-pump-scaled.jpeg",
-      "date": "Fri, 11 Dec 2026 15:11:31 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "Falsches Sicherheitsgefühl: 20 Apps zum Aufspüren versteckter Kameras versagten",
-      "description": "Die EFF testete 20 Apps (Android und iOS), um versteckte Kameras aufzuspüren. Viele sind kostenpflichtig, keine funktionierte zuverlässig. Der Artikel Falsches Sicherheitsgefühl: 20 Apps zum Aufspüren versteckter Kameras versagten erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/artikel/it-sicherheit/datenschutz/falsches-sicherheitsgefuehl-20-apps-zum-aufspueren-versteckter-kameras-versagten-336926.html",
-      "image": "https://cdn.tarnkappe.info/wp-content/uploads/blick-durch-das-guckloch.jpg",
-      "date": "Fri, 11 Dec 2026 11:58:23 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "NordVPN muss Piraterie blockieren: Gericht ordnet Netzsperren an",
-      "description": "NordVPN muss in Italien illegale Fußball-Streams blockieren. Ein Gericht verpflichtet den VPN-Anbieter zu Netzsperren. Der Artikel NordVPN muss Piraterie blockieren: Gericht ordnet Netzsperren an erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/artikel/rechtssachen/nordvpn-piraterie-netzsperren-italien-336917.html",
-      "image": "https://cdn.tarnkappe.info/wpimg/nordvpn-piraterie-netzsperren-italien",
-      "date": "Thu, 10 Dec 2026 14:18:25 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "Alte Fotos restaurieren, Bilder hochskalieren: Aiarty Weihnachtsaktion mit 52 % Rabatt + 2 Geschenken (Anzeige)",
-      "description": "Mit Aiarty Image Enhancer alte Fotos restaurieren, Bilder hochskalieren und schärfen. Unsere Weihnachtsaktion mit 52 % Rabatt. Der Artikel Alte Fotos restaurieren, Bilder hochskalieren: Aiarty Weihnachtsaktion mit 52 % Rabatt + 2 Geschenken (Anzeige) erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/werbung/alte-fotos-restaurieren-bilder-hochskalieren-aiarty-weihnachtsaktion-mit-52-rabatt-2-geschenken-anzeige-336899.html",
-      "image": "https://cdn.tarnkappe.info/wp-content/uploads/Aiarty-Beitragsbild-2.jpg",
-      "date": "Thu, 10 Dec 2026 11:21:21 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "MSFS 2024: Raubkopien gefährden Xbox-Account",
-      "description": "MSFS 2024: Nutzer illegaler Flugzeug-Add-ons berichten von Xbox-Sperren. Droht Piraten der Verlust ihres Microsoft-Kontos? Der Artikel MSFS 2024: Raubkopien gefährden Xbox-Account erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/artikel/gaming/msfs-2024-raubkopien-xbox-account-sperren-336887.html",
-      "image": "https://cdn.tarnkappe.info/wpimg/msfs-2024-raubkopien-xbox-account-sperren",
-      "date": "Wed, 09 Dec 2026 15:27:16 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "Anti-Piracy-Branche im Umbruch: Warum der Kampf gegen Warez kein Ende nehmen darf",
-      "description": "Geschlossene Bereiche des Internets geraten zunehmend in den Fokus der Anti-Piracy-Maßnahmen. Sollen sie eigentlich jemals aufhören? Der Artikel Anti-Piracy-Branche im Umbruch: Warum der Kampf gegen Warez kein Ende nehmen darf erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/artikel/szene/warez/anti-piracy-branche-im-umbruch-warum-der-kampf-gegen-warez-kein-ende-nehmen-darf-336868.html",
-      "image": "https://cdn.tarnkappe.info/wp-content/uploads/everytime-you-torrent-god-kills-a-cinema.jpg",
-      "date": "Wed, 09 Dec 2026 11:57:54 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "CashtoCode offline: Keine diskreten Einkäufe mehr möglich",
-      "description": "CashtoCode ist offline. Egal wo, damit kann man nichts mehr kaufen. Es war ein Dienst für anonyme Online-Zahlungen mit Bargeld. Der Artikel CashtoCode offline: Keine diskreten Einkäufe mehr möglich erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/artikel/szene/warez/sharehoster/cashtocode-offline-keine-diskreten-einkaeufe-mehr-moeglich-336855.html",
-      "image": "https://cdn.tarnkappe.info/wp-content/uploads/CashtoCode_offline_-Kasse_zwischen_Monero_und_cashlib.png",
-      "date": "Tue, 08 Dec 2026 14:01:45 +0000"
-    }
-  ],
+  "de": [],
   "eng": [
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Did the FDA Really Just Approve a Bleach-Injection Trial for Cancer Patients?",
+      "description": "Some FDA-related links relevant to this story are dead, and we have questions.",
+      "url": "https://gizmodo.com/did-the-fda-really-just-approve-a-bleach-injection-trial-for-cancer-patients-2000854597",
+      "image": "https://gizmodo.com/app/uploads/2026/12/nirvana-bleach-album-cover-1280x996.jpg",
+      "date": "Sun, 20 Dec 2026 22:12:36 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Watch the ‘Avengers: Doomsday’ Post-Credits Done in Cardboard",
+      "description": "\"No Infinity Vision for 'Avengers: Doomsday'? Psh, no problem,\" said an indie New York theater.",
+      "url": "https://gizmodo.com/watch-the-avengers-doomsday-post-credits-done-in-cardboard-2000854590",
+      "image": "https://gizmodo.com/app/uploads/2026/11/Avengers-Doomsday-doom-hand-1280x853.jpg",
+      "date": "Sun, 20 Dec 2026 21:15:54 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "The Big New Trailers and Info From Jump Festa 2027",
+      "description": "'Dan Da Dan,' 'My Hero Academia,' and more came to this year's Jump Festa with big news for their fans.",
+      "url": "https://gizmodo.com/the-big-new-trailers-and-info-from-jump-festa-2027-2000854573",
+      "image": "https://gizmodo.com/app/uploads/2026/12/jump-festa2027-hed-1280x853.jpg",
+      "date": "Sun, 20 Dec 2026 19:50:04 +0000"
+    },
     {
       "category": "eng",
       "source": "Gizmodo",
@@ -607,33 +363,6 @@
       "url": "https://gizmodo.com/developer-uses-ai-to-build-a-3d-mario-64-style-game-for-the-nes-2000854343",
       "image": "https://gizmodo.com/app/uploads/2026/12/Oblo-screen-e1797630661829-1280x853.jpg",
       "date": "Sat, 19 Dec 2026 12:30:23 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Maduro Raid Soldier Who Won $400,000 in Polymarket Bets Convicted of Wire Fraud",
-      "description": "Four other charges didn't stick.",
-      "url": "https://gizmodo.com/maduro-raid-soldier-who-won-400000-in-polymarket-bets-convicted-of-wire-fraud-2000854522",
-      "image": "https://gizmodo.com/app/uploads/2026/12/GettyImages-2253851943-1280x853.jpg",
-      "date": "Sat, 19 Dec 2026 05:22:51 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Google DeepMind Safety Researcher Resigns, Warns of ‘AI Chernobyl’",
-      "description": "Neel Nanda joins a growing list of resignations from frontier labs over AI safety.",
-      "url": "https://gizmodo.com/google-deepmind-engineer-resigns-warns-of-ai-chernobyl-2000854503",
-      "image": "https://gizmodo.com/app/uploads/2026/10/Google-DeepMind-1280x853.jpg",
-      "date": "Sat, 19 Dec 2026 04:02:57 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Whistleblower Says FAA’s AI Tools Are Making Flying More Dangerous",
-      "description": "Anyway, safe travels this holiday season.",
-      "url": "https://gizmodo.com/whistleblower-says-faas-ai-tools-are-making-flying-more-dangerous-2000854394",
-      "image": "https://gizmodo.com/app/uploads/2025/07/airport-radar-air-traffic-control-1280x853.jpg",
-      "date": "Fri, 18 Dec 2026 23:30:44 +0000"
     },
     {
       "category": "eng",
