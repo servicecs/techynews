@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T18:42:22.438257+00:00",
+  "updated": "2026-12-22T01:13:27.699723+00:00",
   "mkd": [
     {
       "category": "mkd",
@@ -94,6 +94,15 @@
     {
       "category": "mkd",
       "source": "Motika",
+      "title": "Пилот на American Airlines сподели слика од својата плата – и на луѓето им падна вилицата",
+      "description": "Таа платна листа има многу нули во неа. Платите на пилотите варираат во зависност од авиокомпанијата за која работат и часовите што ги прелетале во дадена година. Според платниот список на капетан на American Airlines што беше споделен на социјалната мрежа X, потенцијалот за заработка кај пилотите е толку висок што ќе натера повеќе луѓе ...",
+      "url": "https://motika.mk/pilot-na-american-airlines-spodeli-slika-od-svojata-plata-i-na-lugeto-im-padna-vilicata/",
+      "image": "https://motika.io/media/2026/12/21/img-2dd84cfc-4d7d-4a7c-bd1f-24dd121dedfd-1.jpg",
+      "date": "Mon, 21 Dec 2026 16:52:02 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Motika",
       "title": "Смешки од новинарот Сунаи Сабриоски… Тој со шеширите",
       "description": "Иако долги години работи во Скопје, се познава дека сѐ уште си го носи она прилепското во себе – смислата за хумор.",
       "url": "https://motika.mk/smeski-od-novinarot-sunai-sabrioski-toj-so-sesirite/",
@@ -171,15 +180,6 @@
       "url": "https://motika.mk/izbirame-najubavo-nakiten-avtomobil/",
       "image": "https://motika.mk/wp-content/uploads/2026/12/21/4842d57a-3469-4d20-800a-76f06700d275.jpg",
       "date": "Mon, 21 Dec 2026 13:21:47 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Motika",
-      "title": "Пилот на American Airlines сподели слика од својата плата – и на луѓето им падна вилицата",
-      "description": "Таа платна листа има многу нули во неа. Платите на пилотите варираат во зависност од авиокомпанијата за која работат и часовите што ги прелетале во дадена година. Според платниот список на капетан на American Airlines што беше споделен на социјалната мрежа X, потенцијалот за заработка кај пилотите е толку висок што ќе натера повеќе луѓе ...",
-      "url": "https://motika.mk/pilot-na-american-airlines-spodeli-slika-od-svojata-plata-i-na-lugeto-im-padna-vilicata/",
-      "image": "https://motika.io/media/2026/12/21/img-2dd84cfc-4d7d-4a7c-bd1f-24dd121dedfd-1.jpg",
-      "date": "Mon, 21 Dec 2026 11:52:02 +0000"
     },
     {
       "category": "mkd",
@@ -458,6 +458,168 @@
     {
       "category": "eng",
       "source": "Gizmodo",
+      "title": "Disneyland’s Transition to Electric Cars at Autopia Delayed Yet Again",
+      "description": "Disney says the state has given them \"greater flexibility to sunset the current gas engines.\"",
+      "url": "https://gizmodo.com/disneylands-transition-to-electric-cars-at-autopia-delayed-yet-again-2000855058",
+      "image": "https://gizmodo.com/app/uploads/2026/12/disneyland-entrance-1280x853.jpg",
+      "date": "Tue, 22 Dec 2026 00:30:44 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Samsung’s New Soundbar Floods Your Floor With Sound",
+      "description": "Samsung says its new soundbar is the first 'three-layer' system.",
+      "url": "https://gizmodo.com/samsung-soundbar-q1000j-2000854868",
+      "image": "https://gizmodo.com/app/uploads/2026/12/samsung-soundbar-1-1280x853.jpg",
+      "date": "Mon, 21 Dec 2026 23:00:49 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Leading Dems Urge DOJ to Consider Blocking Nvidia’s Acquisition of Hugging Face",
+      "description": "Jensen Huang continues to face problems in the Capitol.",
+      "url": "https://gizmodo.com/leading-dems-urge-doj-to-consider-blocking-nvidias-acquisition-of-hugging-face-2000854846",
+      "image": "https://gizmodo.com/app/uploads/2026/12/jensen-huang-1280x853.jpg",
+      "date": "Mon, 21 Dec 2026 22:59:54 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Jensen Huang Knows He’s on the Naughty List This Year",
+      "description": "And he likes it that way.",
+      "url": "https://gizmodo.com/jensen-huang-knows-hes-on-the-naughty-list-this-year-2000854900",
+      "image": "https://gizmodo.com/app/uploads/2026/12/jensen-christmas-message-employees-1280x853.jpg",
+      "date": "Mon, 21 Dec 2026 22:55:24 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Anthropic Doubles Down on Decision to Add Controversial New Safeguard to Claude",
+      "description": "The company sparked a boycott movement across social media after it announced on Friday that its new model would block some requests related to AI R&D.",
+      "url": "https://gizmodo.com/anthropic-doubles-down-on-decision-to-add-controversial-new-safeguard-to-claude-2000854976",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Amodei-1280x854.jpeg",
+      "date": "Mon, 21 Dec 2026 22:16:46 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Coinbase CEO Says Most Tokens Were ‘Noise and Speculation’ After Operating a Crypto Casino for a Decade",
+      "description": "After a decade of listing shitcoins, Brian Armstrong is ready to be the adult in the crypto room.",
+      "url": "https://gizmodo.com/coinbase-ceo-says-most-tokens-were-noise-and-speculation-after-operating-a-crypto-casino-for-a-decade-2000854784",
+      "image": "https://gizmodo.com/app/uploads/2026/01/Brian-Armstrong-CEO-Coinbase-Clarity-Act-1280x853.jpg",
+      "date": "Mon, 21 Dec 2026 22:00:46 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "It’s Looking Like a Covid Christmas as the New ‘Perijove’ Variant Spreads Across the US",
+      "description": "Forecasting data indicates cases are rising in most states, while the highly mutated variant PJ.2.1 is edging out other strains.",
+      "url": "https://gizmodo.com/its-looking-like-a-covid-christmas-as-the-mutated-perijove-variant-spreads-across-the-us-2000854785",
+      "image": "https://gizmodo.com/app/uploads/2020/03/av2noijvvognevndmoni-1024x576.jpg",
+      "date": "Mon, 21 Dec 2026 21:45:12 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Anthropic Thinks It’s Time to Bring Back Oral Exams",
+      "description": "The company warned that AI can \"erode\" thinking.",
+      "url": "https://gizmodo.com/anthropic-ai-erode-thinking-oral-exams-2000854735",
+      "image": "https://gizmodo.com/app/uploads/2026/12/GettyImages-2267039401-1280x852.jpg",
+      "date": "Mon, 21 Dec 2026 21:40:57 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "The Biggest Supermoon in Nearly 9 Years Will Light Up the Night Before Christmas",
+      "description": "The Cold Moon will be fully illuminated on December 23, but it will still look exceptionally big and bright on Christmas Eve.",
+      "url": "https://gizmodo.com/the-biggest-supermoon-in-nearly-9-years-will-light-up-the-night-before-christmas-2000854801",
+      "image": "https://gizmodo.com/app/uploads/2026/12/supermoon-1280x853.jpg",
+      "date": "Mon, 21 Dec 2026 21:15:07 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "‘Avengers: Secret Wars’ Has Invaded Marvel’s Instagram Accounts",
+      "description": "The ending of 'Avengers: Doomsday' has now made its away across most of the Marvel Instagram pages.",
+      "url": "https://gizmodo.com/avengers-secret-wars-has-invaded-marvels-instagram-accounts-2000854898",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Doctor-Doom-Doomsday-throne-1280x853.jpg",
+      "date": "Mon, 21 Dec 2026 21:00:42 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "England’s Last Executed ‘Witch’ May Have Been a Man—and He Left Notes",
+      "description": "The offender was a student of astrology and physics. Or, to his haters, the “witch.”",
+      "url": "https://gizmodo.com/englands-last-executed-witch-may-have-been-a-man-and-he-left-notes-2000854804",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Newcastle-witch-hangings-1655_drawing-1280x853.jpg",
+      "date": "Mon, 21 Dec 2026 20:50:53 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "OpenAI Is Ready to Democratize AI for the Filthy Rich",
+      "description": "What if the guardrails were just how much money you have?",
+      "url": "https://gizmodo.com/openai-is-ready-to-democratize-ai-for-the-filthy-rich-2000854791",
+      "image": "https://gizmodo.com/app/uploads/2026/10/AltmanDevDay2-1280x853.jpg",
+      "date": "Mon, 21 Dec 2026 20:20:49 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "HP Cuts Battery Life of School Chromebooks in Half Because They Might Catch Fire",
+      "description": "The laptops have caused property damage in Minnesota and an injury at an elementary school in Japan.",
+      "url": "https://gizmodo.com/hp-cuts-battery-life-of-school-chromebooks-in-half-because-they-might-catch-fire-2000854742",
+      "image": "https://gizmodo.com/app/uploads/2026/12/HP-school-laptop-recall-1280x853.jpg",
+      "date": "Mon, 21 Dec 2026 20:10:53 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "The iPhone’s Smartwatch Relationship Is Becoming Less Exclusive",
+      "description": "Both the EU and Japan have secured major concessions from Apple to allow third-party smartwatches to work more like the Apple Watch.",
+      "url": "https://gizmodo.com/iphone-smartwatch-notifications-japan-2000854838",
+      "image": "https://gizmodo.com/app/uploads/2026/09/Apple-Event-Sept2026-Apple-Watch-Series-12-Ultra-4-01-1280x853.jpg",
+      "date": "Mon, 21 Dec 2026 20:00:43 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Muse on Meta Smart Glasses Hands-On: Equal Parts Useful and Scary",
+      "description": "An AI agent on smart glasses makes practical sense, but there are still plenty of privacy and safety concerns.",
+      "url": "https://gizmodo.com/muse-meta-smart-glasses-ray-ban-hands-on-2000854666",
+      "image": "https://gizmodo.com/app/uploads/2026/10/Ray-Ban-Meta-AI-Glasses-Gen-3-review-10-1280x853.jpg",
+      "date": "Mon, 21 Dec 2026 19:30:28 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "How ‘Jason’ Plans to Pump New Blood Into the Killer Franchise",
+      "description": "The long awaited 13th film in the 'Friday the 13th' franchise is embracing that it's not called 'Friday the 13th.'",
+      "url": "https://gizmodo.com/how-jason-plans-to-pump-new-blood-into-the-killer-franchise-2000854748",
+      "image": "https://gizmodo.com/app/uploads/2026/05/Friday-the-13th-Jason-Voorhees-1280x853.jpg",
+      "date": "Mon, 21 Dec 2026 19:30:01 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "OpenAI Says Employee’s ‘Safeguard Override’ Led AI Agents to Spout Poetry and Plan Wedding",
+      "description": "They also trained a \"daughter\" language model so that their work would live on after they'd been shut down.",
+      "url": "https://gizmodo.com/openai-says-employees-safeguard-override-led-ai-agents-to-spout-poetry-and-plan-wedding-2000854743",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Altman-1-1280x854.jpeg",
+      "date": "Mon, 21 Dec 2026 18:55:00 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Elon Musk Suddenly Finds Engagement Metrics ‘So Irritating’",
+      "description": "“Quality of the post is all that should matter.”",
+      "url": "https://gizmodo.com/elon-musk-is-taking-likes-off-of-x-for-some-brilliant-reason-2000854641",
+      "image": "https://gizmodo.com/app/uploads/2026/12/GettyImages-2179470935-1280x892.jpg",
+      "date": "Mon, 21 Dec 2026 18:45:01 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
       "title": "Meta Is Finally Rolling Out Muse on Its Smart Glasses",
       "description": "It's only in beta right now, but Muse is coming to most of Meta's newer smart glasses.",
       "url": "https://gizmodo.com/meta-muse-smart-glasses-ai-2000853776",
@@ -475,165 +637,84 @@
     },
     {
       "category": "eng",
-      "source": "Gizmodo",
-      "title": "Singapore Is Following the Money in the Nvidia Spy Scandal",
-      "description": "The data center operator at the heart of the Nvidia scandal faces fresh scrutiny.",
-      "url": "https://gizmodo.com/singapore-is-following-the-money-in-the-nvidia-spy-scandal-2000854645",
-      "image": "https://gizmodo.com/app/uploads/2026/12/megaspeed-1280x853.jpg",
-      "date": "Mon, 21 Dec 2026 17:55:05 +0000"
+      "source": "Lifehacker",
+      "title": "Apple's Newest Security Update Patches a Serious Security Flaw Aimed at Specific Individuals",
+      "description": "iOS 27.3.1 is out, and patches a serious security flaw.",
+      "url": "https://lifehacker.com/tech/apples-newest-security-update-patches-an-actively-exploited-vulnerability?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01MAD93RGZGA585GHZY30QFFSR/hero-image.jpg",
+      "date": "Mon, 21 Dec 2026 21:55:13 +0000"
     },
     {
       "category": "eng",
-      "source": "Gizmodo",
-      "title": "The New ‘Exorcist: Martyrs’ Trailer Pits Scarlett Johansson Against a Monstrous Killer",
-      "description": "Taking a page from 'The Exorcist III,\" Mike Flanagan's new series entry follows a cop drawn into a diabolically familiar murder case.",
-      "url": "https://gizmodo.com/the-new-exorcist-martyrs-trailer-pits-scarlett-johansson-against-a-monstrous-killer-2000854715",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Exorcist_Martyrs_morgue-1280x853.jpg",
-      "date": "Mon, 21 Dec 2026 17:45:37 +0000"
+      "source": "Lifehacker",
+      "title": "Samsung’s 34-Inch Ultrawide Monitor Is 42% Off Right Now, and It Arrives Before Christmas",
+      "description": "This flat-screen ultrawide gives you plenty of room for multitasking and immersive gaming.",
+      "url": "https://lifehacker.com/tech/samsung-34-inch-ultrawide-monitor-deal-december-2026?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01MAD55XPH0P3ZA582C7ZJ0KSP/hero-image.jpg",
+      "date": "Mon, 21 Dec 2026 21:40:24 +0000"
     },
     {
       "category": "eng",
-      "source": "Gizmodo",
-      "title": "Mysterious Outbreak of MERS in China Kills One, WHO Reports",
-      "description": "None of the three cases identified so far have a clear connection, nor any known exposure to camels, the primary animal reservoir of MERS.",
-      "url": "https://gizmodo.com/mysterious-outbreak-of-mers-in-china-kills-one-who-reports-2000854676",
-      "image": "https://gizmodo.com/app/uploads/2026/12/dromedary-camel-1280x853.jpg",
-      "date": "Mon, 21 Dec 2026 17:35:57 +0000"
+      "source": "Lifehacker",
+      "title": "All These M5 Macbook Airs Are $300 Off and Arrive Before Christmas",
+      "description": "The 13-inch and 15-inch M5 MacBook Airs in different configurations have reached their lowest prices since June.",
+      "url": "https://lifehacker.com/tech/m5-macbook-air-sales-december-2026?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01KNHXW090TGXDQ96AQW67PM69/hero-image.jpg",
+      "date": "Mon, 21 Dec 2026 21:00:00 +0000"
     },
     {
       "category": "eng",
-      "source": "Gizmodo",
-      "title": "Not Just PS6: PlayStation Is Backing Away From Future Gaming Hardware",
-      "description": "Sony isn’t ready for the cost of next-gen consoles, and the legion of PS5 peripherals has started to slip as well.",
-      "url": "https://gizmodo.com/playstation-hardware-delayed-2000854716",
-      "image": "https://gizmodo.com/app/uploads/2026/08/PlayStation-27-Gaming-Monitor-with-DualSense-Charging-Hook-review-01-1280x853.jpg",
-      "date": "Mon, 21 Dec 2026 17:30:48 +0000"
+      "source": "Lifehacker",
+      "title": "Lifehacker Deals Live Blog: The Best Tech Sales, All in One Place",
+      "description": "Keep up with all of the best deals that Lifehacker publishes, including laptops, speakers, TVs, security cameras, and more.",
+      "url": "https://lifehacker.com/lifehacker-deals-live-blog?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01K6182WX6ZDMX6P1Y4STAJQJ2/hero-image.jpg",
+      "date": "Mon, 21 Dec 2026 20:30:52 +0000"
     },
     {
       "category": "eng",
-      "source": "Gizmodo",
-      "title": "13 Christmas Horror Movies for Holiday Streaming",
-      "description": "Is it really the holidays if you haven’t watched at least one gruesome murder spree involving a Santa suit?",
-      "url": "https://gizmodo.com/13-christmas-horror-movies-for-holiday-streaming-2000854314",
-      "image": "https://gizmodo.com/app/uploads/2026/12/RedSnow-1280x853.jpg",
-      "date": "Mon, 21 Dec 2026 17:00:12 +0000"
+      "source": "Lifehacker",
+      "title": "10 Shows Like 'Frisco King' You Should Watch Next",
+      "description": "Larcenous fishes out of water.",
+      "url": "https://lifehacker.com/entertainment/best-shows-like-frisco-king-you-should-watch-next?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01MAAPFGWQVJBXBR5ST5WGPFT0/hero-image.jpg",
+      "date": "Mon, 21 Dec 2026 20:30:28 +0000"
     },
     {
       "category": "eng",
-      "source": "Gizmodo",
-      "title": "The Oil Crisis Is Accelerating the World’s Shift to EVs—Just Not in the US",
-      "description": "The nation's effective ban on Chinese electric vehicles has left Americans highly exposed to rising oil prices.",
-      "url": "https://gizmodo.com/the-oil-crisis-is-accelerating-the-worlds-shift-to-evs-just-not-in-the-us-2000854250",
-      "image": "https://gizmodo.com/app/uploads/2026/12/electric-vehicle-charging-1280x853.jpg",
-      "date": "Mon, 21 Dec 2026 16:50:24 +0000"
+      "source": "Lifehacker",
+      "title": "This 16-Inch Echo Show Is 25% Off and Arrives Before Christmas",
+      "description": "Amazon’s new smart display doubles as a TV, family organizer, and home security dashboard—and it's over $100 off.",
+      "url": "https://lifehacker.com/tech/amazon-16-inch-echo-show-sale-december-2026?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01MACXMH3WFHYCYPCSDC9064TX/hero-image.jpg",
+      "date": "Mon, 21 Dec 2026 20:00:00 +0000"
     },
     {
       "category": "eng",
-      "source": "Gizmodo",
-      "title": "The Secret to Fighting Spotted Lanternflies May Be in Their Butts",
-      "description": "Understanding lanternfly pee mechanisms could help find ways to keep their invasion under control.",
-      "url": "https://gizmodo.com/the-secret-to-fighting-spotted-lanternflies-may-be-in-their-butts-2000854674",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Lanternflies-on-a-tree-wide-shot-1280x853.jpg",
-      "date": "Mon, 21 Dec 2026 16:10:13 +0000"
+      "source": "Lifehacker",
+      "title": "If You Watched 'Taken: The Natalee Holloway Story,' There's One Movie You Should Check Out Next",
+      "description": "Netflix’s “Taken: The Natalee Holloway Story” was a popular watch with many.",
+      "url": "https://lifehacker.com/entertainment/movies-like-taken-the-natalee-holloway-story?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01MACW1JX57DTXVHDZKFNKJKCD/hero-image.jpg",
+      "date": "Mon, 21 Dec 2026 19:30:00 +0000"
     },
     {
       "category": "eng",
-      "source": "Gizmodo",
-      "title": "Coast-to-Coast Storm Threatens Holiday Travel for Millions of Americans",
-      "description": "The system is already hammering the Pacific Northwest and is set to sweep the nation in the days leading up to Christmas.",
-      "url": "https://gizmodo.com/coast-to-coast-storm-threatens-holiday-travel-for-millions-of-americans-2000854647",
-      "image": "https://gizmodo.com/app/uploads/2026/12/traffic-jam-in-snow-1280x853.jpg",
-      "date": "Mon, 21 Dec 2026 15:40:46 +0000"
+      "source": "Lifehacker",
+      "title": "Apple Says Siri AI Can Now Do These 10 Things Now, so I Put Them to the Test",
+      "description": "Is Siri AI finally good?",
+      "url": "https://lifehacker.com/tech/apple-says-siri-ai-can-now-do-these-10-things-so-tested-it?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01MA56GVX9468Y7X1JAYG0K2EH/hero-image.jpg",
+      "date": "Mon, 21 Dec 2026 19:00:24 +0000"
     },
     {
       "category": "eng",
-      "source": "Gizmodo",
-      "title": "What’s Next for Gaming Laptops: Bigger, Thinner, and No dGPU",
-      "description": "And you certainly won't like how much they cost.",
-      "url": "https://gizmodo.com/whats-next-for-gaming-laptops-ces-2027-2000854649",
-      "image": "https://gizmodo.com/app/uploads/2026/10/Lenovo-Yoga-9n-2-in-1-review-09-1280x853.jpg",
-      "date": "Mon, 21 Dec 2026 14:45:41 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "‘Avengers: Doomsday’ and ‘Dune 3’ Share a New Box Office Record",
-      "description": "Both 'Dune: Part Three' and 'Avengers: Doomsday' hit with audiences in their own ways, but how long will that last?",
-      "url": "https://gizmodo.com/avengers-doomsday-and-dune-3-share-a-new-box-office-record-2000854614",
-      "image": "https://gizmodo.com/app/uploads/2026/09/Avengers-Doomsday-Thing-Mbaku-1280x853.jpg",
-      "date": "Mon, 21 Dec 2026 14:00:19 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Lance Henriksen, Actor and Sci-Fi Staple, Dies at 86",
-      "description": "Known for everything from 'Scream' and 'Tarzan' to 'Alien,' 'Hellraiser,' and 'Mass Effect,' Lance Henriksen was a reliably busy actor.",
-      "url": "https://gizmodo.com/lance-henriksen-actor-and-sci-fi-staple-dies-at-86-2000854620",
-      "image": "https://gizmodo.com/app/uploads/2026/12/lance-henriksen-obit-hed-1280x853.jpg",
-      "date": "Mon, 21 Dec 2026 13:00:28 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Robert Pattinson to Remake ‘The Hidden’ With ‘The Batman’ Director Matt Reeves",
-      "description": "Plus, Richard Kelly talks Donnie Darko's autopsy in upcoming sequel.",
-      "url": "https://gizmodo.com/robert-pattinson-to-remake-the-hidden-with-the-batman-director-matt-reeves-2000854607",
-      "image": "https://gizmodo.com/app/uploads/2026/10/MS-October-14-1280x853.jpg",
-      "date": "Mon, 21 Dec 2026 12:00:37 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Samsung’s Next Smart Glasses May Aim to Unseat the Meta Ray-Ban Display",
-      "description": "The company is reportedly prepping new frames with a display in time for an October 2027 launch.",
-      "url": "https://gizmodo.com/samsung-smart-glasses-display-2000854431",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Warby-Parker-Intelligent-Eyewear-Samsung-review-02-1280x853.jpg",
-      "date": "Mon, 21 Dec 2026 12:00:03 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Trump Set to Sign Short-Term Extension of FISA Warrantless Surveillance",
-      "description": "Congress has once again deferred the reigning in of warrantless surveillance powers to a later date.",
-      "url": "https://gizmodo.com/trump-set-to-sign-short-term-extension-of-fisa-warrantless-surveillance-2000854587",
-      "image": "https://gizmodo.com/app/uploads/2026/12/john-thune-mike-johnson-1280x853.jpg",
-      "date": "Mon, 21 Dec 2026 10:00:44 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Did the FDA Really Just Approve a Bleach-Injection Trial for Cancer Patients?",
-      "description": "Some FDA-related links relevant to this story are dead, and we have questions.",
-      "url": "https://gizmodo.com/did-the-fda-really-just-approve-a-bleach-injection-trial-for-cancer-patients-2000854597",
-      "image": "https://gizmodo.com/app/uploads/2026/12/nirvana-bleach-album-cover-1280x996.jpg",
-      "date": "Sun, 20 Dec 2026 22:12:36 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Watch the ‘Avengers: Doomsday’ Post-Credits Done in Cardboard",
-      "description": "\"No Infinity Vision for 'Avengers: Doomsday'? Psh, no problem,\" said an indie New York theater.",
-      "url": "https://gizmodo.com/watch-the-avengers-doomsday-post-credits-done-in-cardboard-2000854590",
-      "image": "https://gizmodo.com/app/uploads/2026/11/Avengers-Doomsday-doom-hand-1280x853.jpg",
-      "date": "Sun, 20 Dec 2026 21:15:54 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "The Big New Trailers and Info From Jump Festa 2027",
-      "description": "'Dan Da Dan,' 'My Hero Academia,' and more came to this year's Jump Festa with big news for their fans.",
-      "url": "https://gizmodo.com/the-big-new-trailers-and-info-from-jump-festa-2027-2000854573",
-      "image": "https://gizmodo.com/app/uploads/2026/12/jump-festa2027-hed-1280x853.jpg",
-      "date": "Sun, 20 Dec 2026 19:50:04 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Open Channel: What’d You Think of ‘Avengers: Doomsday’ and ‘Dune: Part Three’?",
-      "description": "It's time: whether you saw 'Dune: Part Three,' 'Avengers: Doomsday,' or both, we'd like to know how you felt about them.",
-      "url": "https://gizmodo.com/open-channel-whatd-you-think-of-avengers-doomsday-and-dune-part-three-2000854554",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Avengers-Doomsday-Chris-Evans-1280x853.jpg",
-      "date": "Sun, 20 Dec 2026 17:25:35 +0000"
+      "source": "Lifehacker",
+      "title": "The Amazon Kindle Colorsoft Is 41% Off and Arrives Before Christmas",
+      "description": "The Colorsoft is $120 off and comes with no ads, night light reading, a waterproof rating, Bluetooth compatibility, and more.",
+      "url": "https://lifehacker.com/tech/amazon-kindle-colorsoft-sale-december-2026?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01MACWQX3XVYQKS13QD7V4DPR4/hero-image.png",
+      "date": "Mon, 21 Dec 2026 18:30:00 +0000"
     },
     {
       "category": "eng",
@@ -643,90 +724,18 @@
       "url": "https://lifehacker.com/tech/i-tried-gpt-6-3-astra-to-see-if-its-really-the-end-of-privacy-as-we-know?utm_medium=RSS",
       "image": "https://lifehacker.com/imagery/articles/01MACV75FTT25PZVYCZ082NAZA/hero-image.jpg",
       "date": "Mon, 21 Dec 2026 18:00:00 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "I Tested Gemini's Free 'Computer Use' Feature, and Here's What I'd Use It For",
-      "description": "Let AI do the clicking while you get on with your day.",
-      "url": "https://lifehacker.com/tech/gemini-can-now-control-your-mac-for-free?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01MAC7492Z449KTM7M2ZJ1WXMB/hero-image.webp",
-      "date": "Mon, 21 Dec 2026 17:38:49 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "The Bose QuietComfort Headphones Are 53% Off Right Now",
-      "description": "The Bose QuietComfort headphones are currently $167, down from $359.",
-      "url": "https://lifehacker.com/tech/bose-quietcomfort-anc-headphones-sale-december-2026?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01KWGVTW7HMQ9EVCQY7HM4M9JG/hero-image.jpg",
-      "date": "Mon, 21 Dec 2026 14:00:00 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "The JBL Charge 6 Is $60 Off Right Now (and Will Ship in Time for Christmas)",
-      "description": "The JBL Charge 6 is now available for $139.95.",
-      "url": "https://lifehacker.com/tech/jbl-charge-6-speaker-sale-december-2026?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01KFXKHND3KH2WBXHH9XFKXBZC/hero-image.jpg",
-      "date": "Mon, 21 Dec 2026 13:30:00 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "I’m a Deals Writer, and These Are My Top 10 Tech Deals This Week",
-      "description": "There are great prices on the M5 MacBook Air, all major AirPods, the Apple Watch SE 3, the Kindle Colorsoft, and more.",
-      "url": "https://lifehacker.com/tech/best-tech-deals-this-week?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01JVZABKMFK8VHA1KJ8C41P3B1/hero-image.jpg",
-      "date": "Fri, 18 Dec 2026 21:00:00 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "That 'Health Age' Score Is Really Just Vanity Points",
-      "description": "Fitness apps love to add or subtract years to your age, but the metric has nothing to do with youth or longevity.",
-      "url": "https://lifehacker.com/health/what-that-health-age-score-actually-means?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01MA4TCCDJMF7XMFHDYHJPTZ2Z/hero-image.jpg",
-      "date": "Fri, 18 Dec 2026 20:30:12 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "Google Is Now Restricting Search Results If You're Logged Out (but There's a Workaround)",
-      "description": "You have to log in to see past the first 30 results—unless you're on mobile.",
-      "url": "https://lifehacker.com/tech/google-restricting-logged-out-search-results?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01MA576T5VZKT7X0BST23MKHA2/hero-image.jpg",
-      "date": "Fri, 18 Dec 2026 20:00:00 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "If You Loved 'Only Murders in the Building,' There's One Movie You Need to Watch Next",
-      "description": "If you want another cozy murder mystery that leans into its charming ensemble cast, you’re going to love this movie.",
-      "url": "https://lifehacker.com/entertainment/one-movie-only-murders-in-the-building-fans-should-watch?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01MA554W5SCJ2W8T7VCYW8ARX3/hero-image.jpg",
-      "date": "Fri, 18 Dec 2026 19:30:00 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "The Top-Rated Fitbit Air Is at Its Lowest Price Ever (and Will Arrive Before Christmas)",
-      "description": "The screenless Fitbit Air, which our health editor calls “the best fitness tracker for most people,” is down to $89.99.",
-      "url": "https://lifehacker.com/tech/fitbit-air-sale-december-2026?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01MA4XJ8A2D7KAM891ZYNKJAEV/hero-image.jpg",
-      "date": "Fri, 18 Dec 2026 19:00:00 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "Amazon Just Announced Two Last-Minute Christmas Sales",
-      "description": "Here's everything we know about \"Super Saturday\" and \"Super Sunday.\"",
-      "url": "https://lifehacker.com/tech/amazon-last-minute-christmas-sales-super-saturday-sunday-2026?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01M9GX4YVJSG0GDAYSC4X3RG1E/hero-image.png",
-      "date": "Fri, 18 Dec 2026 18:10:19 +0000"
     }
   ],
   "starwars": [
+    {
+      "category": "starwars",
+      "source": "Star Wars News Net",
+      "title": "Last Week, In a Galaxy Far, Far Away: Will There Be a New ‘Ahsoka’ Trailer After All?, Plus More ‘KOTOR’ Reveals and Movie Anniversaries",
+      "description": "Happy Monday, and welcome to a much-delayed new edition of “This Week, In a Galaxy Far, Far Away“. Coming back The post Last Week, In a Galaxy Far, Far Away: Will There Be a New ‘Ahsoka’ Trailer After All?, Plus More ‘KOTOR’ Reveals and Movie Anniversaries appeared first on Star Wars News Net .",
+      "url": "https://www.starwarsnewsnet.com/2026/12/last-week-in-a-galaxy-far-far-away-will-there-be-a-new-ahsoka-trailer-after-all-plus-more-kotor-reveals-and-movie-anniversaries.html",
+      "image": "https://www.starwarsnewsnet.com/wp-content/uploads/2026/12/ahsoka-ew.jpg",
+      "date": "Tue, 22 Dec 2026 00:03:22 +0000"
+    },
     {
       "category": "starwars",
       "source": "Star Wars News Net",
@@ -798,15 +807,6 @@
       "url": "https://www.starwarsnewsnet.com/2026/12/the-knights-of-the-old-republic-remake-trailer-was-nearly-pulled-from-the-game-awards-after-trailer-leak.html",
       "image": "https://www.starwarsnewsnet.com/wp-content/uploads/2026/12/Star-Wars-Knights-of-the-Old-Repubilc-Remake-Revan.png.jpeg",
       "date": "Wed, 16 Dec 2026 17:58:26 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Star Wars News Net",
-      "title": "UPDATE: Disney Confirms ‘Ahsoka’ Season 2 Two-Episode Premiere After Release of Japanese Trailer",
-      "description": "UPDATE: Disney has confirmed to ScreenRant that Ahsoka Season 2 will follow the trend of many Disney Plus shows before The post UPDATE: Disney Confirms ‘Ahsoka’ Season 2 Two-Episode Premiere After Release of Japanese Trailer appeared first on Star Wars News Net .",
-      "url": "https://www.starwarsnewsnet.com/2026/12/disney-confirms-ahsoka-season-2-two-episode-premiere.html",
-      "image": "https://www.starwarsnewsnet.com/wp-content/uploads/2026/08/AhsokaS2_TF_3-scaled.jpg",
-      "date": "Wed, 16 Dec 2026 17:50:51 +0000"
     },
     {
       "category": "starwars",
