@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-23T15:57:08.965227+00:00",
+  "updated": "2026-12-23T21:12:19.540139+00:00",
   "mkd": [
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "Google бара најава за повеќе од три страници резултати на компјутер, дури и во приватен режим",
+      "description": "Кој пребарува на Google од компјутер без најава, сега може да ги види само првите три страници со резултати. При обид да се отвори четвртата, страницата се блокира со пораката „Sign in to verify you’re a human and see more results“, односно Google бара најава со сметка за да потврди дека корисникот е човек. Промената […]",
+      "url": "https://smartportal.mk/novosti/veb-i-bezbednost/google-bara-najava-za-poveke-od-tri-stranici-rezultati/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/cropped-view-man-using-laptop-Depositphotos_208504126_XL-150x150.webp",
+      "date": "Wed, 23 Dec 2026 18:28:18 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "Скриена поставка во iPhone сугерира нов изглед на Photos со најновите фотографии најгоре",
+      "description": "Кој во Photos на iPhone ги бара најновите фотографии, ги наоѓа на дното од галеријата. Тоа можеби наскоро ќе се смени, бидејќи во iOS е пронајдена скриена поставка што го превртува редоследот. Откритието го објави pdfu на X, корисник што објавува неофицијални информации за Apple. Според него, Apple тестира редизајн на Library делот во кој […]",
+      "url": "https://smartportal.mk/novosti/softver-prog/skriena-iphone-postavka-sugerira-nov-izgled-na-photos/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/photos-app-icon-on-apple-Depositphotos_440712724_XL.webp",
+      "date": "Wed, 23 Dec 2026 18:14:05 +0000"
+    },
     {
       "category": "mkd",
       "source": "SmartPortal",
@@ -72,24 +90,6 @@
       "url": "https://smartportal.mk/novosti/nauka-istrazuvanja/spacex-za-prvpat-gi-fati-dvata-dela-na-starship/",
       "image": "https://smartportal.mk/wp-content/uploads/2026/12/spacex-starship-12-150x150.webp",
       "date": "Wed, 23 Dec 2026 10:00:24 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Bitwarden го претстави новиот дизајн на апликациите со ново странично мени и заедничко пребарување",
-      "description": "Bitwarden, еден од најпознатите менаџери за лозинки со отворен код, доби нов дизајн на веб-апликацијата, додатокот за прелистувачите и апликацијата за компјутер. Компанијата деновиве го промовира и на X, со порака дека ставките сега полесно се наоѓаат. Најголемата промена е во страничното мени, кое ги одделува личните ставки, споделената содржина и закачените папки. Пребарувањето е […]",
-      "url": "https://smartportal.mk/novosti/servisi/bitwarden-go-pretstavi-noviot-dizajn/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/HaKKmtmXQAERmkW-150x150.webp",
-      "date": "Wed, 23 Dec 2026 09:29:13 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Microsoft бара од корисниците на Copilot да се најават за да ги зачуваат старите разговори",
-      "description": "Корисниците на Copilot со лична сметка имаат рок до 31 декември да се најават во новата верзија на апликацијата, ако сакаат да ги задржат старите разговори и содржини што ги исполнуваат условите за пренос. Според страницата за поддршка на Microsoft, она што нема да се пренесе од претходниот Copilot дотогаш, подоцна нема да може да […]",
-      "url": "https://smartportal.mk/novosti/ai/microsoft-bara-od-korisnicite-na-copiloto-da-se-najavat/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/08/Depositphotos_695790666_XL-f-150x150.webp",
-      "date": "Wed, 23 Dec 2026 08:53:00 +0000"
     },
     {
       "category": "mkd",
@@ -458,6 +458,177 @@
     {
       "category": "eng",
       "source": "Gizmodo",
+      "title": "Jensen Huang Gives Us a Timely Reminder About Drinking at Work Events",
+      "description": "Stop at two. And if you recently had an affair with an intelligence asset for an adversarial country, maybe stick to club soda.",
+      "url": "https://gizmodo.com/jensen-huang-gives-us-a-timely-reminder-about-drinking-at-work-events-2000856373",
+      "image": "https://gizmodo.com/app/uploads/2026/12/jensen-huang-1280x853.jpg",
+      "date": "Wed, 23 Dec 2026 21:10:55 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "M. Night Shyamalan Has a Mysterious New Movie in the Works",
+      "description": "'Remain' arrives in early 2027, but the genre master already has something else cooking for fall 2028.",
+      "url": "https://gizmodo.com/m-night-shyamalan-has-a-mysterious-new-movie-in-the-works-2000856467",
+      "image": "https://gizmodo.com/app/uploads/2026/11/Remain_Jake_Gyllenhaal-2-1280x853.jpg",
+      "date": "Wed, 23 Dec 2026 21:00:06 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "‘Avengers: Secret Wars’ Is Going to Be ‘High Fantasy’",
+      "description": "The film's directors tease how the end credit scene of 'Avengers: Doomsday' sets the stage for the December 2027 sequel.",
+      "url": "https://gizmodo.com/avengers-secret-wars-is-going-to-be-high-fantasy-2000856344",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Avengers-Doomsday-doom-dolby-1280x853.jpg",
+      "date": "Wed, 23 Dec 2026 20:00:32 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Insufferably Smug AI Advocate Steals Game to Ridicule Developer’s Refusal to Use AI",
+      "description": "\"Pure low effort.\"",
+      "url": "https://gizmodo.com/insufferably-smug-ai-advocate-steals-game-to-ridicule-developers-refusal-to-use-ai-2000855434",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Super-Polygon-Grand-Prix-1280x853.png",
+      "date": "Wed, 23 Dec 2026 19:55:55 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "A ‘Massive’ Bomb Cyclone May Slam the East Coast Early Next Week",
+      "description": "Another highly impactful system could come on the heels of this week's super-soaker.",
+      "url": "https://gizmodo.com/a-massive-bomb-cyclone-may-slam-the-east-coast-early-next-week-2000856198",
+      "image": "https://gizmodo.com/app/uploads/2026/12/bomb-cyclone-1280x853.jpg",
+      "date": "Wed, 23 Dec 2026 19:45:51 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "PlayStation Pulse Wireless Headset Review: Lonely PS5 Gaming at Its Best",
+      "description": "'GTA VI' with the PlayStation Pulse can feel more premium than $100 implies, but this gaming headset is terrible for talking with friends.",
+      "url": "https://gizmodo.com/playstation-pulse-wireless-headset-review-2000856289",
+      "image": "https://gizmodo.com/app/uploads/2026/12/PlayStation-Pulse-Elite-Wireless-Headset-review-04-1280x853.jpg",
+      "date": "Wed, 23 Dec 2026 19:00:43 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Open Channel: Who Wins, Batman With Prep Time or Off-Screen Doctor Doom?",
+      "description": "Who you got?",
+      "url": "https://gizmodo.com/avengers-doomsday-the-batman-dr-doom-bruce-wayne-prep-time-off-screen-2000856263",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Doomsday-The-Batman-Robert-Pattinson-Robert-Downey-Jr-1280x853.jpg",
+      "date": "Wed, 23 Dec 2026 19:00:15 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Physicist Says the Early Universe May Have Created Its Own Time Machines",
+      "description": "The chaos of the baby universe let some really weird stuff pass.",
+      "url": "https://gizmodo.com/physicist-says-the-early-universe-may-have-created-its-own-time-machines-2000855761",
+      "image": "https://gizmodo.com/app/uploads/2025/10/universe-cosmic-knots-antimatter-matter-asymmetry-string-theory-e1761249445595-1280x853.jpg",
+      "date": "Wed, 23 Dec 2026 18:30:24 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Banks in Canada Run Out of Cash After Government Warns AI Could Hobble Financial System",
+      "description": "Your stack of $100 bills will be less useful than $5 and $10 notes in an AI apocalypse.",
+      "url": "https://gizmodo.com/banks-in-canada-run-out-of-cash-after-government-warns-ai-could-hobble-financial-system-2000856257",
+      "image": "https://gizmodo.com/app/uploads/2026/12/canada-cash-atm-1280x853.jpg",
+      "date": "Wed, 23 Dec 2026 18:15:15 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "PlayStation Wants to ‘Predict’ Your Controller Inputs—Whatever That Means",
+      "description": "It’s the kind of tech that makes more sense for streaming than consoles.",
+      "url": "https://gizmodo.com/playstation-controller-input-prediction-2000856210",
+      "image": "https://gizmodo.com/app/uploads/2026/08/PlayStation-27-Gaming-Monitor-with-DualSense-Charging-Hook-review-02-1280x853.jpg",
+      "date": "Wed, 23 Dec 2026 18:00:32 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "No, ‘Avengers: Doomsday’ Didn’t Cut Any Crucial Scenes",
+      "description": "Directors Joe and Anthony Russo recently addressed speculation that questions raised by the movie could be answered by deleted scenes.",
+      "url": "https://gizmodo.com/no-avengers-doomsday-didnt-cut-any-crucial-scenes-2000856292",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Avengers-Doomsday-McKellen-Magneto-1280x853.jpg",
+      "date": "Wed, 23 Dec 2026 18:00:22 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Tech Bros Are So Worried About the Future They’re Hiring Witches",
+      "description": "It's a great time to be an Etsy witch.",
+      "url": "https://gizmodo.com/tech-bros-are-so-worried-about-the-future-theyre-hiring-witches-2000856093",
+      "image": "https://gizmodo.com/app/uploads/2026/12/tarot-cards-1280x853.jpg",
+      "date": "Wed, 23 Dec 2026 17:50:38 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "The Dumbest Gadget of the Year Is Now Stupid Expensive",
+      "description": "No friends and family rates for Friend's cringey AI pendant.",
+      "url": "https://gizmodo.com/friend-ai-pendant-price-subscription-2000856103",
+      "image": "https://gizmodo.com/app/uploads/2026/12/friend-ai-pendant-1280x853.jpg",
+      "date": "Wed, 23 Dec 2026 17:30:08 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Sure, Why Not, Have a Motorola AI Necklace With a 4K Camera",
+      "description": "Creepy or not, Motorola is diving headfirst into AI pendants and necklaces.",
+      "url": "https://gizmodo.com/moto-ai-pin-wearable-camera-leak-2000856134",
+      "image": "https://gizmodo.com/app/uploads/2024/05/96613f488d13fb1887f504571078a995-1024x576.jpg",
+      "date": "Wed, 23 Dec 2026 17:15:51 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "The Backlash Against AI Slop Is Growing Among Young Americans",
+      "description": "More than half of 18- to 24-year-olds surveyed say they refuse to engage with AI-generated content.",
+      "url": "https://gizmodo.com/young-people-oppose-ai-content-survey-2000856106",
+      "image": "https://gizmodo.com/app/uploads/2026/12/fruit-love-island-1280x852.jpg",
+      "date": "Wed, 23 Dec 2026 17:15:28 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Watch Out, Gents: These Common Diabetes Drugs May Be Trouble for Your Foreskin",
+      "description": "New research has found a link between taking a SGLT2i and developing a tightening foreskin in uncircumcised men.",
+      "url": "https://gizmodo.com/watch-out-gents-these-common-diabetes-drugs-may-be-trouble-for-your-foreskin-2000856171",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Man-grabbing-crotch-1280x853.jpg",
+      "date": "Wed, 23 Dec 2026 17:10:44 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "The Best Sci-Fi, Fantasy, and Horror Films of 2026",
+      "description": "From superheroes and aliens to Gods, monsters, and rocks, here are our picks for the best genre films of the year.",
+      "url": "https://gizmodo.com/the-best-sci-fi-fantasy-and-horror-films-of-2026-2000854286",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Best-Movies-2026-1280x853.jpg",
+      "date": "Wed, 23 Dec 2026 17:00:49 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Mathematicians Built 2 ‘Impossible’ Dice That Always Roll to the Same Side",
+      "description": "From the bright minds that brought us the gömböc and Bille now come a pair of equally puzzling objects.",
+      "url": "https://gizmodo.com/mathematicians-built-2-impossible-dice-that-always-roll-to-the-same-side-2000856138",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Domokos-icosahedron-monostable-free-movement-1280x853.jpg",
+      "date": "Wed, 23 Dec 2026 16:40:39 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "California’s Record-Breaking King Tides Are Back, Threatening Floods on Christmas",
+      "description": "Exceptionally high tides will coincide with a storm that could exacerbate flooding in some areas.",
+      "url": "https://gizmodo.com/californias-record-breaking-king-tides-are-back-threatening-floods-on-christmas-2000856095",
+      "image": "https://gizmodo.com/app/uploads/2026/12/king-tides-california-1280x853.jpg",
+      "date": "Wed, 23 Dec 2026 16:05:40 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
       "title": "Did Colossal Biosciences Misrepresent Its ‘Dire Wolf’ Genetic Engineering? Here’s What We Know",
       "description": "The New York Times and ‘de-extinction’ startup Colossal Biosciences have accused each other of errors, omissions, and misrepresentations. So, who’s correct?",
       "url": "https://gizmodo.com/did-colossal-biosciences-misrepresent-its-dire-wolf-genetic-engineering-heres-what-we-know-2000855822",
@@ -466,174 +637,39 @@
     },
     {
       "category": "eng",
-      "source": "Gizmodo",
-      "title": "‘3 Body Problem’ Season 2 Trailer Shows the Beginning of the Endgame",
-      "description": "The Netflix series based on Liu Cixin's epic sci-fi novel trilogy returns January 14.",
-      "url": "https://gizmodo.com/3-body-problem-season-2-trailer-shows-the-beginning-of-the-endgame-2000855528",
-      "image": "https://gizmodo.com/app/uploads/2026/12/3BodyProblem_s2-1280x853.jpg",
-      "date": "Wed, 23 Dec 2026 15:30:25 +0000"
+      "source": "Lifehacker",
+      "title": "10 of the Best 'Dirty' Secret Santa Gifts",
+      "description": "Just raunchy enough to get a little gasp, but still stay on the nice list.",
+      "url": "https://lifehacker.com/work/best-dirty-secret-santa-gifts?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01MAJ8XRM5DJNP0VGDKSSD3MZ8/hero-image.jpg",
+      "date": "Wed, 23 Dec 2026 20:30:37 +0000"
     },
     {
       "category": "eng",
-      "source": "Gizmodo",
-      "title": "‘Werwulf’ May Be the World’s First Bleak-Buster",
-      "description": "Aaron Taylor-Johnson, Lily-Rose Depp, and Willem Dafoe star in the harrowing film from Robert Eggers.",
-      "url": "https://gizmodo.com/werwulf-review-robert-eggers-movie-film-aaron-taylor-johnson-2000851419",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Werwulf-movie-review-1280x853.jpg",
-      "date": "Wed, 23 Dec 2026 15:00:48 +0000"
+      "source": "Lifehacker",
+      "title": "Proton Now Offers a Private Alternative to Google Translate",
+      "description": "Proton Translate seems like a viable (and private) alternative to other translation apps.",
+      "url": "https://lifehacker.com/tech/proton-now-offers-a-private-alternative-to-google-translate?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01MAJ40S9M257R6AT1SWMPXPDC/hero-image.webp",
+      "date": "Wed, 23 Dec 2026 19:30:00 +0000"
     },
     {
       "category": "eng",
-      "source": "Gizmodo",
-      "title": "All Hell Breaks Loose in the First Trailer for Curry Barker’s ‘Anything but Ghosts’",
-      "description": "'Anything But Ghosts,' starring David Harbour, Aaron Paul, and Bryce Dallas Howard, sees a trio of con-men ghost hunters get in way over their heads.",
-      "url": "https://gizmodo.com/curry-barker-obsession-anything-but-ghosts-trailer-2000856096",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Anything-But-Ghosts-Curry-Barker-Chris-Reinacher-Cooper-Tomlinson-1280x855.jpg",
-      "date": "Wed, 23 Dec 2026 14:39:59 +0000"
+      "source": "Lifehacker",
+      "title": "If You Loved 'From,' There's One Movie You Need to Watch Next",
+      "description": "If you’re craving more of what “From” is serving up, I've got the movie for you.",
+      "url": "https://lifehacker.com/entertainment/movies-like-from?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01MAJ0W3SAG853MJ1RSTED8PAY/hero-image.jpg",
+      "date": "Wed, 23 Dec 2026 18:30:00 +0000"
     },
     {
       "category": "eng",
-      "source": "Gizmodo",
-      "title": "Kevin Feige Promises the MCU Will Be Simple Again Post-‘Secret Wars’",
-      "description": "2028's 'X-Men,' 'Ghost Rider,' and 'Black Panther III' will all be set in the same, singular universe.",
-      "url": "https://gizmodo.com/kevin-feige-promises-the-mcu-will-be-simple-again-post-secret-wars-2000855774",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Feige-Downey-Doomsday-premiere-1280x853.jpg",
-      "date": "Wed, 23 Dec 2026 13:30:15 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Could ‘Iron Man 4’ Be in the Works at Marvel?",
-      "description": "Plus, a new clip from Jeremy Saulnier's 'Slayground.'",
-      "url": "https://gizmodo.com/could-iron-man-4-be-in-the-works-at-marvel-2000855678",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Iron-Man-ms-1280x853.jpg",
-      "date": "Wed, 23 Dec 2026 12:00:40 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Trump May Veto Unanimously-Passed AI Chip Export Control Bill, Because That Worked With the Epstein Files, Right?",
-      "description": "The things Trump will do for Nvidia's stock price.",
-      "url": "https://gizmodo.com/trump-may-veto-unanimously-passed-ai-chip-export-control-bill-because-that-worked-with-the-epstein-files-right-2000855840",
-      "image": "https://gizmodo.com/app/uploads/2026/11/TrumpandHuang-1280x853.jpg",
-      "date": "Wed, 23 Dec 2026 05:27:41 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Anthropic Publishes Notes on Bitcoin’s Potential Cryptography Upgrade and Zcash Praise",
-      "description": "The AI lab behind some of the vague cryptography warnings rattling Bitcoin is now publishing notes on a potential upgrade path for the crypto network.",
-      "url": "https://gizmodo.com/anthropic-publishes-notes-on-bitcoins-potential-cryptography-upgrade-and-zcash-praise-2000855777",
-      "image": "https://gizmodo.com/app/uploads/2026/06/Anthropic-1280x853.jpg",
-      "date": "Wed, 23 Dec 2026 03:17:15 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Grammarly Settles With Authors Who Sued It for Creating AI Doppelgangers Without Permission",
-      "description": "Its much-maligned \"expert review\" feature used the names and writing styles of numerous authors, none of whom were asked for consent or even notified.",
-      "url": "https://gizmodo.com/grammarly-settles-with-authors-who-sued-it-for-creating-ai-doppelgangers-without-permission-2000855819",
-      "image": "https://gizmodo.com/app/uploads/2026/03/Shishir-Mehrotra-CEO-of-Grammarly-1280x853.jpg",
-      "date": "Wed, 23 Dec 2026 02:37:48 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "S&P Downgrades Nvidia to AA-, Warns It May Go Lower If Investigators Find More Dirt",
-      "description": "Nvidia has \"deficiencies in executive oversight, management accountability, and risk management,\" S&P Global Ratings wrote.",
-      "url": "https://gizmodo.com/sp-downgrades-nvidia-to-aa-warns-it-may-go-lower-if-investigators-find-more-dirt-2000855791",
-      "image": "https://gizmodo.com/app/uploads/2026/11/Nvidia-1280x853.jpg",
-      "date": "Wed, 23 Dec 2026 01:05:15 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Lauren Boebert Says She’s Not Making Foot Fetish Content After Resigning From Congress",
-      "description": "\"Of course\" there have been bare feet requests, Boebert said.",
-      "url": "https://gizmodo.com/lauren-boebert-says-shes-not-making-foot-fetish-content-after-resigning-from-congress-2000855638",
-      "image": "https://gizmodo.com/app/uploads/2026/12/lauren-boebert-makeup-cameo-1280x853.jpg",
-      "date": "Tue, 22 Dec 2026 23:52:48 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "The Secret Trail of Crypto Payments to Trump Is Finally Coming Into Focus",
-      "description": "A ProPublica investigation traced hundreds of millions of dollars in crypto payments to wallets linked to Trump and his family, revealing how money from investors flowed into their accounts.",
-      "url": "https://gizmodo.com/the-secret-trail-of-crypto-payments-to-trump-is-finally-coming-into-focus-2000855771",
-      "image": "https://gizmodo.com/app/uploads/2026/12/donald-eric-trump-crypto-1280x853.jpg",
-      "date": "Tue, 22 Dec 2026 23:26:26 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Palantir Co-Founder Joe Lonsdale Says Company Was Built to Gain ‘Unfair Leverage’ Over Islam",
-      "description": "Saying the quiet part out loud.",
-      "url": "https://gizmodo.com/palantir-co-founder-joe-lonsdale-says-company-was-built-to-gain-unfair-leverage-over-islam-2000855445",
-      "image": "https://gizmodo.com/app/uploads/2022/09/96f61bb34289cffb20d6f3e9a666ca38-1024x576.jpg",
-      "date": "Tue, 22 Dec 2026 22:56:57 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "AI Safety Watchdog Warns Humans Cannot Fully Account for All the Risks of AI Misalignment",
-      "description": "Well, that's promising.",
-      "url": "https://gizmodo.com/ai-safety-watchdog-warns-humans-cannot-fully-account-for-all-the-risks-of-ai-misalignment-2000855673",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Anthropic-1280x853.jpeg",
-      "date": "Tue, 22 Dec 2026 22:30:37 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "With Muse Network, Meta Brings Its Social Media Playbook to AI Agents",
-      "description": "Zuckerberg is hoping to dominate the AI market with “billions of Muses” working on behalf of individuals and businesses.",
-      "url": "https://gizmodo.com/with-muse-network-meta-brings-its-social-media-playbook-to-ai-agents-2000855709",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Muse-1280x853.jpeg",
-      "date": "Tue, 22 Dec 2026 22:15:43 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Alleged Leader of Hacking Group Behind FBI Breach Accused of Plotting to Murder Google Security Researcher",
-      "description": "U.S. prosecutors have also unsealed separate charges against two other alleged ShinyHunters members.",
-      "url": "https://gizmodo.com/alleged-leader-of-hacking-group-behind-fbi-breach-accused-of-plotting-to-murder-google-security-researcher-2000855407",
-      "image": "https://gizmodo.com/app/uploads/2026/10/fbi-jacket-letters-1280x853.jpg",
-      "date": "Tue, 22 Dec 2026 22:00:10 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Google Tries To Find Its Way Out of a Self-Inflicted AI Monetization Problem",
-      "description": "Google is testing new ad formats in AI Overviews and AI Mode to convince you to click on sponsored products.",
-      "url": "https://gizmodo.com/google-tries-to-find-its-way-out-of-a-self-inflicted-ai-monetization-problem-2000855265",
-      "image": "https://gizmodo.com/app/uploads/2026/12/ai-mode-1280x853.jpg",
-      "date": "Tue, 22 Dec 2026 21:30:32 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "People Wore a Robotic Extra Thumb for a Week. Here’s What It Did to Their Brains",
-      "description": "New research finds that people and their brains can incorporate indirect sensory information from a robotic thumb with relative ease.",
-      "url": "https://gizmodo.com/people-wore-a-robotic-extra-thumb-for-a-week-heres-what-it-did-to-their-brains-2000855348",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Third-Thumb-1280x853.jpg",
-      "date": "Tue, 22 Dec 2026 21:10:25 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "A Bill to Ban Prediction Market Bets on Death and War Awaits Trump’s Signature",
-      "description": "Now how do we ban the rest of it?",
-      "url": "https://gizmodo.com/a-bill-to-ban-prediction-market-bets-on-death-and-war-awaits-trumps-signature-2000855409",
-      "image": "https://gizmodo.com/app/uploads/2026/03/PredictionMarkets-1280x853.jpg",
-      "date": "Tue, 22 Dec 2026 21:00:50 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Everything We Noticed in the ‘Legend of Zelda’ Movie Trailer",
-      "description": "From classic characters and worlds to new wrinkles in the story, here's our breakdown of the highly anticipated Nintendo adaptation.",
-      "url": "https://gizmodo.com/everything-we-noticed-in-the-legend-of-zelda-trailer-2000855441",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Zelda-Trailer-Breakdown-1280x853.jpg",
-      "date": "Tue, 22 Dec 2026 20:30:04 +0000"
+      "source": "Lifehacker",
+      "title": "The Best VPN and Security Gifts You Can Buy for Someone Who Values Privacy",
+      "description": "From VPN codes to physical 2FA keys, these privacy tools make for great gifts.",
+      "url": "https://lifehacker.com/tech/best-vpn-and-security-gifts-to-buy?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01MAHT25NNFEGYVHGG7VM0PKHY/hero-image.png",
+      "date": "Wed, 23 Dec 2026 17:00:00 +0000"
     },
     {
       "category": "eng",
@@ -688,45 +724,18 @@
       "url": "https://lifehacker.com/health/health-resolutions-for-2027-that-have-nothing-to-do-with-weight-loss?utm_medium=RSS",
       "image": "https://lifehacker.com/imagery/articles/01KDNWAVK5DENGQQF5GXQXECYP/hero-image.png",
       "date": "Tue, 22 Dec 2026 20:00:00 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "X Is Down for Everyone",
-      "description": "If X isn't working for you, you're not alone.",
-      "url": "https://lifehacker.com/tech/x-is-down-for-everyone?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01MAFJ19E293BB3C3TSAEZZT41/hero-image.jpg",
-      "date": "Tue, 22 Dec 2026 19:06:17 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "If You Loved 'Blade Runner 2099,' There's One Movie You Need to Watch Next",
-      "description": "Need more moody, replicant-powered sci-fi?",
-      "url": "https://lifehacker.com/entertainment/best-movie-for-fans-of-blade-runner-2099?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01MAFBFCASQZZ5ZNV1KZWYS81B/hero-image.jpg",
-      "date": "Tue, 22 Dec 2026 17:42:09 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "10 Shows Like 'The Hunting Wives' You Should Watch Next",
-      "description": "Even the drama is bigger in Texas.",
-      "url": "https://lifehacker.com/entertainment/best-shows-like-the-hunting-wives-to-watch-next?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01MACTAGYJMJ19ZTA9WH3M1PRR/hero-image.jpg",
-      "date": "Tue, 22 Dec 2026 17:14:44 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "You Can Now (Mostly) Disable AI Tools in Photoshop",
-      "description": "You can now turn generative AI off inside Adobe's image editor.",
-      "url": "https://lifehacker.com/tech/you-can-now-mostly-disable-ai-tools-in-photoshop?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01MAF5C73ZNY57QCHCA1W645MN/hero-image.jpg",
-      "date": "Tue, 22 Dec 2026 15:30:00 +0000"
     }
   ],
   "starwars": [
+    {
+      "category": "starwars",
+      "source": "Star Wars News Net",
+      "title": "‘Knights of the Old Republic II’ Remake “More Likely Than Not”, According to Saber CEO",
+      "description": "Approximately a year ago, it came out publicly that Lucasfilm Games and Aspyr had plans to remake Knights of the The post ‘Knights of the Old Republic II’ Remake “More Likely Than Not”, According to Saber CEO appeared first on Star Wars News Net .",
+      "url": "https://www.starwarsnewsnet.com/2026/12/knights-of-the-old-republic-ii-remake-more-likely-than-not-according-to-saber-ceo.html",
+      "image": "https://www.starwarsnewsnet.com/wp-content/uploads/2026/12/KOTOR2.jpg",
+      "date": "Wed, 23 Dec 2026 18:00:54 +0000"
+    },
     {
       "category": "starwars",
       "source": "Star Wars News Net",
@@ -798,15 +807,6 @@
       "url": "https://www.starwarsnewsnet.com/2026/12/eeko-dio-daki-star-wars-character-spotlight.html",
       "image": "https://www.starwarsnewsnet.com/wp-content/uploads/2026/04/Master-Daki-lightsaber-scaled-e1776689144659.png",
       "date": "Sat, 19 Dec 2026 17:01:00 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Star Wars News Net",
-      "title": "‘Star Wars: Starfighter’ Casts Adam Scott as RT-CH8 “Ratchet” Droid Sidekick",
-      "description": "Star Wars: Starfighter has revealed another one of its cast members – Severance actor Adam Scott will be voicing the The post ‘Star Wars: Starfighter’ Casts Adam Scott as RT-CH8 “Ratchet” Droid Sidekick appeared first on Star Wars News Net .",
-      "url": "https://www.starwarsnewsnet.com/2026/12/star-wars-starfighter-casts-adam-scott-as-rt-ch8-ratchet-droid-sidekick.html",
-      "image": "https://www.starwarsnewsnet.com/wp-content/uploads/2026/11/Star-Wars_-Starfighter-_9.png",
-      "date": "Sat, 19 Dec 2026 16:57:54 +0000"
     },
     {
       "category": "starwars",
@@ -901,6 +901,78 @@
     {
       "category": "starwars",
       "source": "Jedi News",
+      "title": "LEGO Star Wars Advent Calendar 2026 – Day 23",
+      "description": "We open the twenty-third and penultimate door of the LEGO Star Wars 2026 Advent Calendar (75456). The post LEGO Star Wars Advent Calendar 2026 – Day 23 appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/collecting/articles/lego-star-wars-advent-calendar-2026-day-23/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2026/11/LEGO-Star-Wars-Advent-DAY-23-26-300x201.jpg",
+      "date": "Wed, 23 Dec 2026 16:00:15 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Jedi News",
+      "title": "LEGO CITY and Marvel Advent Calendars 2026 – Day 23",
+      "description": "We open the twenty-third and penultimate doors of the LEGO CITY (60510) and LEGO Marvel Advent (76340) Calendars for 2026. The post LEGO CITY and Marvel Advent Calendars 2026 – Day 23 appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/collecting/articles/lego-city-and-marvel-advent-calendars-2026-day-23/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2026/11/LEGO-CITY-Marvel-Advent-DAY-23-26-300x201.jpg",
+      "date": "Wed, 23 Dec 2026 14:00:36 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Jedi News",
+      "title": "LEGO Disney Princess and Friends Advent Calendars 2026 – Day 23",
+      "description": "We open the twenty-third and penultimate doors of the LEGO Disney Princess (43298) and LEGO Friends (42698) Advent Calendars for 2026. The post LEGO Disney Princess and Friends Advent Calendars 2026 – Day 23 appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/collecting/articles/lego-disney-princess-and-friends-advent-calendars-2026-day-23/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2026/11/LEGO-Disney-Friends-Advent-DAY-23-26-300x201.jpg",
+      "date": "Wed, 23 Dec 2026 12:00:59 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Jedi News",
+      "title": "Podcast Stardust #1,120: The Clone Wars – “A Friend in Need” 0414",
+      "description": "First-generation Star Wars fans, Dennis Keithly and Jay Krebs, host episode 1,120 of Podcast Stardust. The post Podcast Stardust #1,120: The Clone Wars – “A Friend in Need” 0414 appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/podcasts/articles/podcast-stardust-1120-the-clone-wars-a-friend-in-need-0414/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2020/05/Podcast-Stardust-300x201.jpg",
+      "date": "Wed, 23 Dec 2026 11:20:39 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Jedi News",
+      "title": "The Original Story Celebrated | Holiday Ewok Village | Star Wars LoFi",
+      "description": "Celebrate the holiday season with a LoFi of a very festively decorated Endor and the lovable Ewoks! Stream Star Wars: Return of the Jedi on Disney+. The post The Original Story Celebrated | Holiday Ewok Village | Star Wars LoFi appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/film-music-tv/articles/the-original-story-celebrated-holiday-ewok-village-star-wars-lofi/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/maxresdefault-35-300x169.jpg",
+      "date": "Wed, 23 Dec 2026 00:23:14 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Jedi News",
+      "title": "Rebel Force Radio: Casting for the Next Star Wars Trilogy | Starfighter & Ahsoka Updates",
+      "description": "Join Jimmy and Jason on Rebel Force Radio as they discuss the latest Star Wars news. The post Rebel Force Radio: Casting for the Next Star Wars Trilogy | Starfighter & Ahsoka Updates appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/podcasts/articles/rebel-force-radio-casting-for-the-next-star-wars-trilogy-starfighter-ahsoka-updates/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2018/04/rebel-force-radio-300x201.jpg",
+      "date": "Tue, 22 Dec 2026 22:22:57 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Jedi News",
+      "title": "Taika Waititi to Direct Theatrical Film Based on LitRPG Novels ‘Dungeon Crawler Carl’",
+      "description": "Taika Waititi will direct a theatrical film based on author Matt Dinniman‘s best-selling LitRPG novels, Dungeon Crawler Carl, for NBCUniversal. The post Taika Waititi to Direct Theatrical Film Based on LitRPG Novels ‘Dungeon Crawler Carl’ appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/film-music-tv/articles/taika-waititi-to-direct-theatrical-film-based-on-litrpg-novels-dungeon-crawler-carl/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/Dungeon-Crawler-Taika-Waititi-Dec26-300x201.jpg",
+      "date": "Tue, 22 Dec 2026 20:02:34 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Jedi News",
+      "title": "Spaceballs: The New One | The Format Awakens | Only in Cinemas April 23rd, 2027",
+      "description": "A new Vision for the future of cinema. Spaceballs: The New One - only in theaters April 23rd, 2027. The post Spaceballs: The New One | The Format Awakens | Only in Cinemas April 23rd, 2027 appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/film-music-tv/articles/spaceballs-the-new-one-the-format-awakens-only-in-cinemas-april-23rd-2027/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/maxresdefault-34-300x169.jpg",
+      "date": "Tue, 22 Dec 2026 19:27:53 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Jedi News",
       "title": "LEGO Star Wars Advent Calendar 2026 – Day 22",
       "description": "We open the twenty-second door of the LEGO Star Wars 2026 Advent Calendar (75456). The post LEGO Star Wars Advent Calendar 2026 – Day 22 appeared first on Jedi News .",
       "url": "https://www.jedinews.com/collecting/articles/lego-star-wars-advent-calendar-2026-day-22/",
@@ -924,81 +996,18 @@
       "url": "https://www.jedinews.com/film-music-tv/articles/rey-finn-and-bb-8-escape-in-the-millennium-falcon-star-wars-the-force-awakens-official-clip/",
       "image": "https://www.jedinews.com/wp-content/uploads/2026/12/maxresdefault-33-300x169.jpg",
       "date": "Tue, 22 Dec 2026 12:36:21 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "LEGO Disney Princess and Friends Advent Calendars 2026 – Day 22",
-      "description": "We open the twenty-second doors of the LEGO Disney Princess (43298) and LEGO Friends (42698) Advent Calendars for 2026. The post LEGO Disney Princess and Friends Advent Calendars 2026 – Day 22 appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/collecting/articles/lego-disney-princess-and-friends-advent-calendars-2026-day-22/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/11/LEGO-Disney-Friends-Advent-DAY-22-26-300x201.jpg",
-      "date": "Tue, 22 Dec 2026 12:00:29 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "Enjoy Stuff: Jingle Joust",
-      "description": "Jovial Jay and Shua bring you the latest episode of Enjoy Stuff: A TechnoRetro Podcast. The post Enjoy Stuff: Jingle Joust appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/podcasts/articles/enjoy-stuff-jingle-joust/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2021/05/RetroZap-Enjoy-Stuff-Techno-Retro-Featured-Image-300x201.jpg",
-      "date": "Tue, 22 Dec 2026 08:28:17 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "The Vintage Rebellion #131: You’re all Sinclair, kid! Now let’s blow this thing and go home",
-      "description": "It's time for episode 131 of The Vintage Rebellion Podcast. The post The Vintage Rebellion #131: You’re all Sinclair, kid! Now let’s blow this thing and go home appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/podcasts/articles/the-vintage-rebellion-131-youre-all-sinclair-kid-now-lets-blow-this-thing-and-go-home/",
-      "image": "",
-      "date": "Tue, 22 Dec 2026 01:31:25 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "Rey and Darth Vader Lightsaber Battle Through Time! | LEGO Star Wars | Star Wars Kids",
-      "description": "Rey and Darth Vader hop through time portals and meet familiar Star Wars faces in this fun, action-packed adventure from LEGO Star Wars: Holiday Special! Stream the LEGO Star Wars: Holiday Special on Disney+ now. The post Rey and Darth Vader Lightsaber Battle Through Time! | LEGO Star Wars | Star Wars Kids appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/film-music-tv/articles/rey-and-darth-vader-lightsaber-battle-through-time-lego-star-wars-star-wars-kids/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/maxresdefault-32-300x169.jpg",
-      "date": "Tue, 22 Dec 2026 00:22:31 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "Join the Crew of The Saga Museum in San Francisco",
-      "description": "The awesome team behind The Saga Museum are hiring people in San Francisco to help them make their first step into a larger world. They are looking for people with Visitor Experience, as well as volunteers who want to be part of this exciting new chapter. The post Join the Crew of The Saga Museum in San Francisco appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/events/articles/join-the-crew-of-the-saga-museum-in-san-francisco/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/The-Saga-Museum-Join-the-Crew-Dec26-300x201.jpg",
-      "date": "Mon, 21 Dec 2026 22:56:06 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "The Road to Star Wars Celebration LA 2027 Begins in January with First Merch Drop",
-      "description": "The Road to Celebration begins in January with the first Star Wars Celebration LA 2027 merchandise drop with exclusive new items based on classic and vintage products, available to ticket holders only. The post The Road to Star Wars Celebration LA 2027 Begins in January with First Merch Drop appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/film-music-tv/articles/the-road-to-star-wars-celebration-la-2027-begins-in-january-with-first-merch-drop/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/Star-Wars-Celebration-Merch-Dec26-300x201.jpg",
-      "date": "Mon, 21 Dec 2026 22:23:54 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "LEGO Star Wars Advent Calendar 2026 – Day 21",
-      "description": "We open the twenty-first door of the LEGO Star Wars 2026 Advent Calendar (75456). The post LEGO Star Wars Advent Calendar 2026 – Day 21 appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/collecting/articles/lego-star-wars-advent-calendar-2026-day-21/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/11/LEGO-Star-Wars-Advent-DAY-21-26-300x201.jpg",
-      "date": "Mon, 21 Dec 2026 16:00:15 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "Tickets Now On Sale for Thank the Maker: Ahsoka on July 17th, 2027",
-      "description": "Earlybird & VIP Fulcrum tickets are on sale for Thank the Maker: Ahsoka, at St Swithun’s School in Winchester, Hampshire on July 17th, 2027, in celebration of the incredible creativity, craftsmanship and filmmaking magic behind the Ahsoka Disney+ series. The post Tickets Now On Sale for Thank the Maker: Ahsoka on July 17th, 2027 appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/events/articles/tickets-now-on-sale-for-thank-the-maker-ahsoka-on-july-17th-2027/",
-      "image": "",
-      "date": "Mon, 21 Dec 2026 15:18:33 +0000"
     }
   ],
   "youtube": [
+    {
+      "category": "youtube",
+      "source": "Hood Informatik",
+      "title": "Von einer App-Idee zur nächsten, der Software Markt wird geflutet.... #informatik #code",
+      "description": "",
+      "url": "https://www.youtube.com/shorts/hK2mH6FXcmc",
+      "image": "https://i.ytimg.com/vi/hK2mH6FXcmc/hqdefault.jpg",
+      "date": "2026-12-23T18:56:21+00:00"
+    },
     {
       "category": "youtube",
       "source": "Hood Informatik",
@@ -1079,15 +1088,6 @@
       "url": "https://www.youtube.com/shorts/smtQSreLY-k",
       "image": "https://i.ytimg.com/vi/smtQSreLY-k/hqdefault.jpg",
       "date": "2026-12-14T17:09:51+00:00"
-    },
-    {
-      "category": "youtube",
-      "source": "Hood Informatik",
-      "title": "Wenn die Pässe nur eine Bing Suche entfernt sind... #cybersecurity #informatik #news #code",
-      "description": "",
-      "url": "https://www.youtube.com/shorts/oDMgX4xz1hQ",
-      "image": "https://i.ytimg.com/vi/oDMgX4xz1hQ/hqdefault.jpg",
-      "date": "2026-12-13T11:36:42+00:00"
     },
     {
       "category": "youtube",
@@ -1182,6 +1182,15 @@
     {
       "category": "youtube",
       "source": "MrMario2011",
+      "title": "Mario's Minute 108 ft. Badger Goodger - Finding Fans for Each GTA Release",
+      "description": "",
+      "url": "https://www.youtube.com/watch?v=8bSIH7V2jMY",
+      "image": "https://i.ytimg.com/vi/8bSIH7V2jMY/hqdefault.jpg",
+      "date": "2026-12-23T18:00:25+00:00"
+    },
+    {
+      "category": "youtube",
+      "source": "MrMario2011",
       "title": "Expand Controller Options on Xbox 360 with Peer Pressure & UsbdSecPatch - Setup & Overview!",
       "description": "",
       "url": "https://www.youtube.com/watch?v=Qy8MR0zBu30",
@@ -1259,15 +1268,6 @@
       "url": "https://www.youtube.com/watch?v=PrCtJz5L7H4",
       "image": "https://i.ytimg.com/vi/PrCtJz5L7H4/hqdefault.jpg",
       "date": "2026-11-25T18:00:25+00:00"
-    },
-    {
-      "category": "youtube",
-      "source": "MrMario2011",
-      "title": "How to Add Custom Cover Art in Aurora on a Modded Xbox 360 with Aurora Asset Editor!",
-      "description": "",
-      "url": "https://www.youtube.com/watch?v=8JBHoINpXAc",
-      "image": "https://i.ytimg.com/vi/8JBHoINpXAc/hqdefault.jpg",
-      "date": "2026-11-21T18:00:04+00:00"
     }
   ]
 }
