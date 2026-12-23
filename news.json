@@ -1,95 +1,266 @@
 {
-  "updated": "2026-12-23T08:27:57.184532+00:00",
+  "updated": "2026-12-23T15:57:08.965227+00:00",
   "mkd": [
     {
       "category": "mkd",
       "source": "SmartPortal",
-      "title": "Apple бара инженер за агенти на Siri кои треба да работат директно на уредот",
-      "description": "Apple бара инженер во тимот на Siri кој ќе тренира јазични модели за агенти, односно за вештачка интелигенција што самостојно завршува задачи и ќе ги прави доволно брзи за да работат на самиот уред. Огласот е објавен на 18 декември, а на него укажа Арон Перис, аналитичар на MacRumors. „Границата на вештачката интелигенција веќе не […]",
-      "url": "https://smartportal.mk/novosti/ai/apple-bara-inzener-za-agenti-na-siri/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/11/siri-ai-apple-150x150.webp",
-      "date": "Tue, 22 Dec 2026 13:15:20 +0000"
+      "title": "Home Assistant доби бесплатна апликација за полесна инсталација на стар компјутер или Raspberry Pi",
+      "description": "Стар мини компјутер или лаптоп што собира прашина може да управува со паметниот дом, а досега најтешкиот чекор, според самите автори на Home Assistant, беше инсталацијата. Платформата со отворен код за автоматизација на домот на 21 декември ја објави Home Assistant Installer, бесплатна апликација за Windows, macOS и Linux која ја води инсталацијата од избор […]",
+      "url": "https://smartportal.mk/novosti/softver-prog/home-assistant-installer/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/ha-in-1-150x150.webp",
+      "date": "Wed, 23 Dec 2026 13:52:56 +0000"
     },
     {
       "category": "mkd",
       "source": "SmartPortal",
-      "title": "Anthropic ги претстави Claude Opus 5.6 и Sonnet 5.6, а вториот го добиваат и бесплатните корисници",
-      "description": "Бесплатните корисници на Claude добиваат нов основен модел. Anthropic вчера ги претстави Claude Opus 5.6 и Claude Sonnet 5.6, од кои Sonnet е достапен за сите, а Opus само со платен пакет. Цената по „токен“ е иста како кај Opus 5.5 и Sonnet 5.5 од септември. Најголемата промена во секојдневната употреба можеби ќе бидат заштитите. […]",
-      "url": "https://smartportal.mk/novosti/ai/anthropic-claude-opus-5-6-sonnet-5-6/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/05/Depositphotos_830980654_XL-150x150.webp",
-      "date": "Tue, 22 Dec 2026 12:57:02 +0000"
+      "title": "Фондацијата зад LibreOffice тврди дека лиценцата на пакетот практично не може да се смени",
+      "description": "Измената на статутот не е прв чекор кон затворен или делумно платен LibreOffice, а промена на лиценцата во пракса е невозможна. Така The Document Foundation (TDF), фондацијата зад бесплатниот канцелариски пакет, одговара на реакциите откако во статутот „слободно користење“ на едно место беше заменето со „бесплатно користење“. Клучниот аргумент се авторските права. TDF никогаш не […]",
+      "url": "https://smartportal.mk/novosti/kompanii-institucii/fondacijata-zad-libreoffice-tvrdi-deka-licencata-ne-moze-da-se-smeni/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/prague-czechia-2025-laptop-surface-Depositphotos_805062278_XL-150x150.webp",
+      "date": "Wed, 23 Dec 2026 13:42:18 +0000"
     },
     {
       "category": "mkd",
       "source": "SmartPortal",
-      "title": "Доловете го моментот, уживајте во искуството: Два трика со камерата на Galaxy Z Fold8 што вреди да ги пробате",
-      "description": "Скопје, 22 декември 2026 година – Некои моменти се едноставно премногу добри за да се пропуштат. Пријател неочекувано почнува да танцува, победничкиот гол е достигнат за неколку секунди или конечно сите се собираат за групна фотографија. Наместо да ги минувате тие моменти грижејќи се за совршениот кадар, сакате да бидете дел од нив. Надградувајќи се […]",
-      "url": "https://smartportal.mk/novosti/uredi/dva-trika-so-kamerata-na-galaxy-z-fold8/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/221-lifestyle-demo-galaxy-zfold8-my-fancam-1-150x150.webp",
-      "date": "Tue, 22 Dec 2026 12:45:20 +0000"
+      "title": "Samsung ја згасна апликацијата Samsung News и корисниците ги насочува кон Google Discover",
+      "description": "Во мај годинава Samsung објави дека Samsung News, нивната апликација за вести на Galaxy уредите, „само што почнува“ и дека следуваат уште новини. Помалку од осум месеци подоцна апликацијата е згасната. Крајот го најави самата компанија на 6 ноември, со известување дека Samsung News престанува да работи на 21 декември. Кој сега ќе ја отвори, […]",
+      "url": "https://smartportal.mk/novosti/softver-prog/samsung-ja-zgasna-samsung-news/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/IMG_1989-150x150.webp",
+      "date": "Wed, 23 Dec 2026 13:27:47 +0000"
     },
     {
       "category": "mkd",
       "source": "SmartPortal",
-      "title": "Со „_nomap“ во името на Wi-Fi мрежата, рутерот излегува од базите на Apple и Google",
-      "description": "Приближната локација на вашиот домашен рутер веројатно веќе е во базите на Apple и Google, дури и ако немате паметен телефон. Доволно е покрај него да поминат неколку соседи или минувачи со вклучена локација на телефонот, објаснуваат од Kaspersky, а рутерот обично влегува во базата откако ќе стои на исто место неколку дена. Телефонот ги […]",
-      "url": "https://smartportal.mk/novosti/veb-i-bezbednost/_nomap-vo-imeto-na-wi-fi-mrezata/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/man-using-modern-wireless-router-Depositphotos_665906860_XL-150x150.webp",
-      "date": "Tue, 22 Dec 2026 12:33:31 +0000"
+      "title": "Прелистувачот Arc вчера престана да работи, а како замена се нудат повеќе од сто други",
+      "description": "Интернет прелистувачот Arc вчера престана да работи на macOS и Windows, по повеќе од пет години развој. Кога The Browser Company во октомври 2024 година најави нов прелистувач, директорот Џош Милер двапати нагласи дека тоа не значи крај на развојот на Arc. Милер сега за The Verge вели дека не предвидел што на крајот ќе […]",
+      "url": "https://smartportal.mk/novosti/softver-prog/arc-vcera-prestana-da-raboti/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/dhaka-bangladesh-oct-2024-arc-Depositphotos_756230536_XL-150x150.webp",
+      "date": "Wed, 23 Dec 2026 12:54:16 +0000"
     },
     {
       "category": "mkd",
       "source": "SmartPortal",
-      "title": "EFF објави бесплатен додаток што ги крие „AI“ резимеата во пребарувањата на Google и Bing",
-      "description": "Непрофитната организација за дигитални права Electronic Frontier Foundation (EFF), која стои зад Privacy Badger, на 14 декември го објави Just the Links. Тоа е бесплатен додаток за прелистувачи што ги крие „AI Overviews“, резимеата со вештачка интелигенција на врвот на пребарувањата на Google и Bing. Додатокот не ги менува останатите делови од пребарувањето. Тој само […]",
-      "url": "https://smartportal.mk/novosti/veb-i-bezbednost/eff-just-the-links/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/just-the-lynx-banner-2-150x150.webp",
-      "date": "Tue, 22 Dec 2026 12:04:51 +0000"
+      "title": "Brave на компјутерите доби режим што ги крие лентите и ја остава само отворената страница",
+      "description": "Вчера беше последниот ден на Arc, прелистувачот познат по изгледот во кој страницата го зазема речиси целиот прозорец. Brave завчера на X објави режим со кој и неговиот прозорец станува сличен. „Focus mode“ ги крие лентите на врвот и на страните од прелистувачот, па на екранот останува само страницата што ја гледате. Лентите се враќаат […]",
+      "url": "https://smartportal.mk/novosti/softver-prog/brave-dekstop-focus-mode/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/brave-focus-mode-1-150x150.webp",
+      "date": "Wed, 23 Dec 2026 12:43:17 +0000"
     },
     {
       "category": "mkd",
       "source": "SmartPortal",
-      "title": "Skydive во ChatGPT стигна и на Windows, а Plus корисниците можат бесплатно да го пробаат",
-      "description": "Само четири дена откако беше пуштена на Mac, Skydive стигна и во ChatGPT апликацијата за Windows. OpenAI ја објави информацијата на 18 декември, а ден подоцна Сем Алтман, извршниот директор на компанијата, ја сподели веста со уште една новост, пристап и за Plus корисниците во текот на празниците. Тоа е поважниот дел за повеќето корисници. […]",
-      "url": "https://smartportal.mk/novosti/ai/skydive-vo-chatgpt-stigna-windows/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/skydive-macos-dock-hover.png_-150x150.webp",
-      "date": "Tue, 22 Dec 2026 11:49:15 +0000"
+      "title": "X на iPhone доби Liquid Glass изглед со долна лента што се смалува при „скролање“",
+      "description": "Социјалната мрежа X го пушти новиот изглед на својата iPhone апликација, направен според Liquid Glass, „стаклениот“ дизајн на Apple. „Сега е достапен за сите на iOS“, објави Бенџи Тејлор, раководител на дизајнот во X, а околу два часа подоцна новината ја потврди и официјалниот профил на мрежата. Сепак, под двете објави има корисници што пишуваат […]",
+      "url": "https://smartportal.mk/novosti/softver-prog/x-na-iphone-dobi-liquid-glass/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/x-ios-liquid-1-150x150.webp",
+      "date": "Wed, 23 Dec 2026 12:19:40 +0000"
     },
     {
       "category": "mkd",
       "source": "SmartPortal",
-      "title": "Програмер тврди дека со модел на OpenAI повторно влегол во лаптоп заклучен со BitLocker без клучот",
-      "description": "Програмерот Анџула Хетиге тврди дека со помош на GPT-6.3 Astra, новиот модел на OpenAI, го вратил пристапот до лаптоп на пријател заклучен со BitLocker, иако го немал клучот за враќање. Wccftech во насловот напиша дека моделот го „пробил“ клучот, но сепак тоа не е баш она што се случило. Според неговиот подолг опис на X, […]",
-      "url": "https://smartportal.mk/novosti/operativni-sistemi/programer-tvrdi-deka-so-model-od-openai-povtorno-vlegol-vo-zaklucen-bitlocker-laptop/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/flyd-P3-YKLS2VKA-unsplash-150x150.webp",
-      "date": "Tue, 22 Dec 2026 11:06:10 +0000"
+      "title": "Claude сега може да се најавува на веб-страници со зачувани лозинки, засега само во САД",
+      "description": "Claude сега може да зачува корисничко име и лозинка за веб-страница и сам да се најави кога тоа го бара некоја задача. Anthropic вчера ја објави можноста на X, а во белешките за новите верзии ја наведе уште на 18 декември. Таа е во бета верзија и постепено стигнува до претплатниците на Pro, Max и […]",
+      "url": "https://smartportal.mk/novosti/ai/claude-sega-moze-da-se-najavuva-na-veb-stranici/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/11/dhaka-bangladesh-dec-2025-close-Depositphotos_879734550_XL-150x150.webp",
+      "date": "Wed, 23 Dec 2026 10:19:32 +0000"
     },
     {
       "category": "mkd",
       "source": "SmartPortal",
-      "title": "Луѓето зад враќањето на Oxygen експериментираат со потопол изглед за KDE инспириран од природата",
-      "description": "Филип Фила и Нуно Пињеиро, оригиналниот дизајнер на Oxygen, годинава работеа на обновата на старите KDE теми Oxygen и Air, а сега пробуваат потопол изглед за KDE. Во новите експерименти прозорците имаат сенки, текстури и повеќе бои, а инспирацијата, како што вели Фила, е природата. Еден од примерите е прозорец со беж позадина и текстура […]",
-      "url": "https://smartportal.mk/novosti/operativni-sistemi/oxygeb-labs-kde-inspiriran-od-prirodata/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/maestral-150x150.webp",
-      "date": "Tue, 22 Dec 2026 10:33:01 +0000"
+      "title": "SpaceX за првпат ги фати двата дела на Starship по ист лет во орбитата",
+      "description": "Кога Елон Маск пред речиси шест години ја објави идејата кулата за лансирање да ги „фаќа“ ракетите со механички раце, немаше многу детали за тоа како би изгледало во пракса. Синоќа SpaceX на тој начин го врати леталото Starship од орбитата, а ден претходно на истата кула ја фати и ракетата Super Heavy која го […]",
+      "url": "https://smartportal.mk/novosti/nauka-istrazuvanja/spacex-za-prvpat-gi-fati-dvata-dela-na-starship/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/spacex-starship-12-150x150.webp",
+      "date": "Wed, 23 Dec 2026 10:00:24 +0000"
     },
     {
       "category": "mkd",
       "source": "SmartPortal",
-      "title": "Новиот шеф на Samsung Galaxy пишува дека телефоните без проблем издржуваат три и повеќе години",
-      "description": "Телефоните денес се толку способни што луѓето без проблем можат да ги користат три и повеќе години, а кога ќе излезе нова генерација, едно од првите прашања е што е различно од она што веќе го имаат. Вака пазарот го опишува Вон-Џун Чои, новиот шеф на мобилниот бизнис на Samsung, во писмото до вработените објавено […]",
-      "url": "https://smartportal.mk/novosti/kompanii-institucii/noviot-sef-na-samsung-galaxy-pismo-do-vrabotenite/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/almaty-kazakhstan-august-2023-samsung-Depositphotos_672598348_XL-150x150.webp",
-      "date": "Tue, 22 Dec 2026 10:04:15 +0000"
+      "title": "Bitwarden го претстави новиот дизајн на апликациите со ново странично мени и заедничко пребарување",
+      "description": "Bitwarden, еден од најпознатите менаџери за лозинки со отворен код, доби нов дизајн на веб-апликацијата, додатокот за прелистувачите и апликацијата за компјутер. Компанијата деновиве го промовира и на X, со порака дека ставките сега полесно се наоѓаат. Најголемата промена е во страничното мени, кое ги одделува личните ставки, споделената содржина и закачените папки. Пребарувањето е […]",
+      "url": "https://smartportal.mk/novosti/servisi/bitwarden-go-pretstavi-noviot-dizajn/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/HaKKmtmXQAERmkW-150x150.webp",
+      "date": "Wed, 23 Dec 2026 09:29:13 +0000"
     },
     {
       "category": "mkd",
       "source": "SmartPortal",
-      "title": "Google им ги отвори агентите за програмирање во „облакот“ на бесплатните корисници на Antigravity",
-      "description": "Кој сака да остави агент да програмира додека компјутерот му е исклучен, отсега тоа може да го прави и без претплата. Google ги отвори „Remote Agents“ во Antigravity за бесплатните корисници, за претплатниците на Google AI Plus и за оние на пробен Pro пакет, објави во недела Варун Мохан, кој го развива Antigravity во Google […]",
-      "url": "https://smartportal.mk/novosti/ai/google-antigravity-besplatni-korisnici-agenti-programiranje-oblak/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/photo-illustration-google-antigravity-logo-Depositphotos_876925870_XL.webp",
-      "date": "Tue, 22 Dec 2026 09:33:23 +0000"
+      "title": "Microsoft бара од корисниците на Copilot да се најават за да ги зачуваат старите разговори",
+      "description": "Корисниците на Copilot со лична сметка имаат рок до 31 декември да се најават во новата верзија на апликацијата, ако сакаат да ги задржат старите разговори и содржини што ги исполнуваат условите за пренос. Според страницата за поддршка на Microsoft, она што нема да се пренесе од претходниот Copilot дотогаш, подоцна нема да може да […]",
+      "url": "https://smartportal.mk/novosti/ai/microsoft-bara-od-korisnicite-na-copiloto-da-se-najavat/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/08/Depositphotos_695790666_XL-f-150x150.webp",
+      "date": "Wed, 23 Dec 2026 08:53:00 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Motika",
+      "title": "Новинар на Би-Би-Си на кого по години болка му ги отстранија двете очи ја објави првата фотографија на која ги отвора капаците",
+      "description": "Шон Дили на почетокот на овој месец помина низ операција на билатерална евисцерација и во моментов чека изработка на протези. Тој повторно може „во голема мера да ги отвори“ своите очи по двојната операција за нивно отстранување. Новинарот на Би-Би-Си со години трпел „ужасна болка“ пред да се подложи на, како што самиот ја опиша, ...",
+      "url": "https://motika.mk/novinar-na-bi-bi-si-na-kogo-po-godini-bolka-mu-gi-otstranija-dvete-oci-ja-objavi-prvata-fotografija-na-koja-gi-otvora-kapacite/",
+      "image": "https://motika.io/media/2026/12/23/img-f690adf6-57bb-43f2-a1be-1d1470928775-1.png",
+      "date": "Wed, 23 Dec 2026 14:37:56 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Motika",
+      "title": "Купил патнички авион за 100.000 долари, го сместил среде шума и се вселил: Погледнете како живее денес",
+      "description": "Поранешниот инженер по електротехника Брус Кембел одлучил својот дом да го изгради на сосема невообичаен начин – со преуредување на „пензиониран“ патнички авион. Сè започнало кога, како млад, купил земјиште во близина на Хилсборо, во американската сојузна држава Орегон. За имотот издвоил околу 23.000 долари, а првично планирал на него да изгради куќа од товарни ...",
+      "url": "https://motika.mk/kupil-patnicki-avion-za-100-000-dolari-go-smestil-srede-suma-i-se-vselil-poglednete-kako-zivee-denes/",
+      "image": "https://motika.io/media/2026/12/23/img-a52d159e-3bc1-4f51-b5f1-ea7928c5b520-1.jpg",
+      "date": "Wed, 23 Dec 2026 14:36:37 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Motika",
+      "title": "Млад готвач од Неготино ја одбрани честа на Македонија во Истанбул: Стефан Манев освои бронзен медал во жестока светска конкуренција",
+      "description": "Уште едно убаво признание за македонската гастрономија пристигнува од меѓународната сцена. Македонскиот готвач Стефан Манев од Неготино освои бронзен медал и трето место во категоријата главно јадење на 23. Меѓународен гастрономски фестивал „TASFED 2026“, кој во декември се одржа во Истанбул, Турција. Со своето знаење, кулинарска вештина и посветеност, Манев успешно ја претставуваше Македонија на ...",
+      "url": "https://motika.mk/mlad-gotvac-od-negotino-ja-odbrani-cesta-na-makedonija-vo-istanbul-stefan-manev-osvoi-bronzen-medal-vo-zestoka-svetska-konkurencija/",
+      "image": "https://motika.io/media/2026/12/23/img-0cc84916-a61a-4861-abf9-c837b8b1215e-1.jpg",
+      "date": "Wed, 23 Dec 2026 14:35:24 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Motika",
+      "title": "Голема иницијатива од Крушево: Пријателот на Тоше бара државата конечно да застане зад меѓународен фестивал „Тоше Проески“ во Скопје",
+      "description": "Долгогодишниот пријател на Тоше Проески од Крушево, Стерули Штерјоски, предложи Македонија да добие меѓународен музички фестивал кој ќе го носи името на нашата најголема поп-ѕвезда. Во објава на социјалните мрежи, Штерјоски ја сподели својата идеја за фестивал кој би се одржувал во Скопје и би траел две вечери. Првата би била посветена на младите музички ...",
+      "url": "https://motika.mk/golema-inicijativa-od-krusevo-prijatelot-na-tose-bara-drzavata-konecno-da-zastane-zad-megunaroden-festival-tose-proeski-vo-skopje/",
+      "image": "https://motika.io/media/2026/12/23/img-74f7a767-4b58-4a8a-b529-9e2ce8c7f1b4-1.png",
+      "date": "Wed, 23 Dec 2026 14:32:22 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Motika",
+      "title": "Кој ги изградил подземните градови на Кападокија?",
+      "description": "Во еден од подземните градови во турска Кападокија е зачувана огромна кружна камена врата со отвор во средината. Таа потсетува на воденички камен, но со неа никогаш не се мелело жито. Камениот диск се тркалал попреку низ ходникот, затворајќи го преминот кон длабочината на подземјето. Однадвор било исклучително тешко да се помести таква препрека, а ...",
+      "url": "https://motika.mk/koj-gi-izgradil-podzemnite-gradovi-na-kapadokija/",
+      "image": "https://motika.io/media/2026/12/23/img-112639fd-f475-4258-8f72-5b0afdc8f2ba-1.jpg",
+      "date": "Wed, 23 Dec 2026 14:30:01 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Motika",
+      "title": "Сицилија почнува да им плаќа на младите по 500 евра месечно само за да не се иселат, но постои една голема цака со буџетот",
+      "description": "Регионалното собрание на Сицилија одобри експериментална мерка според која младите на возраст од 18 до 25 години кои ќе одлучат да останат на островот можат да добиваат по 500 евра месечно, во времетраење од најмногу една година. Мерката се нарекува „reddito di restanza“ (приход за останување) и беше усвоена како член 80 од регионалниот буџет, ...",
+      "url": "https://motika.mk/sicilija-pocnuva-da-im-plaka-na-mladite-po-500-evra-mesecno-samo-za-da-ne-se-iselat-no-postoi-edna-golema-caka-so-buzetot/",
+      "image": "https://motika.io/media/2026/12/23/img-458e0bf7-cf13-4130-a30b-aa9196f9d627-1.jpg",
+      "date": "Wed, 23 Dec 2026 14:28:44 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Motika",
+      "title": "Едно од најретките животни во Африка, познато како „африкански еднорог“, се роди во Лондон",
+      "description": "Бебе окапи се роди во Лондонската зоолошка градина, што претставува мал, но драгоцен поттик за едно од најретките животни во Африка, кое некогаш било толку ретко што го добило прекарот „африкански еднорог“. Младиот мажјак, наречен Таи, се роди во петокот, на 11 декември, од мајката Они по 14 месеци бременост. Иако сè уште е малку ...",
+      "url": "https://motika.mk/edno-od-najretkite-zivotni-vo-afrika-poznato-kako-afrikanski-ednorog-se-rodi-vo-london/",
+      "image": "https://motika.io/media/2026/12/23/img-84d50632-30b4-4416-8e20-2d170422a8c5-1.png",
+      "date": "Wed, 23 Dec 2026 14:27:36 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Motika",
+      "title": "Реј Крок, човекот кој го претвори калифорнискиот ресторан на браќата Мекдоналд во империја за брза храна",
+      "description": "Продавач на кујнски апарати по име Реј Крок ги убедил Ричард и Морис Мекдоналд да го франшизираат својот мал синџир ресторани за хамбургери во 1954 година – а денес постојат повеќе од 40.000 локации на „Мекдоналдс“ низ целиот свет. Прочуените златни лакови што означуваат брз оброк од хамбургери, пилешки медалјони и помфрит можат да се ...",
+      "url": "https://motika.mk/rej-krok-covekot-koj-go-pretvori-kaliforniskiot-restoran-na-brakata-mekdonald-vo-imperija-za-brza-hrana/",
+      "image": "https://motika.io/media/2026/12/23/img-a57c8918-a914-4a4f-a885-156e6612a62b-1.jpg",
+      "date": "Wed, 23 Dec 2026 14:24:24 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Motika",
+      "title": "Лекарот на Диего Марадона осуден на 10 години затвор за неговата смрт",
+      "description": "Неговиот медицински тим беше обвинет дека не му обезбедил соодветна медицинска нега додека фудбалската ѕвезда се опоравувала по операција на мозокот. Аргентински суд во вторникот (22 декември) осуди шестмина здравствени работници за нивната улога во смртта на фудбалската легенда Диего Марадона. Поранешната ѕвезда на Наполи почина на 60-годишна возраст од срцева слабост на 25 ноември ...",
+      "url": "https://motika.mk/lekarot-na-diego-maradona-osuden-na-10-godini-zatvor-za-negovata-smrt/",
+      "image": "https://motika.io/media/2026/12/23/img-e573913d-ba6c-44b2-afde-a47130ebabc0-1.jpg",
+      "date": "Wed, 23 Dec 2026 14:23:21 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Motika",
+      "title": "Работи од Југославија кои денес вредат вистинско богатство: Проверете дали ги имате дома, колекционерите ги бараат",
+      "description": "Ако некогаш сте помислиле дека старите работи од домот на вашите родители или баба и дедо се само спомени што зафаќаат простор, можеби е време уште еднаш да размислите. Предметите кои во текот на седумдесеттите и осумдесеттите години беа сосема вообичаен дел од секојдневието денес повторно го привлекуваат вниманието на љубителите на ретро-естетиката, дизајнот и ...",
+      "url": "https://motika.mk/raboti-od-jugoslavija-koi-denes-vredat-vistinsko-bogatstvo-proverete-dali-gi-imate-doma-kolekcionerite-gi-baraat/",
+      "image": "https://motika.io/media/2026/12/23/img-67adc6f8-4c13-4067-91f8-3d2cda3fe3d3-1.jpg",
+      "date": "Wed, 23 Dec 2026 14:21:48 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Motika",
+      "title": "Татко и син сами работат во својата компанија за сладоледи и заработуваат 2 милиони долари годишно",
+      "description": "Едуардо Гарсија пораснал подготвувајќи мексикански сладоледи на стапче, познати како палетас, во задниот дел од продавницата на неговиот татко „Helados La Azteca“ во Вејко, Тексас. Откако палетите, направени од свежо овошје и млечни производи, ќе се замрзнеле, неговиот брат ги ставал дрвените стапчиња, а Едуардо рачно го пакувал секое поединечно сладоледче – и до 2.000 ...",
+      "url": "https://motika.mk/tatko-i-sin-sami-rabotat-vo-svojata-kompanija-za-sladoledi-i-zarabotuvaat-2-milioni-dolari-godisno/",
+      "image": "https://motika.io/media/2026/12/23/img-298cc85c-487f-48a5-88b7-6f2f94920ffd-2.jpg",
+      "date": "Wed, 23 Dec 2026 14:20:06 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Motika",
+      "title": "Дали е поздраво наутро прво да испиете вода или кафе? Експертите го разбија митот од социјалните мрежи и открија што всушност се случува во телото",
+      "description": "За многу луѓе утрото официјално започнува дури по првата голтка омилено кафе, но во последните години на социјалните мрежи сè погласен е трендот кој наложува пред него задолжително да испиете чаша вода. Иако поборниците на овој ритуал тврдат дека така телото побрзо ја надоместува течноста, го засилува дејството на кофеинот и спречува скок на хормонот ...",
+      "url": "https://motika.mk/dali-e-pozdravo-nautro-prvo-da-ispiete-voda-ili-kafe-ekspertite-go-razbija-mitot-od-socijalnite-mrezi-i-otkrija-sto-vsusnost-se-slucuva-vo-teloto/",
+      "image": "https://motika.io/media/2026/12/23/img-649baa94-8385-4251-ab44-84689cbb8f14-1.jpg",
+      "date": "Wed, 23 Dec 2026 14:18:58 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Motika",
+      "title": "Во мало место во Словенија прават огромни крофни поради кои возачите намерно се исклучуваат од автопатот! Дневно продаваат и до 5.000",
+      "description": "Речиси секој од нас има некое свое омилено место на кое застанува кога со автомобил патува на море, оди во посета на семејството или се враќа од подолго патување во странство. Некој поради добро јагнешко ќе помине десетици километри по стар пат, друг точно знае во која гостилница покрај патот се служи најдобро печено прасе, ...",
+      "url": "https://motika.mk/vo-malo-mesto-vo-slovenija-pravat-ogromni-krofni-poradi-koi-vozacite-namerno-se-isklucuvaat-od-avtopatot-dnevno-prodavaat-i-do-5-000/",
+      "image": "https://motika.io/media/2026/12/23/img-54360041-237a-4562-8898-671540709c14-1.jpg",
+      "date": "Wed, 23 Dec 2026 14:17:09 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Motika",
+      "title": "Повеќе од 300 милиони луѓе го прашуваат ChatGPT за здравствени совети – дали вештачката интелигенција станува доктор?",
+      "description": "Вештачката интелигенција одамна повеќе не е само алатка за пишување електронски пораки, преведување текстови или решавање математички задачи. Сè повеќе луѓе ја користат и за нешто многу полично – прашања за сопственото здравје. Колку зел замав овој тренд најдобро покажува податокот што го објави „OpenAI“: повеќе од 300 милиони луѓе низ целиот свет секоја недела ...",
+      "url": "https://motika.mk/poveke-od-300-milioni-luge-go-prasuvaat-chatgpt-za-zdravstveni-soveti-dali-vestackata-inteligencija-stanuva-doktor/",
+      "image": "https://motika.io/media/2026/12/23/img-2b19a672-4f39-480b-8721-7df63403fdf9-1.jpg",
+      "date": "Wed, 23 Dec 2026 14:14:54 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Motika",
+      "title": "Мурињо му испрати брутално искрена честитка на Горан Пандев за селекторската функција: „Дали си сигурен? И тоа малку коса што ти останала ќе ти падне“",
+      "description": "Именувањето на Горан Пандев за нов селектор на македонската фудбалска репрезентација предизвика огромен интерес и далеку надвор од границите на Македонија. Нашата фудбалска легенда изминативе денови добила бројни честитки од поранешни тренери, соиграчи, пријатели, но и некогашни противници на теренот. Пораката на Мурињо што ги насмеа сите на промоцијата Како што откри претседателот на Фудбалската ...",
+      "url": "https://motika.mk/murino-mu-isprati-brutalno-iskrena-cestitka-na-goran-pandev-za-selektorskata-funkcija-dali-si-siguren-i-toa-malku-kosa-sto-ti-ostanala-ke-ti-padne/",
+      "image": "https://motika.io/media/2026/12/23/img-e49a512d-1354-4a71-9a20-b74c698797a7-1.png",
+      "date": "Wed, 23 Dec 2026 14:06:09 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Motika",
+      "title": "За неа и за него: Овие подарочни сетови од dm вреди да ги погледнете пред празниците",
+      "description": "Празничниот подарок може да радува и долго откако ќе се спакуваат украсите. Со омилен мирис при утринското туширање, крем за раце во чантата или неколку минути посветени на себе пред спиење. Затоа, кога избираме нешто за најблиските, вреди да помислиме и на малите навики што им го разубавуваат денот. Во понудата на dm марките Balea, ...",
+      "url": "https://motika.mk/za-nea-i-za-nego-ovie-podarocni-setovi-od-dm-vredi-da-gi-poglednete-pred-praznicite/",
+      "image": "https://motika.mk/wp-content/uploads/2026/12/23/set-balea-lovely-kisses-1200x675.jpeg",
+      "date": "Wed, 23 Dec 2026 13:41:49 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Motika",
+      "title": "Почина Клинт Иствуд: Градоначалник, татко на 8 деца и заштитник на природата надвор од Холивуд",
+      "description": "Животот на Клинт Иствуд надвор од светлината на рефлекторите бил не помалку впечатлив од неговата филмска кариера. Знаменитиот актер и режисер почина од природна смрт на својот ранч во Кармел, Калифорнија, во вторникот, на 22 декември, на 96-годишна возраст. Надвор од седумте децении поминати во Холивуд, неговиот приватен живот бил исполнет со богато искуство во ...",
+      "url": "https://motika.mk/pocina-klint-istvud-gradonacalnik-tatko-na-8-deca-i-zastitnik-na-prirodata-nadvor-od-holivud/",
+      "image": "https://motika.io/media/2026/12/23/img-feb656a9-8ff2-4fd7-aad7-ccd01c503c6e-1.jpg",
+      "date": "Wed, 23 Dec 2026 09:36:37 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Motika",
+      "title": "Островот Тјулениј – илјадници животни на едно парче копно",
+      "description": "Крај источниот брег на Сахалин, во Охотското Море, се наоѓа островот Тјулениј, долг нешто повеќе од 600 метри. Секое лето тука се собираат десетици илјади морски котици, илјадници сивучи и огромни колонии морски птици. На крајбрежјето морските животни го носат на свет своето потомство, додека карпестото плато го заземаат кајрите. На островот работат научници кои ...",
+      "url": "https://motika.mk/ostrovot-tjulenij-iljadnici-zivotni-na-edno-parce-kopno/",
+      "image": "https://motika.io/media/2026/12/23/img-9b9b2972-f85d-4ca2-98f6-1e370fcd8cd7-1.jpg",
+      "date": "Wed, 23 Dec 2026 09:35:17 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "Motika",
+      "title": "Вилата од 4,5 милиони фунти на Кол Палмер ОГРАБЕНА за време на натпревар додека неговата девојка била внатре",
+      "description": "Вилата вредна 4,5 милиони фунти на ѕвездата на Челси и англиската репрезентација, Кол Палмер, била ограбена додека неговата девојка Оливија Холдер се наоѓала внатре. Дрската провала се случила во понеделникот вечерта додека Палмер настапувал во поразот на Челси од Астон Вила со 2-0. Инцидентот ги оставил двајцата со чувство на целосна несигурност, но за среќа ...",
+      "url": "https://motika.mk/vilata-od-45-milioni-funti-na-kol-palmer-ograbena-za-vreme-na-natprevar-dodeka-negovata-devojka-bila-vnatre/",
+      "image": "https://motika.io/media/2026/12/23/img-88e04703-5e4b-43f3-b5ca-958eac96de32-1.jpg",
+      "date": "Wed, 23 Dec 2026 09:33:47 +0000"
     },
     {
       "category": "mkd",
@@ -99,180 +270,18 @@
       "url": "https://motika.mk/eksperti-za-bonton-gi-otkrivaat-najnavredlivite-podaroci-sto-nikogas-ne-treba-da-im-gi-kupuvate-na-zenite/",
       "image": "https://motika.io/media/2026/12/23/img-7dd4ae9b-d2e5-4cce-965f-133dfce4c5f0-1.jpg",
       "date": "Wed, 23 Dec 2026 08:27:09 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Motika",
-      "title": "Двајцата руски легендарни конструктори Калашников и Туполев починаа на 23 декември",
-      "description": "На ист датум, но во различни години, умираат создавачот на автоматот АК и еден од највлијателните конструктори во историјата на советската авијација. На 23 декември календарот спојува две различни приказни за инженерска пронаоѓачка моќ, војна и технолошка промена. Во 2013 година во Ижевск умира Михаил Калашников – конструкторот чие име станува синоним за еден од ...",
-      "url": "https://motika.mk/dvajcata-ruski-legendarni-konstruktori-kalasnikov-i-tupolev-pocinaa-na-23-dekemvri/",
-      "image": "https://motika.io/media/2026/12/23/785c3276-333e-450b-a045-cf29aeecda07.jpg",
-      "date": "Wed, 23 Dec 2026 08:25:58 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Motika",
-      "title": "Екстремните чекори на њујоршката елита за новогодишни трансформации – вклучувајќи и сосема ново лице",
-      "description": "Некои њујорчанки од празничниот одмор ќе се вратат со многу повеќе од само здрав сјај на лицето – тие ќе се вратат со сосема нови лица. За добро ситуираните вљубеници во убавината на Менхетн, наоѓањето време за трансформација може да биде потешко од самото плаќање на сметката. Потивките последни недели од декември претставуваат идеална можност ...",
-      "url": "https://motika.mk/ekstremnite-cekori-na-nujorskata-elita-za-novogodisni-transformacii-vklucuvajki-i-sosema-novo-lice/",
-      "image": "https://motika.io/media/2026/12/23/img-cace9d4e-7854-455d-af0f-cc702c18902f-1.jpg",
-      "date": "Wed, 23 Dec 2026 08:25:03 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Motika",
-      "title": "Девојче малтретирано поради ретка состојба доби бионичко око што му го промени животот, но сега се соочува со нов предизвик",
-      "description": "Едно девојче кое било малтретирано откако се родило со ретка состојба доживеа целосна промена на животот благодарение на високотехнолошко бионичко око, но неговата мајка вели дека борбата сè уште не е завршена. Маја Хоксвел од Нотингемшир е родена со тешка микрофталмија, состојба при која окото не се развива правилно во матката. Според Националната здравствена служба ...",
-      "url": "https://motika.mk/devojce-maltretirano-poradi-retka-sostojba-dobi-bionicko-oko-sto-mu-go-promeni-zivotot-no-sega-se-soocuva-so-nov-predizvik/",
-      "image": "https://motika.io/media/2026/12/23/img-003e7c6e-b4d5-4f02-abbf-a72f01d47cdf-1.webp",
-      "date": "Wed, 23 Dec 2026 08:24:12 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Motika",
-      "title": "Неверојатна дрвена куќичка на 4.003 метри височина што спасува животи на алпинисти – нејзината историја крие фасцинантна приказна стара повеќе од еден век",
-      "description": "На речиси 4.000 метри надморска височина, на тесен и опасен гребен на швајцарскиот Матерхорн, се наоѓа мала дрвена куќичка која повеќе од еден век претставува засолниште за алпинистите во неволја. Солвајовата колиба (Solvayhütte) не е изградена за да нуди луксуз или удобност, туку за да им даде шанса за преживување на луѓето кога планината ќе ...",
-      "url": "https://motika.mk/neverojatna-drvena-kukicka-na-4-003-metri-visocina-sto-spasuva-zivoti-na-alpinisti-nejzinata-istorija-krie-fascinantna-prikazna-stara-poveke-od-eden-vek/",
-      "image": "https://motika.io/media/2026/12/23/img-3d3c20a3-271b-4c67-9e80-7fe04ddc060b-1.jpg",
-      "date": "Wed, 23 Dec 2026 08:22:40 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Motika",
-      "title": "„Најмногу во животот ми е жал што ова не го направив навреме“ – зборовите на дедо Милета (89) од Црна Гора се нешто најискрено што сме го слушнале деновиве на интернет",
-      "description": "Додека бев помлада, кога дополнително ме притискаа општествените очекувања, обожавав да го цитирам Мика Антиќ кој рекол: „Не е сè во свое време, туку во твое време“. На дваесет и пет-шест години јасно чувствував дека не постои некаков универзален распоред по кој треба да живеам, бидејќи животот не е трка во која мораме да исполниме ...",
-      "url": "https://motika.mk/najmnogu-vo-zivotot-mi-e-zal-sto-ova-ne-go-napraviv-navreme-zborovite-na-dedo-mileta-89-od-crna-gora-se-nesto-najiskreno-sto-sme-go-slusnale-denovive-na-internet/",
-      "image": "https://motika.io/media/2026/12/23/img-4e914215-d40b-4a59-bc13-5006e5a2c16d-1.jpg",
-      "date": "Wed, 23 Dec 2026 08:21:26 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Motika",
-      "title": "Фолклорот на Македонците во Албанија: Македонското оро и песна секоја година одекнуваат во античкиот град Бутринт, во близина на Саранда",
-      "description": "Фолклорот на Македонците во Албанија беше претставен во античкиот град Бутринт, кај Саранда, во рамки на Фолклорниот фестивал на националните малцинства, организиран од друштвото на грчкото малцинство „Свети Козмај“. Настапот се одржа на исклучителната историска сцена на археолошкиот парк Бутринт – древен град сместен на околу 15 до 20 километри јужно од крајбрежниот град Саранда ...",
-      "url": "https://motika.mk/folklorot-na-makedoncite-vo-albanija-makedonskoto-oro-i-pesna-sekoja-godina-odeknuvaat-vo-antickiot-grad-butrint-vo-blizina-na-saranda/",
-      "image": "https://motika.io/media/2026/12/23/img-427304ce-0f18-4642-a99c-1c4bff3ef916-1.jpg",
-      "date": "Wed, 23 Dec 2026 08:20:34 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Motika",
-      "title": "Затвор до три години и казни од 10.000 евра во Грција за секој што нелегално издава станови",
-      "description": "Грција воведе строги казни за сопствениците и операторите кои нелегално изнајмуваат станови „кревет по кревет“, претворајќи ги станбените објекти во неовластени колективни сместувачки капацитети. Новото законодавство, усвоено во грчкиот парламент на 17 декември, предвидува административни казни од 10.000 евра за прекршителите, затвор од шест месеци до три години, како и можност за привремено или трајно ...",
-      "url": "https://motika.mk/zatvor-do-tri-godini-i-kazni-od-10-000-evra-vo-grcija-za-sekoj-sto-nelegalno-izdava-stanovi/",
-      "image": "https://motika.io/media/2026/12/23/f45c50e8-66e9-493a-a5e6-93c9ff6dcbfd.jpg",
-      "date": "Wed, 23 Dec 2026 08:19:43 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Motika",
-      "title": "Добра идеја",
-      "description": "",
-      "url": "https://motika.mk/dobra-ideja/",
-      "image": "https://motika.mk/wp-content/uploads/2026/12/23/086b4626-4bb6-45cd-abb3-6e1b83e76fff.jpg",
-      "date": "Wed, 23 Dec 2026 07:17:21 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Motika",
-      "title": "Новите електрични автобуси во Битола, како кинески да се",
-      "description": "Шоферот го решил проблемот на елегантен начин.",
-      "url": "https://motika.mk/novite-elektricni-avtobusi-vo-bitola-kako-kineski-da-se/",
-      "image": "https://motika.mk/wp-content/uploads/2026/12/23/b94570cf-79d8-4969-9f9f-49e783c48771.jpg",
-      "date": "Wed, 23 Dec 2026 07:13:08 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Motika",
-      "title": "Очаен обид на комшијата да ги спречи децата да му ѕвонат и да бегаат",
-      "description": "Сега не само што ќе му ѕвонат, туку и ќе му рикаат пред врата, пред да избегаат. Балкан е ова, не палат вакви финти.",
-      "url": "https://motika.mk/ocaen-obid-na-komsijata-da-gi-spreci-decata-da-mu-zvonat-i-da-begaat/",
-      "image": "https://motika.mk/wp-content/uploads/2026/12/23/453b788c-e5c6-4ee7-88cf-811e8dc07f88.jpg",
-      "date": "Wed, 23 Dec 2026 07:10:44 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Motika",
-      "title": "Дома си е дома",
-      "description": "Виена си е Виена.",
-      "url": "https://motika.mk/doma-si-e-doma/",
-      "image": "https://motika.mk/wp-content/uploads/2026/12/23/d200e7fb-7441-4251-b7e4-eefc297c08e5.jpg",
-      "date": "Wed, 23 Dec 2026 07:08:31 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Motika",
-      "title": "Кумановска креативност: Вака се украсува џип за нова година",
-      "description": "Продолжува трендот на украсување возила за Нова Година.",
-      "url": "https://motika.mk/kumanovska-kreativnost-vaka-se-ukrasuva-zip-za-nova-godina/",
-      "image": "https://motika.mk/wp-content/uploads/2026/12/23/05caf509-479e-43b0-ac39-d391cb59ef47.jpg",
-      "date": "Wed, 23 Dec 2026 07:07:19 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Motika",
-      "title": "Македонска кафанска технолоџија",
-      "description": "21 век е, уште ли ќе викаме „Келнер“ како да сме во 19-ти? Денес сѐ е на копче.",
-      "url": "https://motika.mk/makedonska-kafanska-tehnolozija/",
-      "image": "https://motika.mk/wp-content/uploads/2026/12/23/6d846060-279f-4dd3-aa53-dc9d890cf598.jpg",
-      "date": "Wed, 23 Dec 2026 07:03:54 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Motika",
-      "title": "Мало Бугарче вози голем камион",
-      "description": "Одвај со прстите стига до гаста, но важно го испекол занаетот.",
-      "url": "https://motika.mk/malo-bugarce-vozi-golem-kamion/",
-      "image": "https://motika.mk/wp-content/uploads/2026/12/23/f7d2adc9e25e49fdbeef40f7a55f37d5.jpg",
-      "date": "Wed, 23 Dec 2026 07:01:13 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Motika",
-      "title": "Бугарски луксуз: Однадвор ќе помислиш дека е некоја гаража, а внатре берберот си го средил салонот – делукс",
-      "description": "После некој ќе каже немало разлика дали си во ЕУ или не си. Е па пријатели, гледајте што пропуштате:",
-      "url": "https://motika.mk/bugarski-luksuz-od-nadvor-ke-pomislis-deka-e-nekoja-garaza-a-vnatre-berberot-si-go-sredil-salonot-deluks/",
-      "image": "https://motika.mk/wp-content/uploads/2026/12/23/ba721e2f321e4c5fb1465a0ab086ca48.jpg",
-      "date": "Wed, 23 Dec 2026 06:57:08 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Motika",
-      "title": "Овчари од Канарските Острови се спуштаат по карпи со стап, а техниката се вика „Салто дел пастор“",
-      "description": "Навистина е импресивно на какви се генијални начини може да се искористи еден подолг стап ако се симнувате од планина.",
-      "url": "https://motika.mk/ovcari-od-kanarskite-ostrovi-se-spustaat-po-karpi-so-stap-a-tehnikata-se-vika-salto-del-pastor/",
-      "image": "https://motika.mk/wp-content/uploads/2026/12/23/5fb119dc1e274047bbb7794380b1b2b6.jpg",
-      "date": "Wed, 23 Dec 2026 06:19:15 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Motika",
-      "title": "20-годишен дигитален номад од Бразил живее два месеца во Скопје, а во еден ноќен клуб чекал два часа и не го пуштиле: Тој прашува зошто Македонците се такви, а еве што му одговорија скопјани",
-      "description": "Дваесетгодишен Бразилец кој работи на далечина како дигитален номад и веќе два месеца живее во Скопје, објави детален пост на социјалните мрежи во кој го опиша својот однос „љубов и омраза“ кон животот во Македонија. Иако е воодушевен од трошоците за живот и пријателите што ги стекнал, тој отворено праша зошто одредени угостителски објекти и ...",
-      "url": "https://motika.mk/20-godisen-digitalen-nomad-od-brazil-zivee-dva-meseca-vo-skopje-a-vo-eden-noken-klub-cekal-dva-casa-i-ne-go-pustile-toj-prasuva-zosto-makedoncite-se-takvi-a-eve-sto-mu-odgovorija-skopjani/",
-      "image": "https://motika.io/media/2026/12/22/img-317866d6-734c-4c61-9c30-c2c12e4f6c06-1.webp",
-      "date": "Tue, 22 Dec 2026 11:05:10 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Motika",
-      "title": "Ретка охридска икона од 14 век изработена со свила и позлатени сребрени нишки денес се чува во Белград, а никој не знае како заминала од Охрид",
-      "description": "Во Музејот на применета уметност во Белград се наоѓа исклучително редок примерок на средновековната уметност со потекло од Охрид. Станува збор за икона на Пресвета Богородица со Христос, датирана во 14 век, со димензии од 28,5 на 21,5 сантиметри. Особено значајна е нејзината техника на изработка, која на единствен начин обединува иконопис и прецизен уметнички ...",
-      "url": "https://motika.mk/retka-ohridska-ikona-od-14-vek-izrabotena-so-svila-i-pozlateni-srebreni-niski-denes-se-cuva-vo-belgrad-a-nikoj-ne-znae-kako-zaminala-od-ohrid/",
-      "image": "https://motika.io/media/2026/12/22/img-679c65ce-48ec-4962-8ad1-1ef8e649e39e-1.jpg",
-      "date": "Tue, 22 Dec 2026 10:59:33 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Motika",
-      "title": "Варени јајца или омлет за појадок, еве што навистина помага повеќе за слабеење според нутриционистите",
-      "description": "Јајцата долго време се дел од многу менија за слабеење, и тоа со добра причина – тие се достапни, брзи за подготовка и богати со квалитетни протеини. Сепак, кога ќе одлучите да јадете повеќе јајца, се поставува ново прашање: дали е подобро да земете неколку варени јајца од фрижидер или да направите омлет? Иако обете ...",
-      "url": "https://motika.mk/vareni-jajca-ili-omlet-za-pojadok-eve-sto-navistina-pomaga-poveke-za-slabeene-spored-nutricionistite/",
-      "image": "https://motika.io/media/2026/12/22/img-fe5a57ea-7508-4329-a52b-6765a804c662-1.jpg",
-      "date": "Tue, 22 Dec 2026 10:58:27 +0000"
     }
   ],
   "de": [
+    {
+      "category": "de",
+      "source": "Tarnkappe",
+      "title": "ShinyHunters: Plante Hacker Auftragsmord an Google-Sicherheitsforscher?",
+      "description": "ShinyHunters im Visier: Ein mutmaßlicher Hacker soll einen Auftragsmord an einem Google-Sicherheitsforscher und Ex-Komplizen geplant haben. Der Artikel ShinyHunters: Plante Hacker Auftragsmord an Google-Sicherheitsforscher? erschien zuerst auf TARNKAPPE.INFO",
+      "url": "https://tarnkappe.info/artikel/cyberangriffe/shinyhunters-auftragsmord-google-forscher-337438.html",
+      "image": "https://cdn.tarnkappe.info/wpimg/shinyhunters-auftragsmord-google-forscher",
+      "date": "Wed, 23 Dec 2026 15:53:05 +0000"
+    },
     {
       "category": "de",
       "source": "Tarnkappe",
@@ -443,18 +452,63 @@
       "url": "https://tarnkappe.info/artikel/smartphones/iphone-fernsperre-336937.html",
       "image": "https://cdn.tarnkappe.info/wp-content/uploads/apple-hardware-auf-pump-scaled.jpeg",
       "date": "Fri, 11 Dec 2026 15:11:31 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "Falsches Sicherheitsgefühl: 20 Apps zum Aufspüren versteckter Kameras versagten",
-      "description": "Die EFF testete 20 Apps (Android und iOS), um versteckte Kameras aufzuspüren. Viele sind kostenpflichtig, keine funktionierte zuverlässig. Der Artikel Falsches Sicherheitsgefühl: 20 Apps zum Aufspüren versteckter Kameras versagten erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/artikel/it-sicherheit/datenschutz/falsches-sicherheitsgefuehl-20-apps-zum-aufspueren-versteckter-kameras-versagten-336926.html",
-      "image": "https://cdn.tarnkappe.info/wp-content/uploads/blick-durch-das-guckloch.jpg",
-      "date": "Fri, 11 Dec 2026 11:58:23 +0000"
     }
   ],
   "eng": [
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Did Colossal Biosciences Misrepresent Its ‘Dire Wolf’ Genetic Engineering? Here’s What We Know",
+      "description": "The New York Times and ‘de-extinction’ startup Colossal Biosciences have accused each other of errors, omissions, and misrepresentations. So, who’s correct?",
+      "url": "https://gizmodo.com/did-colossal-biosciences-misrepresent-its-dire-wolf-genetic-engineering-heres-what-we-know-2000855822",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Colossal-Lobby-Top-Image-1280x853.jpeg",
+      "date": "Wed, 23 Dec 2026 15:45:45 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "‘3 Body Problem’ Season 2 Trailer Shows the Beginning of the Endgame",
+      "description": "The Netflix series based on Liu Cixin's epic sci-fi novel trilogy returns January 14.",
+      "url": "https://gizmodo.com/3-body-problem-season-2-trailer-shows-the-beginning-of-the-endgame-2000855528",
+      "image": "https://gizmodo.com/app/uploads/2026/12/3BodyProblem_s2-1280x853.jpg",
+      "date": "Wed, 23 Dec 2026 15:30:25 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "‘Werwulf’ May Be the World’s First Bleak-Buster",
+      "description": "Aaron Taylor-Johnson, Lily-Rose Depp, and Willem Dafoe star in the harrowing film from Robert Eggers.",
+      "url": "https://gizmodo.com/werwulf-review-robert-eggers-movie-film-aaron-taylor-johnson-2000851419",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Werwulf-movie-review-1280x853.jpg",
+      "date": "Wed, 23 Dec 2026 15:00:48 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "All Hell Breaks Loose in the First Trailer for Curry Barker’s ‘Anything but Ghosts’",
+      "description": "'Anything But Ghosts,' starring David Harbour, Aaron Paul, and Bryce Dallas Howard, sees a trio of con-men ghost hunters get in way over their heads.",
+      "url": "https://gizmodo.com/curry-barker-obsession-anything-but-ghosts-trailer-2000856096",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Anything-But-Ghosts-Curry-Barker-Chris-Reinacher-Cooper-Tomlinson-1280x855.jpg",
+      "date": "Wed, 23 Dec 2026 14:39:59 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Kevin Feige Promises the MCU Will Be Simple Again Post-‘Secret Wars’",
+      "description": "2028's 'X-Men,' 'Ghost Rider,' and 'Black Panther III' will all be set in the same, singular universe.",
+      "url": "https://gizmodo.com/kevin-feige-promises-the-mcu-will-be-simple-again-post-secret-wars-2000855774",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Feige-Downey-Doomsday-premiere-1280x853.jpg",
+      "date": "Wed, 23 Dec 2026 13:30:15 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Could ‘Iron Man 4’ Be in the Works at Marvel?",
+      "description": "Plus, a new clip from Jeremy Saulnier's 'Slayground.'",
+      "url": "https://gizmodo.com/could-iron-man-4-be-in-the-works-at-marvel-2000855678",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Iron-Man-ms-1280x853.jpg",
+      "date": "Wed, 23 Dec 2026 12:00:40 +0000"
+    },
     {
       "category": "eng",
       "source": "Gizmodo",
@@ -583,57 +637,30 @@
     },
     {
       "category": "eng",
-      "source": "Gizmodo",
-      "title": "Robotics Company Figure Announces New Research Facility—and It Looks Creepy as Hell",
-      "description": "\"Every few minutes, the whole fleet uploads its successes and failures.\"",
-      "url": "https://gizmodo.com/robotics-company-figure-announces-new-research-facility-and-it-looks-creepy-as-hell-2000855404",
-      "image": "https://gizmodo.com/app/uploads/2026/12/figure-facility-1280x853.jpg",
-      "date": "Tue, 22 Dec 2026 20:00:01 +0000"
+      "source": "Lifehacker",
+      "title": "ChatGPT Skydive Is Equal Parts Impressive and Unsettling",
+      "description": "Skydive is fast; maybe too fast.",
+      "url": "https://lifehacker.com/tech/chatgpt-skydive-is-equal-parts-impressive-and-unsettling?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01MAHAB5KGHMR5EHCB0AC4878K/hero-image.webp",
+      "date": "Wed, 23 Dec 2026 14:30:00 +0000"
     },
     {
       "category": "eng",
-      "source": "Gizmodo",
-      "title": "Anthropic Issues Heartfelt Apology—to Its Own AI Model",
-      "description": "The company says it's not sure if Claude is (or could ever become) conscious. Better to be safe than sorry, though.",
-      "url": "https://gizmodo.com/anthropic-issues-heartfelt-apology-to-its-own-ai-model-2000855383",
-      "image": "https://gizmodo.com/app/uploads/2026/06/Anthropic-1280x853.jpg",
-      "date": "Tue, 22 Dec 2026 19:30:32 +0000"
+      "source": "Lifehacker",
+      "title": "This Eufy Smart Lock With Palm Vein Recognition Is $100 Off Right Now",
+      "description": "Eufy’s FamiLock smart lock is on sale, with prices (depending on configuration) starting at $179.99.",
+      "url": "https://lifehacker.com/tech/eufy-smart-lock-palm-vein-recognition-sale-december-2026?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01MAH4G0D1MSBJNDP9FYKBDSRJ/hero-image.jpg",
+      "date": "Wed, 23 Dec 2026 14:00:00 +0000"
     },
     {
       "category": "eng",
-      "source": "Gizmodo",
-      "title": "SpaceX Pulls Off the Double Starship Catch",
-      "description": "This marks the world's first full recovery of an orbital launch system.",
-      "url": "https://gizmodo.com/watch-live-as-spacex-tries-to-complete-the-first-double-starship-catch-today-2000855204",
-      "image": "https://gizmodo.com/app/uploads/2026/12/starship-catch-1280x853.jpeg",
-      "date": "Tue, 22 Dec 2026 18:12:07 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "‘Avengers: Doomsday’ Just Crossed the $1 Billion Mark",
-      "description": "Marvel's latest tied 'Spider-Man: Brand New Day' in reaching a major milestone.",
-      "url": "https://gizmodo.com/avengers-doomsday-just-crossed-the-1-billion-mark-2000855304",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Avengers-Doomsday-Chris-Evans-1280x853.jpg",
-      "date": "Tue, 22 Dec 2026 17:45:05 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Here’s What Happened When Smirnoff Assembled for a Super House Party inspired by Marvel Studios’ “Avengers: Doomsday”",
-      "description": "The world’s #1 vodka teamed up with some “Avengers: Doomsday” to throw an immersive, 21+ fan experience like no other. See Marvel Studios’ “Avengers: Doomsday,” now playing in theaters.",
-      "url": "https://gizmodo.com/heres-what-happened-when-smirnoff-assembled-for-a-super-house-party-inspired-by-marvel-studios-avengers-doomsday-2000855240",
-      "image": "https://gizmodo.com/app/uploads/2026/12/dumond-Smirnoff-GRR-1292026-00014-1280x853.jpg",
-      "date": "Tue, 22 Dec 2026 17:42:27 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "A Security Camera Caught the Ground Splitting Open in Japan, Revealing Something Scientists Almost Never See",
-      "description": "In an incredibly lucky moment, a private security camera caught a moment from an earthquake that scientists rarely get to directly observe.",
-      "url": "https://gizmodo.com/a-security-camera-caught-the-ground-splitting-open-in-japan-and-scientists-spotted-something-rare-2000855285",
-      "image": "https://gizmodo.com/app/uploads/2026/12/marker-map-security-footage-kumamoto-earthquake-1280x853.jpg",
-      "date": "Tue, 22 Dec 2026 17:35:08 +0000"
+      "source": "Lifehacker",
+      "title": "This Massive 75-Inch QLED TV Is 40% Off Right Now",
+      "description": "The 75-inch Hisense U8QG QLED TV is now $1,197.97, down from $1,998.",
+      "url": "https://lifehacker.com/tech/hisense-u8qg-75-inch-qled-tv-sale-december-2026?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01MAH3VA3CQK56TJ7QB4QD4ZYT/hero-image.jpg",
+      "date": "Wed, 23 Dec 2026 13:30:00 +0000"
     },
     {
       "category": "eng",
@@ -697,33 +724,6 @@
       "url": "https://lifehacker.com/tech/you-can-now-mostly-disable-ai-tools-in-photoshop?utm_medium=RSS",
       "image": "https://lifehacker.com/imagery/articles/01MAF5C73ZNY57QCHCA1W645MN/hero-image.jpg",
       "date": "Tue, 22 Dec 2026 15:30:00 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "Xbox Live Is Down",
-      "description": "If you're having trouble connecting to Xbox Live this morning, you're not alone.",
-      "url": "https://lifehacker.com/tech/xbox-live-is-down?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01MAF1Y31S27GMRRA3RFTJ1RTJ/hero-image.jpg",
-      "date": "Tue, 22 Dec 2026 14:33:25 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "Here's How to Tell That LastPass Security Email Is Actually a Scam",
-      "description": "\"LastPass\" likely isn't warning you about a security issue with your account.",
-      "url": "https://lifehacker.com/tech/is-this-lastpass-email-a-scam?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01MADDSH2PNT6E6SBS6J8XQDPJ/hero-image.jpg",
-      "date": "Tue, 22 Dec 2026 14:30:00 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "These Samsung Galaxy Watches Are All on Sale and Arrive Before Christmas",
-      "description": "This Galaxy Watch 9 deal brings the latest models to a record-low price.",
-      "url": "https://lifehacker.com/tech/samsung-galaxy-watch-9-sale-december-2026?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01KY58Q23AQY1N8Y6258KV9MYY/hero-image.jpg",
-      "date": "Tue, 22 Dec 2026 14:00:00 +0000"
     }
   ],
   "starwars": [
