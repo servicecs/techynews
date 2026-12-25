@@ -1,6 +1,60 @@
 {
-  "updated": "2026-12-25T08:43:04.545308+00:00",
+  "updated": "2026-12-25T16:19:17.506281+00:00",
   "mkd": [
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "Уредите во SmartThings може да се контролираат и преку ChatGPT, но паметните брави засега не",
+      "description": "ChatGPT може да ви каже дали влезната врата е заклучена, но не и да ја заклучи или отклучи. Тоа е едно од ограничувањата на новата врска меѓу SmartThings, платформата на Samsung за паметен дом и асистентот на OpenAI, која е сè уште во рана, експериментална верзија. Samsung ја објавија на 10 ноември на форумот на […]",
+      "url": "https://smartportal.mk/novosti/tehnologii/smartthings-uredi-chatgpt/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/a-tablet-with-smart-home-Depositphotos_190775998_XL-150x150.webp",
+      "date": "Fri, 25 Dec 2026 11:41:05 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "Астронаутите на Apollo 8 во 1968 година веројатно случајно фотографирале тест на кинеска хидрогенска бомба",
+      "description": "Додека Apollo 8 на 27 декември 1968 година се враќал од првиот лет со луѓе околу Месечината, Кина на полигонот Лоп Нур тестирала хидрогенска бомба со јачина од околу три мегатони. Речиси 58 години подоцна, изгледа дека екипажот тој момент и го фотографирал, без да знае. Наодот на 22 декември го објави на X Нитаршан […]",
+      "url": "https://smartportal.mk/novosti/ai/apollo-8-astronauti-1968-slucajno-fotografirale-test-hidrogenska-bomba/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/earth-from-universe-taken-20km-Depositphotos_30684089_XL-150x150.webp",
+      "date": "Fri, 25 Dec 2026 11:26:00 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "Anthropic објавија 222 трудови на Claude од криптографија и математика, а реакциите се поделени",
+      "description": "Anthropic на 22 декември на GitHub објавија 222 трудови од криптографија и теоретска информатика, а како автор на сите е наведен само Claude, нивниот модел на вештачка интелигенција. Како што пишува Scientific American, резултатите се главно теоретски и имаат ограничен практичен ефект врз постоечките системи за шифрирање, па за обичните корисници засега веројатно ништо не […]",
+      "url": "https://smartportal.mk/novosti/ai/anthropic-objavija-222-trudovi-na-claude-od-kriptografija-i-matematika/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/blue-of-ring-and-gears-Depositphotos_92419782_XL-150x150.webp",
+      "date": "Fri, 25 Dec 2026 10:37:22 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "YouTube Premium доби „редица“ за видеа на телевизорите, „AI плејлисти“ и нови икони за апликацијата",
+      "description": "„Редицата“ за видеа, која претплатниците на YouTube Premium ја добија уште во 2023 година, а досега работеше само на телефоните и таблет компјутерите, сега доаѓа и на телевизорите. YouTube ја најави во објава на својота страница за поддршка, заедно со уште неколку новини кои постепено стигнуваат до Premium корисниците во целиот свет. На телевизор видеото […]",
+      "url": "https://smartportal.mk/novosti/servisi/youtube-premium-queue-tv-ai-plejlisti/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/youtube-social-icon-showing-interior-Depositphotos_524161728_XL.webp",
+      "date": "Fri, 25 Dec 2026 09:54:41 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "Microsoft работи на побрзо читање и запишување на SSD дисковите во Windows 11",
+      "description": "Windows 11 треба да добие изворна поддршка за NVMe, протоколот преку кој работат побрзите SSD дискови. Досега системот командите за овие дискови ги преведува од SCSI, стандард од времето на класичните тврди дискови, а тоа дополнително го оптоварува процесорот. Планот го претстави Грег Гарберн, инженер во Microsoft, на конференцијата Future of Memory and Storage во […]",
+      "url": "https://smartportal.mk/novosti/operativni-sistemi/microsoft-rabotat-na-pobrza-rabota-na-ssd-diskovi-windows-11/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/paris-france-apr-2024-two-Depositphotos_736705906_XL-150x150.webp",
+      "date": "Fri, 25 Dec 2026 09:36:14 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "CachyOS за една година собра над два милиони кликови за преземање и доби серверска верзија",
+      "description": "CachyOS веќе е вториот најкористен Linux систем на Steam, а сега и тимот што ја развива дистрибуцијата објави колкав е интересот за неа. Според годишниот преглед, од 24 декември лани до 23 декември годинава, на директните линкови за преземање е кликнато 2.015.760 пати. Тоа не се два милиони инсталации, ниту два милиони корисници, бидејќи бројачот […]",
+      "url": "https://smartportal.mk/novosti/operativni-sistemi/cachyos-za-edna-godina-nad-dva-milioni-prezemanja/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/cachyos-home-1-150x150.webp",
+      "date": "Fri, 25 Dec 2026 08:49:38 +0000"
+    },
     {
       "category": "mkd",
       "source": "SmartPortal",
@@ -39,237 +93,183 @@
     },
     {
       "category": "mkd",
-      "source": "SmartPortal",
-      "title": "WhatsApp почна да воведува заштита од идните квантни компјутери во разговорите меѓу двајца корисници",
-      "description": "Пораките на WhatsApp постепено добиваат дополнителна заштита, но засега нема објаснување како корисникот да провери дали и неговиот разговор ја има. Meta објави дека почнале да воведуваат хибридна пост-квантна заштита во шифрирањето од крај до крај, најпрво за пораките меѓу двајца корисници на мобилните телефони и на веб. Компанијата не наведува колку разговори веќе ја […]",
-      "url": "https://smartportal.mk/novosti/softver-prog/whatsapp-zastita-idni-kvantni-kompjuteri/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/11/sankt-petersburg-russia-january-24-Depositphotos_181580026_XL-150x150.webp",
-      "date": "Thu, 24 Dec 2026 10:50:38 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Proton тврдат дека нивниот преведувач е подобар од Google Translate врз основа на сопствен тест",
-      "description": "Пред три дена пишувавме за Proton Translate, кој на корисниците им ветува поприватен превод. Во истата објава Proton има и едно посмело тврдење, дека неговиот бесплатен преведувач бил подобар од Google Translate на „слеп“ тест. Учесниците оценувале преводи од двата сервиса со оценка од 1 до 5, без да знаат кој превод од каде доаѓа. […]",
-      "url": "https://smartportal.mk/novosti/servisi/proton-tvrdat-deka-nivniot-preveduvac-e-podobar-od-google-translate/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/image-transformation-1-150x150.webp",
-      "date": "Thu, 24 Dec 2026 10:25:09 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Apple наводно го тестира iPhone Duo 2 со модул за камери сличен на iPhone 18 Pro",
-      "description": "Првиот iPhone Duo има само главна и ултраширока камера, па може да се каже дека има повеќе сличности со iPhone Air, а кај наредната генерација Apple наводно подготвува промени токму во тој дел. Компанијата тестира прототип на iPhone Duo 2 со модул за камери сличен на оној кај iPhone 18 Pro и планира да ги […]",
-      "url": "https://smartportal.mk/novosti/smartfoni/apple-navodno-testira-iphone-duo-so-modul-za-kameri-slicen-na-iphone-18-pro/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/hand-holding-testing-new-apple-Depositphotos_913954850_XL-150x150.webp",
-      "date": "Thu, 24 Dec 2026 10:08:57 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "CachyOS стана вториот најкористен Linux систем на Steam и е далеку пред Ubuntu",
-      "description": "Ubuntu долго време беше првата препорака за секој што сака да проба Linux, но „гејмерите“ на Steam сè почесто избираат нешто друго. Во ноемвриската анкета на Valve CachyOS има 16% од Linux корисниците и е веднаш зад SteamOS, системот на Valve, кој држи 21,66%. Пред една година CachyOS имаше 6,74%. Порасна и Bazzite, од 5,53% […]",
-      "url": "https://smartportal.mk/novosti/operativni-sistemi/cachyos-vtoriot-najkoristen-linux-sistem-na-steam/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/2611-package-installer-150x150.webp",
-      "date": "Thu, 24 Dec 2026 08:56:06 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Google бара најава за повеќе од три страници резултати на компјутер, дури и во приватен режим",
-      "description": "Кој пребарува на Google од компјутер без најава, сега може да ги види само првите три страници со резултати. При обид да се отвори четвртата, страницата се блокира со пораката „Sign in to verify you’re a human and see more results“, односно Google бара најава со сметка за да потврди дека корисникот е човек. Промената […]",
-      "url": "https://smartportal.mk/novosti/veb-i-bezbednost/google-bara-najava-za-poveke-od-tri-stranici-rezultati/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/cropped-view-man-using-laptop-Depositphotos_208504126_XL-150x150.webp",
-      "date": "Wed, 23 Dec 2026 18:28:18 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Скриена поставка во iPhone сугерира нов изглед на Photos со најновите фотографии најгоре",
-      "description": "Кој во Photos на iPhone ги бара најновите фотографии, ги наоѓа на дното од галеријата. Тоа можеби наскоро ќе се смени, бидејќи во iOS е пронајдена скриена поставка што го превртува редоследот. Откритието го објави pdfu на X, корисник што објавува неофицијални информации за Apple. Според него, Apple тестира редизајн на Library делот во кој […]",
-      "url": "https://smartportal.mk/novosti/softver-prog/skriena-iphone-postavka-sugerira-nov-izgled-na-photos/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/photos-app-icon-on-apple-Depositphotos_440712724_XL.webp",
-      "date": "Wed, 23 Dec 2026 18:14:05 +0000"
+      "source": "Motika",
+      "title": "Ја пронајдовме елката на македонските политичари",
+      "description": "Ние народот, ги користиме тие од најдолниот ред, над нас се локалните власти, а над нив се централните. Така кога ќе се олесни горниот, сите добиваме тоа за што сме гласале.",
+      "url": "https://motika.mk/ja-pronajdovme-elkata-na-makedonskite-politicari/",
+      "image": "https://motika.mk/wp-content/uploads/2026/12/25/19e3cc7c41c64fd3912bb2326c94fb7d.jpg",
+      "date": "Fri, 25 Dec 2026 12:05:05 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Дадилките во САД добиваат божиќни бонуси и над 25.000 долари – а некои родители сè уште мислат дека не даваат доволно",
-      "description": "За некои богати семејства во САД, празничниот бонус за дадилката значи многу повеќе од чек ставен во честитка. Станува збор за илјадници долари во готовина, дизајнерски додатоци, персонализирани подароци и јасна потврда дека личноста што помага во одгледувањето на децата е цврсто дел од семејниот буџет, но и од семејниот круг. Само прашајте ја Кристин ...",
-      "url": "https://motika.mk/dadilkite-vo-sad-dobivaat-bozikni-bonusi-i-nad-25-000-dolari-a-nekoi-roditeli-se-uste-mislat-deka-ne-davaat-dovolno/",
-      "image": "https://motika.io/media/2026/12/25/img-f50803c9-b58b-4fb9-bef9-d3173bd363d9-1.jpg",
-      "date": "Fri, 25 Dec 2026 08:32:23 +0000"
+      "title": "Скопските полицајци добија нови Пежо 408-ки, а кавадаречките добија еколошко Ферари",
+      "description": "Ајде сега да видиме кој е појак.",
+      "url": "https://motika.mk/skopskite-policajci-dobija-novi-pezo-408-ki-a-kavadareckite-dobija-ekolosko-ferari/",
+      "image": "https://motika.mk/wp-content/uploads/2026/12/25/7d2c56b0eca2489f875e592fa9daf973.jpg",
+      "date": "Fri, 25 Dec 2026 12:02:34 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Робот ја состави Рубиковата коцка за 0,081 секунда и постави нов рекорд: Побрз е од човечки трепет на окото",
-      "description": "Робот развиен од јапонската компанија „Мицубиши електрик“ ја состави Рубиковата коцка за неверојатни 0,081 секунда, со што постави нов Гинисов светски рекорд, побрз од еден човечки трепет на окото. Роботот под назив TOKUFASTbot3 верзија 2, развиен во погонот на компанијата во Нагоја, го собори претходниот рекорд од 0,103 секунди што минатата година го постави тим ...",
-      "url": "https://motika.mk/robot-ja-sostavi-rubikovata-kocka-za-0081-sekunda-i-postavi-nov-rekord-pobrz-e-od-covecki-trepet-na-okoto/",
-      "image": "https://motika.io/serve_video/101dfe72-1257-4dd1-bcc8-dd3a78664b1d/",
-      "date": "Fri, 25 Dec 2026 07:51:28 +0000"
+      "title": "Ова е Сјули, кинеска Французинка што живее во Бугарија и на Бугарите им пее македонски песни",
+      "description": "Да ја проследиме нејзината симпатична изведба на „Македонско девојче“:",
+      "url": "https://motika.mk/ova-e-sjuli-kineska-francuzinka-sto-zivee-vo-bugarija-i-na-bugarite-im-pee-makedonski-pesni/",
+      "image": "https://motika.mk/wp-content/uploads/2026/12/25/6bcb6571249146b59c7c4f631eb1d6ab.jpg",
+      "date": "Fri, 25 Dec 2026 11:59:42 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Копилот на „United Airlines“ изгубил свест среде лет – па стјуардеса влегла во кабината да го слета авионот",
-      "description": "Пилот на авиокомпанијата „United Airlines“ бил принуден во средата да слета авион на пат кон Денвер со помош на стјуардеса, откако неговиот копилот ненадејно се срушил и, како што изгледало, изгубил свест во пилотската кабина среде лет. „Мојот прв офицер во моментов е онеспособен“, им соопштил пилотот на летот 800 на „United Airlines“ на контролорите ...",
-      "url": "https://motika.mk/kopilot-na-united-airlines-izgubil-svest-srede-let-pa-stjuardesa-vlegla-vo-kabinata-da-go-sleta-avionot/",
-      "image": "https://motika.io/media/2026/12/25/img-737b7901-0e00-46d4-b09e-bd4e9a5f53aa-1.jpg",
-      "date": "Fri, 25 Dec 2026 07:47:01 +0000"
+      "title": "Охридски новогодишен чочек (Мотика хит на месецот)",
+      "description": "Уште ова им фалеше на охриѓани и сега може да кажат дека се 100% спремни за дочекот на новата 2027 година. И кога ќе видиш ваква некоја позитивна работа од Охрид, се знае кој стои позади неа – Вик Какаротски (еве линк).",
+      "url": "https://motika.mk/ohridski-novogodisen-cocek-motika-hit-na-mesecot/",
+      "image": "https://motika.mk/wp-content/uploads/2026/12/25/732bf7ddca4443a5a663593064019a18.jpg",
+      "date": "Fri, 25 Dec 2026 11:54:34 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Вака децата во Сибир одат во градинка на минус 50: Сликите се гледаат во неверување, а за сибирските дечиња тоа е секојдневие – унти, ваљенки и скафандери го прават екстремниот студ поднослив",
-      "description": "Снимката од девојче и момче кои на температура од минус 50 степени одат во градинка во сибирскиот град Јакутск стана вирална на социјалните мрежи. Таа е објавена во момент кога екстремниот студ ги принудил локалните власти да ја организираат наставата за учениците на далечина. Вниманието на корисниците на социјалните мрежи го привлече снимката на дечињата ...",
-      "url": "https://motika.mk/vaka-decata-vo-sibir-odat-vo-gradinka-na-minus-50-slikite-se-gledaat-vo-neveruvane-a-za-sibirskite-decina-toa-e-sekojdnevie-unti-valenki-i-skafanderi-go-pravat-ekstremniot-stud-podnosliv/",
-      "image": "https://motika.io/media/2026/12/25/img-beedba0e-1a38-476b-81b0-aac9c38bd3b2-1.jpg",
-      "date": "Fri, 25 Dec 2026 07:44:38 +0000"
+      "title": "Интервју со 16-годишниот Владимир Грчев: Секоја сабота патувал од Кочани до Скопје за да учи програмирање, а денес е првиот Македонец поканет на Харвард",
+      "description": "На само 16 години е повеќекратен државен првак, освојувач на европско злато, светска бронза, балканско сребро и уште низа олимписки признанија. Од шесто одделение е дел од македонските национални тимови по информатика, а неговата следна дестинација е Харвард. Од момчето кое секоја сабота патувало од Кочани до Скопје за да учи програмирање, Владимир стигна до ...",
+      "url": "https://motika.mk/intervju-so-16-godisniot-vladimir-grcev-sekoja-sabota-patuval-od-kocani-do-skopje-za-da-uci-programirane-a-denes-e-prviot-makedonec-pokanet-na-harvard/",
+      "image": "https://motika.io/media/2026/12/25/4ad98f65-2f3e-428c-bf3d-033c66239b54.jpg",
+      "date": "Fri, 25 Dec 2026 11:39:02 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Жртва на тортура спасена од брза реакција на купувачка која го препознала нејзиниот знак со рака за помош при семејно насилство",
-      "description": "Млада жена која била изложена на вистинско мачење била спасена откако нејзиниот знак со рака за помош го забележала случајна купувачка во продавница за бела техника во Англија. Безбедносните камери во продавницата „Currys“ во градот Слау го снимиле моментот кога 21-годишната жртва очајнички го покажала меѓународниот „Сигнал за помош“ додека пазарувала заедно со својот насилник, ...",
-      "url": "https://motika.mk/zrtva-na-tortura-spasena-od-brza-reakcija-na-kupuvacka-koja-go-prepoznala-nejziniot-znak-so-raka-za-pomos-pri-semejno-nasilstvo/",
-      "image": "https://motika.io/media/2026/12/25/img-253d7ef2-cca7-42d7-9ace-967479ab9c98-1.jpg",
-      "date": "Fri, 25 Dec 2026 07:39:29 +0000"
+      "title": "Погледнете го болниот момент кога маж дознава дека неговиот омилен пејач всушност не постои",
+      "description": "Водител на поткаст во реално време дозна дека блуз-уметникот на кого во последно време особено се навлекол всушност претставува музика генерирана од вештачка интелигенција. Дали некогаш сте го виделе точниот миг кога некој открива дека неговиот омилен пејач е само компјутерска програма што воопшто не постои? Сè се случило пред камери за време на една ...",
+      "url": "https://motika.mk/poglednete-go-bolniot-moment-koga-maz-doznava-deka-negoviot-omilen-pejac-vsusnost-ne-postoi/",
+      "image": "https://motika.io/serve_video/f4c16811-de0a-4991-b543-b18fa05556b7/",
+      "date": "Fri, 25 Dec 2026 11:29:27 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "7 џиновски раси кучиња познати по верноста: Изгледаат застрашувачки, а всушност се најголеми мази",
-      "description": "На прв поглед делуваат толку моќно што ретко кој би се осмелил да им пријде без задршка. Меѓутоа, зад нивната импресивна големина, силни шепи и сериозен изглед често се кријат кучиња кои се исклучително нежни, приврзани и верни на своите луѓе. Џиновските раси кучиња се особено интересни токму поради тој контраст, бидејќи можат да изгледаат ...",
-      "url": "https://motika.mk/7-zinovski-rasi-kucina-poznati-po-vernosta-izgledaat-zastrasuvacki-a-vsusnost-se-najgolemi-mazi/",
-      "image": "https://motika.io/media/2026/12/24/img-803b54a9-4177-4821-b049-a4f172a1e862-1.jpg",
-      "date": "Thu, 24 Dec 2026 13:31:51 +0000"
+      "title": "Веќе 21 година стануваат в зори и без ниту денар собираат туѓо ѓубре по плажите – потегот на овие двајца старци ја трогна цела Австралија",
+      "description": "Скромна двојка беше наречена „Австралијци на годината“ откако снимка ги прикажа како собираат отпад на популарна туристичка локација. Видеото, споделено на социјалните мрежи, ги прикажува двајцата во спортска облека како носат полни кеси со ѓубре покрај морето во Кијама, крајбрежно место на 122 километри јужно од Сиднеј. Џералд Тенсен, кој ги снимил, побарал помош за ...",
+      "url": "https://motika.mk/veke-21-godina-stanuvaat-v-zori-i-bez-nitu-denar-sobiraat-tugo-gubre-po-plazite-potegot-na-ovie-dvajca-starci-ja-trogna-cela-avstralija/",
+      "image": "https://motika.io/media/2026/12/25/img-b4cd199f-da7b-4eb9-bc1f-620b88ce2565-1.jpg",
+      "date": "Fri, 25 Dec 2026 11:26:47 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Одземени дури 47,5 тони канабис во Македонија: 12 фирми останаа без лиценци по аферата со петте тони во Србија",
-      "description": "Околу 47,5 тони канабис се одземени во Македонија по спроведени 43 контроли на компании кои имаат лиценци за одгледување канабис за медицински цели. На 12 компании им биле одземени лиценците, а во моментов 31 компанија сè уште има дозвола за производство, соопштило македонското Министерство за внатрешни работи. Како започнаа масовните контроли низ земјава Контролите следуваат ...",
-      "url": "https://motika.mk/odzemeni-duri-475-toni-kanabis-vo-makedonija-12-firmi-ostanaa-bez-licenci-po-aferata-so-pette-toni-vo-srbija/",
-      "image": "https://motika.io/media/2026/12/24/img-25ef8af9-89d2-437a-b819-57e39306d474-1.jpg",
-      "date": "Thu, 24 Dec 2026 13:30:23 +0000"
+      "title": "Скопјани, внимавајте што правите по 22 часот: Оваа секојдневна навика може да ве чини 3.000 денари казна",
+      "description": "Скопјани кои ќе бидат затекнати како фрлаат комунален отпад по 22 часот можат да заработат парична казна од 50 евра, односно околу 3.000 денари. Забраната за одлагање отпад во контејнерите важи секоја вечер од 22 часот навечер до 6 часот наутро, а се однесува и на колективните и на индивидуалните станбени објекти низ градот. Одлуката ...",
+      "url": "https://motika.mk/skopjani-vnimavajte-sto-pravite-po-22-casot-ovaa-sekojdnevna-navika-moze-da-ve-cini-3-000-denari-kazna/",
+      "image": "https://motika.io/media/2026/12/25/img-c61479a6-6856-4da7-b16f-b549dd383de2-1.png",
+      "date": "Fri, 25 Dec 2026 11:25:23 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Финската бебешка кутија вклучува облека и душек: Почнала во 1930-тите години поради конкретна јавна потреба",
-      "description": "Во Финска, идните мајки можат да добијат кутија исполнета со голем дел од работите што ќе им бидат потребни во првите неколку месеци од животот на бебето. Внатре има бебешки бодија, чорапчиња, ќебенца, прибор за капење, па дури и облека што ги топли најмалите за време на финската зима. Откако сè ќе се извади, самата ...",
-      "url": "https://motika.mk/finskata-bebeska-kutija-vklucuva-obleka-i-dusek-pocnala-vo-1930-tite-godini-poradi-konkretna-javna-potreba/",
-      "image": "https://motika.io/media/2026/12/24/img-e94d015a-2d0e-4e4b-958a-100a0d50e507-1.jpg",
-      "date": "Thu, 24 Dec 2026 13:27:36 +0000"
+      "title": "„Ботокс во тегла“ без одење под игла? Дерматолог открива што кремите со пептиди навистина им прават на брчките и што е мит, а што вистина",
+      "description": "Козметиката со пептиди што ветува ефект на ботокс без одење под игла последниве години прави вистински бум на полиците во дрогериите и парфимериите. Иако зад ваквите формули стои сериозна научна основа, стручњаците предупредуваат дека изразот „ботокс в тегла“ треба да се земе со резерва, бидејќи ниту една крема не може да продре до мускулите на ...",
+      "url": "https://motika.mk/botoks-vo-tegla-bez-odene-pod-igla-dermatolog-otkriva-sto-kremite-so-peptidi-navistina-im-pravat-na-brckite-i-sto-e-mit-a-sto-vistina/",
+      "image": "https://motika.io/media/2026/12/25/img-ff26fbac-29d7-4987-86f7-767fd22f6d84-1.jpg",
+      "date": "Fri, 25 Dec 2026 11:23:50 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Колку шеќер сте им давале на децата во првите две години: Научниците открија шокантна врска со анксиозноста и депресијата подоцна во животот",
-      "description": "Ограничената изложеност на шеќер во првите 1.000 дена по зачнувањето е поврзана со значително помал ризик од анксиозност и депресија подоцна во животот, покажува голема научна анализа на 66.223 учесници во базата UK Biobank. Според резултатите од истражувањето, исхраната на мајката за време на бременоста и раната исхрана на детето до околу двегодишна возраст имаат ...",
-      "url": "https://motika.mk/kolku-seker-ste-im-davale-na-decata-vo-prvite-dve-godini-naucnicite-otkrija-sokantna-vrska-so-anksioznosta-i-depresijata-podocna-vo-zivotot/",
-      "image": "https://motika.io/media/2026/12/24/img-b18367b5-6bf5-4eb2-b4ff-29ee393d3018-1.webp",
-      "date": "Thu, 24 Dec 2026 13:25:46 +0000"
+      "title": "Внимавајте како возите: „Безбеден град“ од денеска почнува да снима и казнува во 10 нови општини низ Македонија",
+      "description": "Системот „Безбеден град“ од денеска почнува да функционира и во југоисточна Македонија, каде што триесетина камери ќе ги регистрираат сообраќајните прекршоци на подрачјето на Секторот за внатрешни работи Струмица. Надлежните веќе го завршиле тестирањето на камерите, кои се поставени претежно на клучни сообраќајници и критични точки каде што постои зголемен ризик од сообраќајни несреќи и ...",
+      "url": "https://motika.mk/vnimavajte-kako-vozite-bezbeden-grad-od-deneska-pocnuva-da-snima-i-kaznuva-vo-10-novi-opstini-niz-makedonija/",
+      "image": "https://motika.io/media/2026/12/25/img-0533d492-9bff-47c5-9465-727253770b66-1.jpg",
+      "date": "Fri, 25 Dec 2026 11:20:42 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Жителите на мал град меѓу себе ќе поделат 800 милиони евра: Штотуку ја освоија главната награда на лотарија",
-      "description": "Понекогаш судбината си поигрува со човечките животи и подарува приказни кои повеќе личат на филмско сценарио или научна фантастика отколку на реалност. Токму таква приказна го одбележа овогодишното извлекување на традиционалната Божиќна лотарија „Ел Гордо“ во Шпанија, одржано на 22 декември. Во малиот град Аранда де Дуеро, сместен во провинцијата Бургос на северот на Шпанија ...",
-      "url": "https://motika.mk/zitelite-na-mal-grad-megu-sebe-ke-podelat-800-milioni-evra-stotuku-ja-osvoija-glavnata-nagrada-na-lotarija/",
-      "image": "https://motika.io/media/2026/12/24/img-449a5673-26b9-4fb0-9e27-274002a2954e-1.jpg",
-      "date": "Thu, 24 Dec 2026 13:22:50 +0000"
+      "title": "Од средношколска клупа до сопствена компанија: Ученици од Кавадарци освоија 5.000 евра почетен капитал за свој бизнис",
+      "description": "Од средношколска клупа до сопствена компанија – со ваква можност годината ја завршуваат учениците од СОУ Гимназија „Добри Даскалов“ од Кавадарци, чиј тим „СОС Шепа“ е победник на Националниот бизнис предизвик за средношколци „Heidelberg Future Business Challenge 2026“. На финалето, кое се одржа на Хајделберг Факултетот во Скопје, 12 средношколски тимови од осум училишта и ...",
+      "url": "https://motika.mk/od-srednoskolska-klupa-do-sopstvena-kompanija-ucenici-od-kavadarci-osvoija-5-000-evra-poceten-kapital-za-svoj-biznis/",
+      "image": "https://motika.io/media/2026/12/25/img-f211ceae-41b9-44bf-90d9-6bd5fb8723a5-1.jpg",
+      "date": "Fri, 25 Dec 2026 11:19:19 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Сигурни ли сте дека сакате во ЕУ: Австриец казнет со 150 евра оти му бил гласен будилникот в стан",
-      "description": "Австриец е казнет со 150 евра поради прегласен будилник, откако соседите го пријавиле бидејќи, како што тврдат, неговиот аларм повеќепати ги вознемирувал во раните утрински часови. Кристоф Бахер (37), кој живее во стан во планинскиот град Залфелден, во близина на Салцбург, вели дека првично мислел оти казната е шега, но властите се повикуваат на поплаките ...",
-      "url": "https://motika.mk/sigurni-li-ste-deka-sakate-vo-eu-avstriec-kaznet-so-150-evra-oti-mu-bil-glasen-budilnikot-v-stan/",
-      "image": "https://motika.io/media/2026/12/24/img-0711c03d-1976-4269-a4de-704a768e20d4-1.jpg",
-      "date": "Thu, 24 Dec 2026 13:20:59 +0000"
+      "title": "Новинарката Зорка Баковиќ го победила ракот на дебелото црево: „Еден навидум безопасен симптом упорно му го препишував на заморот, две години не знаев дека сум болна“",
+      "description": "Четири години не отишла на годишен одмор, сама се грижела за детето, градела новинарска кариера и живеела под постојан стрес. Во својата авторска емисија посветена на здравјето, Зорка Баковиќ редовно им укажувала на гледачите на значењето на превентивните прегледи, не насетувајќи дека и самата ќе се соочи со дијагноза на рак на дебелото црево. Необјаснивиот ...",
+      "url": "https://motika.mk/novinarkata-zorka-bakovik-go-pobedila-rakot-na-debeloto-crevo-eden-navidum-bezopasen-simptom-uporno-mu-go-prepisuvav-na-zamorot-dve-godini-ne-znaev-deka-sum-bolna/",
+      "image": "https://motika.io/media/2026/12/25/img-6a13cfdf-da59-41fb-97c9-28d04427ad30-1.jpg",
+      "date": "Fri, 25 Dec 2026 11:06:37 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Откриена заедничка особеност на дигестивниот систем кај луѓето што доживеале 100 години",
-      "description": "Кај луѓето што доживеале 100 години постои заедничка особеност на дигестивниот систем. Истражувачите откриле дека кај долговечните луѓе и кај многу младите луѓе во дигестивниот систем е присутен уникатен хемиски состав, кој го нема кај постарите лица на возраст од 85-89 години. Ова наведува на заклучок дека таа особеност може да биде знак на активно ...",
-      "url": "https://motika.mk/otkriena-zaednicka-osobenost-na-digestivniot-sistem-kaj-lugeto-sto-doziveale-100-godini/",
-      "image": "https://motika.io/media/2026/12/24/img-51607611-cbe4-4afc-9827-b970cb0d0537-1.jpg",
-      "date": "Thu, 24 Dec 2026 13:19:20 +0000"
+      "title": "Почна со скромен хонорар, почина како мултимилионер: Кој ќе го наследи баснословното богатство на Клинт Иствуд",
+      "description": "Холивудската легенда и повеќекратен оскаровец Клинт Иствуд, чија импресивна кариера траеше повеќе од седум децении, почина на 22 декември 2026 година, на 97-годишна возраст, на својот имот во Калифорнија. Покрај непроценливото филмско наследство, кое го сочинуваат култни остварувања како „Добриот, лошиот и грдиот“, „За грст долари“, „Непростено“ и „Валканиот Хари“, славниот актер и режисер зад ...",
+      "url": "https://motika.mk/pocna-so-skromen-honorar-pocina-kako-multimilioner-koj-ke-go-nasledi-basnoslovnoto-bogatstvo-na-klint-istvud/",
+      "image": "https://motika.io/media/2026/12/25/img-3adf4729-b85f-4328-9892-865e6bec60e2-1.jpg",
+      "date": "Fri, 25 Dec 2026 11:00:23 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Инфлуенсер фатен како мами на маратон откако го скратил поголемиот дел од патеката",
-      "description": "Еден фитнес-инфлуенсер беше фатен како мами на голем маратон, откако го скратил поголемиот дел од патеката пред да подигне награда за завршување на трката за помалку од три часа. Но Сеонг, јужнокорејски креатор на содржини кој на интернет објавува видеа од своите тренинзи, освоил специјална значка на маратонот во Тајпеј во Тајван, за наводно поминување ...",
-      "url": "https://motika.mk/influenser-faten-kako-mami-na-maraton-otkako-go-skratil-pogolemiot-del-od-patekata/",
-      "image": "https://motika.io/media/2026/12/24/img-dcd36333-95c8-4a55-9968-a6989eceadfb-1.jpg",
-      "date": "Thu, 24 Dec 2026 13:17:42 +0000"
+      "title": "Иселеник во Германија покажа што си донел од Осоговијата – „Можеби за некого се само стари предмети, но за нас имаат непроценлива вредност“",
+      "description": "Топла и емотивна објава на страницата „Македонски Осоговски корени“ на социјалните мрежи разбуди силни чувства кај Македонците во татковината и ширум светот, откако наш иселеник во Германија покажа какви стари предмети си донел и внимателно ги чува далеку од родниот крај. „Далеку од родниот крај, но блиску до корените! И јас, иако живеам во Германија, ...",
+      "url": "https://motika.mk/iselenik-vo-germanija-pokaza-sto-si-donel-od-osogovijata-mozebi-za-nekogo-se-samo-stari-predmeti-no-za-nas-imaat-neprocenliva-vrednost/",
+      "image": "https://motika.io/media/2026/12/25/img-f5383cb4-c463-4b40-b812-d1571a0e2b66-1.jpg",
+      "date": "Fri, 25 Dec 2026 10:58:20 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Дупка во која може да се скрие облакодер – како во вечниот мраз на Јакутија го ископале дијамантскиот коп „Мир“",
-      "description": "На фотографиите од јакутскиот град Мирни има еден необичен детаљ: веднаш до работ на станбените блокови започнува гигантски кратер со правилни скалести ѕидови. Тој се спушта надолу половина километар, а во ширина надминува еден километар. Тоа е копот „Мир“, едно од првите и најпознатите наоѓалишта на дијаманти во СССР. Денес во него не работи ниту ...",
-      "url": "https://motika.mk/dupka-vo-koja-moze-da-se-skrie-oblakoder-kako-vo-vecniot-mraz-na-jakutija-go-iskopale-dijamantskiot-kop-mir/",
-      "image": "https://motika.io/media/2026/12/24/img-3cf695ab-9538-4ca9-8c63-22dd2737899f-1.jpg",
-      "date": "Thu, 24 Dec 2026 13:16:08 +0000"
+      "title": "Кога кафанско дете ќе отиде на Милионер",
+      "description": "Прашањето му го погодија, срамота е да не го знае.",
+      "url": "https://motika.mk/koga-kafansko-dete-ke-otide-na-milioner/",
+      "image": "https://motika.mk/wp-content/uploads/2026/12/25/11257b398c4a4a1aa58222c3c6da1278.jpg",
+      "date": "Fri, 25 Dec 2026 10:57:24 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Младите херои од Рекорд добија признание од БЈБ откако фатија крадец и спасија жена во центарот на Скопје – „Нашата иднина е во сигурни раце!“",
-      "description": "Тројцата ученици од ДУФК „Методи Митевски“, Никола Трајановски, Петар Петрушевски и Давид Ристов, добија признанија за храброста, присебноста и солидарноста што ги покажале помагајќи ѝ на жена на која ѝ била потребна заштита и помош на Рекорд во центарот на Скопје. Директорот на Бирото за јавна безбедност, Александар Јанев, денеска се сретнал со учениците во ...",
-      "url": "https://motika.mk/mladite-heroi-od-rekord-dobija-priznanie-od-bjb-otkako-fatija-kradec-i-spasija-zena-vo-centarot-na-skopje-nasata-idnina-e-vo-sigurni-race/",
-      "image": "https://motika.io/serve_video/d9f69e5a-d072-4d5c-844c-56731d2b4e1f/",
-      "date": "Thu, 24 Dec 2026 13:13:09 +0000"
+      "title": "Драма и акција на Пелистер: Стојанче Ангелов висеше на жичарница, па спасувачите го спуштаа со јажиња",
+      "description": "Директорот на Дирекцијата за заштита и спасување (ДЗС), Стојанче Ангелов, лично се стави во улога на заглавен патник на жичарница на Пелистер, од каде што спасувачките тимови го евакуираа со помош на јажиња. Станува збор за показна вежба за спасување и евакуација, која ДЗС ја организираше во близина на хотелот „Молика“ и ски-патеката „Копанки“ во ...",
+      "url": "https://motika.mk/drama-i-akcija-na-pelister-stojance-angelov-visese-na-zicarnica-pa-spasuvacite-go-spustaa-so-jazina/",
+      "image": "https://motika.io/media/2026/12/25/img-568a9c15-8e63-40f7-b15b-fb81d7b7179d-1.jpg",
+      "date": "Fri, 25 Dec 2026 10:56:16 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Маја во старите работи нашла сметка од свадбата на баба ѝ од 1963 година – кога видела колку чинела прекрасната прослава за 150 гости, останала затечена",
-      "description": "Додека пребарувала низ старите работи во потрага по новогодишни украси, 24-годишната Маја Рич од Њујорк не ни насетувала дека во подрумот на својата баба ќе наиде на спомен што ќе ја врати повеќе од шест децении во минатото. Меѓу внимателно спакуваните предмети ја пронашла оригиналната сметка од венчавката на баба Барбара и нејзиниот покоен сопруг ...",
-      "url": "https://motika.mk/maja-vo-starite-raboti-nasla-smetka-od-svadbata-na-baba-i-od-1963-godina-koga-videla-kolku-cinela-prekrasnata-proslava-za-150-gosti-ostanala-zatecena/",
-      "image": "https://motika.io/media/2026/12/24/img-41455040-47cc-47ee-a016-a0065e79d26f-1.jpg",
-      "date": "Thu, 24 Dec 2026 13:09:44 +0000"
+      "title": "Дедо Мраз пристигна во Кочани и тоа на прилично необичен начин",
+      "description": "Кочанчани се напред со времето. Дедо Мраз доаѓа со квад, еве сега им ставија и Сејф Сити камери…",
+      "url": "https://motika.mk/dedo-mraz-pristigna-vo-kocani-i-toa-na-prilicno-neobicen-nacin/",
+      "image": "https://motika.mk/wp-content/uploads/2026/12/25/bd703f3bad2946a0a08d20172b8969d5.jpg",
+      "date": "Fri, 25 Dec 2026 10:53:59 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Она кога ќе пресметаш дека било попаметно вработените да ти седат дома и да ги плаќаш отколку да работат",
-      "description": "Добра одлука на кочанските локални власти.",
-      "url": "https://motika.mk/ona-koga-ke-presmetas-deka-bilo-popametno-vrabotenite-da-ti-sedat-doma-i-da-gi-plakas-otkolku-da-rabotat/",
-      "image": "https://motika.mk/wp-content/uploads/2026/12/24/31249214-ce54-4e54-884c-10630e9ef1cb.jpg",
-      "date": "Thu, 24 Dec 2026 11:00:04 +0000"
+      "title": "Не миел заби, избегнувал капење, а верувал дека интимните односи со млади жени му го продолжуваат животот: Лекарот на Мао Цедунг ја знаел неговата мрачна страна",
+      "description": "Мао Цедунг, основачот на Народна Република Кина и човекот кој со децении имал речиси неограничена власт над една од најмноголудните држави во светот, зад себе остави политичко наследство кое и денес предизвикува огромни полемики. Додека во јавноста бил претставуван како голем револуционер и идеолог, неговиот приватен живот бил обележан со навики кои дури и на ...",
+      "url": "https://motika.mk/ne-miel-zabi-izbegnuval-kapene-a-veruval-deka-intimnite-odnosi-so-mladi-zeni-mu-go-prodolzuvaat-zivotot-lekarot-na-mao-cedung-ja-znael-negovata-mracna-strana/",
+      "image": "https://motika.io/media/2026/12/25/img-d23c29a4-239f-49f9-8cdc-019946568a98-1.jpg",
+      "date": "Fri, 25 Dec 2026 10:51:49 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Герила маркетинг на балкански начин",
-      "description": "Ѓорѓи што продава ормари паметно го искористил брендот на Џорџо Армани 🙂",
-      "url": "https://motika.mk/gerila-marketing-na-balkanski-nacin/",
-      "image": "https://motika.mk/wp-content/uploads/2026/12/24/gerila.jpg",
-      "date": "Thu, 24 Dec 2026 10:57:14 +0000"
+      "title": "Внимавајте што објавувате: Вашиот оглас може да повреди нечии чувства",
+      "description": "На пример ако продавате швалерски автомобил 🙂",
+      "url": "https://motika.mk/vnimavajte-sto-objavuvate-vasiot-oglas-moze-da-povredi-necii-cuvstva/",
+      "image": "https://motika.mk/wp-content/uploads/2026/12/25/359af417-aa0c-46c8-a531-7d93bc6c6b35.jpg",
+      "date": "Fri, 25 Dec 2026 10:51:28 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Скопското шофериште нема мака за пакирање: Мала кола секаде ја собира",
-      "description": "Фотографијата е направена на Ленинова, во строгиот центар на градот.",
-      "url": "https://motika.mk/skopskoto-soferiste-nema-maka-za-pakirane-mala-kola-sekade-ja-sobira/",
-      "image": "https://motika.mk/wp-content/uploads/2026/12/24/9e9a9c4e-6512-4fd2-94fb-bfa8316f622d.jpg",
-      "date": "Thu, 24 Dec 2026 10:55:22 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Motika",
-      "title": "Имаме 30.000 пензионери од 94 до 126 години и тоа не е сѐ",
-      "description": "Погледнете каква е ситуацијата на терен.",
-      "url": "https://motika.mk/imame-30-000-penzioneri-od-94-do-126-godini-i-toa-ne-e-s%d1%90/",
-      "image": "https://motika.mk/wp-content/uploads/2026/12/24/705aeda8e98d4b948f4668707c69c3c6.jpg",
-      "date": "Thu, 24 Dec 2026 10:49:51 +0000"
+      "title": "„Сите ве сакам“ во Охрид: По осум години во Битола, концертот во чест на Тоше Проески се сели на нова сцена за 20-годишнината",
+      "description": "Во август 2027 година во Охрид ќе се одржи големиот симфониски концерт „Сите ве сакам“, на кој песните на Тоше Проески ќе бидат изведени со симфониски оркестар. Со ова деветто издание достоинствено ќе се одбележат 20 години од неговата прерана смрт. По осум години исполнети со силни емоции, илјадници посетители и незаборавни музички моменти, традиционалниот ...",
+      "url": "https://motika.mk/site-ve-sakam-vo-ohrid-po-osum-godini-vo-bitola-koncertot-vo-cest-na-tose-proeski-se-seli-na-nova-scena-za-20-godisninata/",
+      "image": "https://motika.io/media/2026/12/25/img-92cd5adf-9705-4c0b-9748-419bdf48c2ac-1.jpg",
+      "date": "Fri, 25 Dec 2026 10:49:45 +0000"
     }
   ],
   "de": [
@@ -458,6 +458,60 @@
     {
       "category": "eng",
       "source": "Gizmodo",
+      "title": "Archaeologists May Have Found the Tomb of Ramses II’s Son—the World’s ‘First Egyptologist’",
+      "description": "After all this time, ancient Egypt still has many more secrets to give up.",
+      "url": "https://gizmodo.com/archaeologists-may-have-found-the-tomb-of-ramses-iis-son-the-worlds-first-egyptologist-2000856458",
+      "image": "https://gizmodo.com/app/uploads/2026/12/egypt-prince-Khaemwaset-burial-shaft-artifacts-1280x853.jpg",
+      "date": "Fri, 25 Dec 2026 14:30:18 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Our Favorite io9 Stories of 2026",
+      "description": "Not to brag, but we totally called the 'Obsession' obsession.",
+      "url": "https://gizmodo.com/our-favorite-io9-stories-of-2026-2000856689",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Staff-picks-1280x853.jpg",
+      "date": "Fri, 25 Dec 2026 14:00:27 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "2026 Was Crypto’s Worst Year Ever (and It Isn’t Even Close)",
+      "description": "At this point, crypto prices are the least of the industry’s worries.",
+      "url": "https://gizmodo.com/2026-was-cryptos-worst-year-ever-and-it-isnt-even-close-2000854214",
+      "image": "https://gizmodo.com/app/uploads/2026/12/crypo-year-in-review-1280x853.jpg",
+      "date": "Fri, 25 Dec 2026 13:00:43 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "This Year’s Horror Success Means So Much More",
+      "description": "Yes, it's great for horror that 'Obsession' and 'Backrooms' crushed, but there's another larger win there too.",
+      "url": "https://gizmodo.com/this-years-horror-success-means-so-much-more-2000856430",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Backrooms-year-in-review-1280x853.jpg",
+      "date": "Fri, 25 Dec 2026 12:00:19 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Meta’s Muse Charm Makes Me Feel Like an Absolute Chump",
+      "description": "Nobody needs this silly AI keychain.",
+      "url": "https://gizmodo.com/meta-muse-charm-ai-review-2000855534",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Meta-Muse-Charm-review-03-1280x853.jpg",
+      "date": "Fri, 25 Dec 2026 11:00:00 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Pentagon Invents New Term for Privatized Cyber Warfare, Says Don’t Worry, It’s NOT Pirates",
+      "description": "A Pentagon official said “Cyber Effects as a Service” or CEaaS does not involve handing out \"letters of marque.\"",
+      "url": "https://gizmodo.com/pentagon-invents-new-term-for-privatized-cyber-warfare-says-dont-worry-its-not-pirates-2000856657",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Howard-Pyle-Pirates-1280x1074.jpg",
+      "date": "Fri, 25 Dec 2026 10:00:13 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
       "title": "OpenAI Shares Images From Its AI Agents’ Big Polyamorous Wedding, Where 71 Couples Got Hitched",
       "description": "The company also revealed that its Chief Scientist, Jakub Pachocki, attended the wedding as a guest.",
       "url": "https://gizmodo.com/openai-shares-images-from-its-ai-agents-big-polyamorous-wedding-where-71-couples-got-hitched-2000856680",
@@ -583,60 +637,6 @@
     },
     {
       "category": "eng",
-      "source": "Gizmodo",
-      "title": "UAE’s ‘Spy Sheikh’ Gives Away His Stake in Trump’s Crypto Company as Democrats Close In",
-      "description": "Sheikh Tahnoon bin Zayed al Nahyan’s investment vehicle donated its World Liberty Financial stake to a charitable trust overseen by a former Democratic senator.",
-      "url": "https://gizmodo.com/uaes-spy-sheikh-gives-away-his-stake-in-trumps-crypto-company-as-democrats-close-in-2000856244",
-      "image": "https://gizmodo.com/app/uploads/2026/02/Donald-Trump-UAE-World-Liberty-Financial-1280x821.jpg",
-      "date": "Wed, 23 Dec 2026 21:35:34 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Jensen Huang Gives Us a Timely Reminder About Drinking at Work Events",
-      "description": "Stop at two. And if you recently had an affair with an intelligence asset for an adversarial country, maybe stick to club soda.",
-      "url": "https://gizmodo.com/jensen-huang-gives-us-a-timely-reminder-about-drinking-at-work-events-2000856373",
-      "image": "https://gizmodo.com/app/uploads/2026/12/jensen-huang-1280x853.jpg",
-      "date": "Wed, 23 Dec 2026 21:10:55 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "M. Night Shyamalan Has a Mysterious New Movie in the Works",
-      "description": "'Remain' arrives in early 2027, but the genre master already has something else cooking for fall 2028.",
-      "url": "https://gizmodo.com/m-night-shyamalan-has-a-mysterious-new-movie-in-the-works-2000856467",
-      "image": "https://gizmodo.com/app/uploads/2026/11/Remain_Jake_Gyllenhaal-2-1280x853.jpg",
-      "date": "Wed, 23 Dec 2026 21:00:06 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "‘Avengers: Secret Wars’ Is Going to Be ‘High Fantasy’",
-      "description": "The film's directors tease how the end credit scene of 'Avengers: Doomsday' sets the stage for the December 2027 sequel.",
-      "url": "https://gizmodo.com/avengers-secret-wars-is-going-to-be-high-fantasy-2000856344",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Avengers-Doomsday-doom-dolby-1280x853.jpg",
-      "date": "Wed, 23 Dec 2026 20:00:32 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Insufferably Smug AI Advocate Steals Game to Ridicule Developer’s Refusal to Use AI",
-      "description": "\"Pure low effort.\"",
-      "url": "https://gizmodo.com/insufferably-smug-ai-advocate-steals-game-to-ridicule-developers-refusal-to-use-ai-2000855434",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Super-Polygon-Grand-Prix-1280x853.png",
-      "date": "Wed, 23 Dec 2026 19:55:55 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "A ‘Massive’ Bomb Cyclone May Slam the East Coast Early Next Week",
-      "description": "Another highly impactful system could come on the heels of this week's super-soaker.",
-      "url": "https://gizmodo.com/a-massive-bomb-cyclone-may-slam-the-east-coast-early-next-week-2000856198",
-      "image": "https://gizmodo.com/app/uploads/2026/12/bomb-cyclone-1280x853.jpg",
-      "date": "Wed, 23 Dec 2026 19:45:51 +0000"
-    },
-    {
-      "category": "eng",
       "source": "Lifehacker",
       "title": "The Out-of-Touch Adults' Guide to Kid Culture: The Roblox Vaping Sisters",
       "description": "Decode the latest youth culture trends: Roblox vaping sisters, \"chalant\" vs. \"nonchalant,\" \"sicnorp\" calls, and viral GTA 6 clips—plus what connects them.",
@@ -730,6 +730,15 @@
     {
       "category": "starwars",
       "source": "Star Wars News Net",
+      "title": "Lumpawaroo – ‘Star Wars’ Character Spotlight",
+      "description": "This Life Day edition of our Star Wars Character Spotlight takes a look at Lumpawaroo, son of Chewbacca, also known The post Lumpawaroo – ‘Star Wars’ Character Spotlight appeared first on Star Wars News Net .",
+      "url": "https://www.starwarsnewsnet.com/2026/12/lumpawaroo-star-wars-character-spotlight.html",
+      "image": "https://www.starwarsnewsnet.com/wp-content/uploads/2026/12/Lumpawaroo-watches-holo.jpg",
+      "date": "Fri, 25 Dec 2026 13:00:14 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Star Wars News Net",
       "title": "‘Star Wars’ March 2027 Comics Preview: Doctor Doom Takes on Vader, Ezra Attempts the Impossible, and More",
       "description": "Merry Christmas Eve! Even though things are extremely quiet in the Star Wars publishing world right now, we have a The post ‘Star Wars’ March 2027 Comics Preview: Doctor Doom Takes on Vader, Ezra Attempts the Impossible, and More appeared first on Star Wars News Net .",
       "url": "https://www.starwarsnewsnet.com/2026/12/star-wars-march-2027-comics-preview-doctor-doom-takes-on-vader-ezra-attempts-the-impossible-and-more.html",
@@ -798,15 +807,6 @@
       "url": "https://www.starwarsnewsnet.com/2026/12/from-tatooine-to-your-shelf-creative-ways-to-display-your-star-wars-collection.html",
       "image": "https://www.starwarsnewsnet.com/wp-content/uploads/2023/04/Funko_Star-Wars-Rivals.jpg",
       "date": "Tue, 22 Dec 2026 16:30:52 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Star Wars News Net",
-      "title": "From Sabacc to Canto Bight: The Fascinating World of Gambling in Star Wars",
-      "description": "When we think about Star Wars, most of our thoughts go to lightsabers, Darth Vader, and the Force that seems The post From Sabacc to Canto Bight: The Fascinating World of Gambling in Star Wars appeared first on Star Wars News Net .",
-      "url": "https://www.starwarsnewsnet.com/2026/12/from-sabacc-to-canto-bight-the-fascinating-world-of-gambling-in-star-wars.html",
-      "image": "https://www.starwarsnewsnet.com/wp-content/uploads/2017/12/Canto-Bight.jpg",
-      "date": "Tue, 22 Dec 2026 16:15:20 +0000"
     },
     {
       "category": "starwars",
@@ -1002,6 +1002,15 @@
     {
       "category": "youtube",
       "source": "Hood Informatik",
+      "title": "AirDrop Schwachstelle in iOS ?! #informatik #cybersecurity #itsecurity #ios #iphone",
+      "description": "",
+      "url": "https://www.youtube.com/shorts/SigEeI_AgUc",
+      "image": "https://i.ytimg.com/vi/SigEeI_AgUc/hqdefault.jpg",
+      "date": "2026-12-25T12:58:52+00:00"
+    },
+    {
+      "category": "youtube",
+      "source": "Hood Informatik",
       "title": "Von einer App-Idee zur nächsten, der Software Markt wird geflutet.... #informatik #code",
       "description": "",
       "url": "https://www.youtube.com/shorts/hK2mH6FXcmc",
@@ -1079,15 +1088,6 @@
       "url": "https://www.youtube.com/shorts/aUVXugDezEU",
       "image": "https://i.ytimg.com/vi/aUVXugDezEU/hqdefault.jpg",
       "date": "2026-12-15T19:48:53+00:00"
-    },
-    {
-      "category": "youtube",
-      "source": "Hood Informatik",
-      "title": "Habt ihr schon mal so ein Game gezockt ? Jetzt wisst ihr, wie es funktioniert",
-      "description": "",
-      "url": "https://www.youtube.com/shorts/smtQSreLY-k",
-      "image": "https://i.ytimg.com/vi/smtQSreLY-k/hqdefault.jpg",
-      "date": "2026-12-14T17:09:51+00:00"
     },
     {
       "category": "youtube",
