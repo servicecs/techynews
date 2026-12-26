@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T15:06:24.946760+00:00",
+  "updated": "2026-12-26T19:35:16.126548+00:00",
   "mkd": [
     {
       "category": "mkd",
@@ -276,6 +276,15 @@
     {
       "category": "de",
       "source": "Tarnkappe",
+      "title": "Qilin-Hacker: Ermittler hacken Hacker und schnappen ihn in Japan",
+      "description": "Qilin-Hacker in Japan geschnappt: NRW-Ermittler hackten seine Geräte, überwachten ihn monatelang und führten ihn direkt in die Falle. Der Artikel Qilin-Hacker: Ermittler hacken Hacker und schnappen ihn in Japan erschien zuerst auf TARNKAPPE.INFO",
+      "url": "https://tarnkappe.info/artikel/cyberangriffe/qilin-hacker-festnahme-japan-337895.html",
+      "image": "https://cdn.tarnkappe.info/wpimg/qilin-hacker-festnahme-japan",
+      "date": "Sat, 26 Dec 2026 15:23:44 +0000"
+    },
+    {
+      "category": "de",
+      "source": "Tarnkappe",
       "title": "Bestechungsvorwürfe: 366 Mio. US-Dollar flossen an Donald Trump und seine Söhne",
       "description": "Neue Bestechungsvorwürfe gegen Donald Trump plus Famlie: Blockchain-Analysen enthüllen Krypto-Zahlungen in Höhe von 366 Millionen US-Dollar. Der Artikel Bestechungsvorwürfe: 366 Mio. US-Dollar flossen an Donald Trump und seine Söhne erschien zuerst auf TARNKAPPE.INFO",
       "url": "https://tarnkappe.info/artikel/krypto/bestechungsvorwuerfe-366-mio-us-dollar-flossen-an-donald-trump-und-seine-soehne-337883.html",
@@ -443,18 +452,45 @@
       "url": "https://tarnkappe.info/artikel/gaming/ps1-spielen-psp-emulator-ppsspp-2-0-337086.html",
       "image": "https://cdn.tarnkappe.info/wp-content/uploads/ps1-spielen-mit-dem-ppsspp.png",
       "date": "Mon, 14 Dec 2026 08:38:18 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "Switch-2-Spiele: Hack macht alte Switch fit für neue Games",
-      "description": "Switch-2-Spiele auf der alten Nintendo Switch? Ounce2NX macht es möglich. Drei Titel laufen bereits rund mit ca. 30 FPS. Der Artikel Switch-2-Spiele: Hack macht alte Switch fit für neue Games erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/artikel/gaming/switch-2-spiele-alte-switch-ounce2nx-337074.html",
-      "image": "https://cdn.tarnkappe.info/wpimg/switch-2-spiele-alte-switch-ounce2nx",
-      "date": "Sun, 13 Dec 2026 16:26:44 +0000"
     }
   ],
   "eng": [
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "This North Korean Face-Stealing Hack Was a Masterpiece of Evil",
+      "description": "If you can separate the art from the artist, FaceStealer will inspire you with its genius.",
+      "url": "https://gizmodo.com/this-north-korean-face-stealing-hack-was-a-masterpiece-of-evil-2000856779",
+      "image": "https://gizmodo.com/app/uploads/2026/11/crypto-hack-1280x853.jpg",
+      "date": "Sat, 26 Dec 2026 19:11:48 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "The ‘Oswald the Lucky Rabbit’ Special Hops to Disney+ in February",
+      "description": "Jon Favreau is bringing Oswald the Lucky Rabbit back to screens with a three-part special for families to enjoy.",
+      "url": "https://gizmodo.com/the-oswald-the-lucky-rabbit-special-hops-to-disney-in-february-2000856734",
+      "image": "https://gizmodo.com/app/uploads/2026/12/oswald-disney-hed-1280x853.jpg",
+      "date": "Sat, 26 Dec 2026 18:25:19 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "2026 Is the Year Video Games Were the World",
+      "description": "From 'Grand Theft Auto VI' to the RAM shortage and everything in between, 2026 couldn't stop being about video games.",
+      "url": "https://gizmodo.com/2026-is-the-year-video-games-were-the-world-2000853469",
+      "image": "https://gizmodo.com/app/uploads/2026/12/video-games-yir26-hed-1280x853.jpg",
+      "date": "Sat, 26 Dec 2026 17:30:22 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "‘Avengers: Secret Wars’ Has a Little Holiday Tease For You",
+      "description": "Doom's making a list and checking it twice, but how many of these folks will make the cut for 'Avengers: Secret Wars'?",
+      "url": "https://gizmodo.com/avengers-secret-wars-has-a-little-holiday-tease-for-you-2000856721",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Avengers-Doomsday-Doctor-Doom-1-1280x853.jpg",
+      "date": "Sat, 26 Dec 2026 16:00:16 +0000"
+    },
     {
       "category": "eng",
       "source": "Gizmodo",
@@ -488,7 +524,7 @@
       "title": "Did AI Just Help Find a Chinese Nuclear Bomb Test in Apollo 8 Photos From 1968?",
       "description": "An Anthropic researcher says Opus 5.6 helped him locate what appear to be images of a Chinese nuclear test from space.",
       "url": "https://gizmodo.com/did-ai-just-help-find-a-chinese-nuclear-bomb-test-in-apollo-8-photos-from-1968-2000856729",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Anthropic-China-Nuclear-Test-1968-Photo-1280x853.jpg",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Original-Apollo-8-Photos-Full-Resolution-Zoom-1280x853.jpg",
       "date": "Sat, 26 Dec 2026 03:29:07 +0000"
     },
     {
@@ -598,42 +634,6 @@
       "url": "https://gizmodo.com/how-creative-cloud-became-the-canary-in-our-tech-dystopian-coal-mine-2000856312",
       "image": "https://gizmodo.com/app/uploads/2026/12/hbomberguy-1280x853.png",
       "date": "Thu, 24 Dec 2026 16:15:24 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Robert Eggers on Why ‘Werwulf’ Had to Be as Brutal as It Is",
-      "description": "io9 spoke with the director of the new monster movie starring Aaron Taylor-Johnson and Lily-Rose Depp, out on Christmas Day.",
-      "url": "https://gizmodo.com/robert-eggers-on-why-werwulf-had-to-be-as-brutal-as-it-is-2000856387",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Werwulf-Robert-Eggers-interview-1280x853.jpg",
-      "date": "Thu, 24 Dec 2026 16:00:54 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Too Many Kids in This California Suburb Have Gotten a Rare Bone Cancer. No One Knows Why",
-      "description": "The California Department of Public Health has concluded that a cluster of Ewing sarcoma is affecting children and teens in Ladera Ranch.",
-      "url": "https://gizmodo.com/too-many-kids-in-this-california-suburb-have-gotten-a-rare-bone-cancer-no-one-knows-why-2000856364",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Ladera-Ranch-1280x853.jpg",
-      "date": "Thu, 24 Dec 2026 15:30:52 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "The Characters Who Helped Us Survive 2026",
-      "description": "In a challenging year, here are the badass heroes, the reluctant heroes, the jerks, the rebels, and more who got us through.",
-      "url": "https://gizmodo.com/the-characters-who-helped-us-survive-2026-2000855290",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Characters_YIR_2026-1280x853.jpg",
-      "date": "Thu, 24 Dec 2026 14:00:19 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "2026 Was the Year AI Stopped Making Sense",
-      "description": "The technology has always been a black box—but never more so than it is today.",
-      "url": "https://gizmodo.com/2026-was-the-year-ai-stopped-making-sense-2000853651",
-      "image": "https://gizmodo.com/app/uploads/2026/12/dario-altman-go-1280x853.jpg",
-      "date": "Thu, 24 Dec 2026 13:00:46 +0000"
     },
     {
       "category": "eng",
@@ -901,6 +901,15 @@
     {
       "category": "starwars",
       "source": "Jedi News",
+      "title": "Making Tracks #274: Conversational resonance",
+      "description": "Fantha Tracks Radio is back with episode 274 of their flagship show Making Tracks, discussing all the latest Star Wars news. The post Making Tracks #274: Conversational resonance appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/podcasts/articles/making-tracks-274-conversational-resonance/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2018/05/Making-Tracks-300x201.jpg",
+      "date": "Sat, 26 Dec 2026 07:24:13 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Jedi News",
       "title": "Star Wars Splash Page #534: The Season’s Upon Us",
       "description": "Issue 534 of Star Wars Splash Page podcast hits the shelves. The post Star Wars Splash Page #534: The Season’s Upon Us appeared first on Jedi News .",
       "url": "https://www.jedinews.com/podcasts/articles/star-wars-splash-page-533-living-in-these-star-wars/",
@@ -987,15 +996,6 @@
       "url": "https://www.jedinews.com/film-music-tv/articles/anakin-vs-obi-wan-lightsaber-duel-on-mustafar-star-wars-revenge-of-the-sith-official-clip/",
       "image": "https://www.jedinews.com/wp-content/uploads/2026/12/maxresdefault-37-300x169.jpg",
       "date": "Thu, 24 Dec 2026 12:33:50 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "LEGO Disney Princess and Friends Advent Calendars 2026 – Day 24/Final Day",
-      "description": "We open the twenty-fourth and final doors of the LEGO Disney Princess (43298) and LEGO Friends (42698) Advent Calendars for 2026. The post LEGO Disney Princess and Friends Advent Calendars 2026 – Day 24/Final Day appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/collecting/articles/lego-disney-princess-and-friends-advent-calendars-2026-day-24-final-day/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/11/LEGO-Disney-Friends-Advent-DAY-24-26-300x201.jpg",
-      "date": "Thu, 24 Dec 2026 12:00:04 +0000"
     }
   ],
   "youtube": [
@@ -1182,6 +1182,15 @@
     {
       "category": "youtube",
       "source": "MrMario2011",
+      "title": "Here's Every Game I Finished in 2026! - The Beat a Game Per Month Challenge",
+      "description": "",
+      "url": "https://www.youtube.com/watch?v=grru27DjLNU",
+      "image": "https://i.ytimg.com/vi/grru27DjLNU/hqdefault.jpg",
+      "date": "2026-12-26T18:00:04+00:00"
+    },
+    {
+      "category": "youtube",
+      "source": "MrMario2011",
       "title": "Mario's Minute 108 ft. Badger Goodger - Finding Fans for Each GTA Release",
       "description": "",
       "url": "https://www.youtube.com/watch?v=8bSIH7V2jMY",
@@ -1259,15 +1268,6 @@
       "url": "https://www.youtube.com/watch?v=yMJNRM1hiw8",
       "image": "https://i.ytimg.com/vi/yMJNRM1hiw8/hqdefault.jpg",
       "date": "2026-11-28T18:00:06+00:00"
-    },
-    {
-      "category": "youtube",
-      "source": "MrMario2011",
-      "title": "Mario's Minute 107 - Grand Theft Auto VI First Impressions: All Great or All Hype?",
-      "description": "",
-      "url": "https://www.youtube.com/watch?v=PrCtJz5L7H4",
-      "image": "https://i.ytimg.com/vi/PrCtJz5L7H4/hqdefault.jpg",
-      "date": "2026-11-25T18:00:25+00:00"
     }
   ]
 }
