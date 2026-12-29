@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-29T10:33:37.937041+00:00",
+  "updated": "2026-12-29T18:36:47.586707+00:00",
   "mkd": [
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "АЕТМ: Речиси 800 милиони евра онлајн трансакции во првите 9 месеци од 2026 година – раст од 13,7%",
+      "description": "Вредност на реализирани трансакции Асоцијацијата за е-трговија ги анализираше најновите објавени податоци за трансакции на места на продажба за е-трговија на Народната банка на Република Македонија, согласно кои во првите девет месеци од 2026 година вредноста на вкупните трансакции направени кон е-продажни места од Македонци дома и во странство, како и од иматели на странски […]",
+      "url": "https://smartportal.mk/novosti/veb-i-bezbednost/aetm-recisi-800-milioni-evra-onlajn-transakcii-vo-prvite-9-meseci-od-2026/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/aetm-nbrm-pod-2026-sep-1-150x150.webp",
+      "date": "Tue, 29 Dec 2026 18:25:52 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "ВФП и Еуролинк oсигурување со стратешка инвестиција во македонскиот пензиски систем – преку ВФП Пензиско влегуваат во вториот пензиски столб",
+      "description": "Агенцијата за супервизија на капитално финансирано пензиско осигурување (МАПАС) издаде дозвола за проширување на дејноста на ВФП Пензиско со управување со задолжителни пензиски фондови. По започнувањето на работењето на новиот задолжителен пензиски фонд, граѓаните ќе имаат дополнителна можност за избор на друштво кое ќе управува со нивните пензиски заштеди. Што значи влезот на ново пензиско […]",
+      "url": "https://smartportal.mk/novosti/kompanii-institucii/vfp-i-eurolink-so-strateska-investicija-vo-mk-penziski-sistem/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/938832717_1604695145017384_7680855344965174349_n-150x150.webp",
+      "date": "Tue, 29 Dec 2026 13:02:59 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "Судот им нареди на OpenAI да предадат документи на Apple во спорот за деловни тајни",
+      "description": "Apple добија уште една судска наредба во спорот со OpenAI, во кој ги обвинуваат за кражба на деловни тајни при развојот на нивните уреди. Судијата Едвард Давила на 24 декември им нареди на OpenAI, io Products и на Танг Тан, поранешен раководител во Apple кој сега го води хардверскиот оддел на OpenAI, да предадат дел […]",
+      "url": "https://smartportal.mk/novosti/kompanii-institucii/sud-naredba-openai-dokumenti-apple-spor-delovni-tajni/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/08/Depositphotos_753415950_XL-f-150x150.webp",
+      "date": "Tue, 29 Dec 2026 12:54:32 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "Самсунг на CES 2027 ќе претстави нова линија кујнски уреди наменети за олеснување на секојдневните задачи",
+      "description": "Скопје, 29 декември 2026 година – Компанијата Самсунг („Samsung”) денес најави дека ќе ја претстави својата најнова линија на кујнски апарати за северноамериканскиот пазар во изложбената зона на својот наменски простор на саемот CES® 2027, наречен „The First Look“, во хотелот „Wynn“ во Лас Вегас, во периодот од 5 до 7 јануари. Оваа линија е […]",
+      "url": "https://smartportal.mk/novosti/uredi/samsung-cess-2027-nova-linija-kujnski-uredi/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/Press-Release-Samsung-To-Showcase-New-Kitchen-Lineup-150x150.webp",
+      "date": "Tue, 29 Dec 2026 12:38:22 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "OpenAI овозможија правење и пробување iPhone апликации од телефон, но за инсталирање треба Mac",
+      "description": "Правењето апликација за iPhone обично почнува на Mac, со инсталиран Xcode, алатката на Apple за програмери. OpenAI сега нудат почетокот да биде и на самиот телефон, каде што апликацијата се опишува со зборови, а Codex ја пишува и веднаш ја прикажува покрај разговорот. Прегледот е интерактивен, па копчињата може да се пробаат и потоа да […]",
+      "url": "https://smartportal.mk/novosti/softver-prog/openai-ovozmozija-pravenje-i-probuvanje-iphone-aplikacii/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/openai-codex-apps-1-150x150.webp",
+      "date": "Tue, 29 Dec 2026 10:47:30 +0000"
+    },
     {
       "category": "mkd",
       "source": "SmartPortal",
@@ -48,228 +93,183 @@
     },
     {
       "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Уредите во SmartThings може да се контролираат и преку ChatGPT, но паметните брави засега не",
-      "description": "ChatGPT може да ви каже дали влезната врата е заклучена, но не и да ја заклучи или отклучи. Тоа е едно од ограничувањата на новата врска меѓу SmartThings, платформата на Samsung за паметен дом и асистентот на OpenAI, која е сè уште во рана, експериментална верзија. Samsung ја објавија на 10 ноември на форумот на […]",
-      "url": "https://smartportal.mk/novosti/tehnologii/smartthings-uredi-chatgpt/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/a-tablet-with-smart-home-Depositphotos_190775998_XL-150x150.webp",
-      "date": "Fri, 25 Dec 2026 11:41:05 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Астронаутите на Apollo 8 во 1968 година веројатно случајно фотографирале тест на кинеска хидрогенска бомба",
-      "description": "Додека Apollo 8 на 27 декември 1968 година се враќал од првиот лет со луѓе околу Месечината, Кина на полигонот Лоп Нур тестирала хидрогенска бомба со јачина од околу три мегатони. Речиси 58 години подоцна, изгледа дека екипажот тој момент и го фотографирал, без да знае. Наодот на 22 декември го објави на X Нитаршан […]",
-      "url": "https://smartportal.mk/novosti/ai/apollo-8-astronauti-1968-slucajno-fotografirale-test-hidrogenska-bomba/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/earth-from-universe-taken-20km-Depositphotos_30684089_XL-150x150.webp",
-      "date": "Fri, 25 Dec 2026 11:26:00 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Anthropic објавија 222 трудови на Claude од криптографија и математика, а реакциите се поделени",
-      "description": "Anthropic на 22 декември на GitHub објавија 222 трудови од криптографија и теоретска информатика, а како автор на сите е наведен само Claude, нивниот модел на вештачка интелигенција. Како што пишува Scientific American, резултатите се главно теоретски и имаат ограничен практичен ефект врз постоечките системи за шифрирање, па за обичните корисници засега веројатно ништо не […]",
-      "url": "https://smartportal.mk/novosti/ai/anthropic-objavija-222-trudovi-na-claude-od-kriptografija-i-matematika/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/blue-of-ring-and-gears-Depositphotos_92419782_XL-150x150.webp",
-      "date": "Fri, 25 Dec 2026 10:37:22 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "YouTube Premium доби „редица“ за видеа на телевизорите, „AI плејлисти“ и нови икони за апликацијата",
-      "description": "„Редицата“ за видеа, која претплатниците на YouTube Premium ја добија уште во 2023 година, а досега работеше само на телефоните и таблет компјутерите, сега доаѓа и на телевизорите. YouTube ја најави во објава на својота страница за поддршка, заедно со уште неколку новини кои постепено стигнуваат до Premium корисниците во целиот свет. На телевизор видеото […]",
-      "url": "https://smartportal.mk/novosti/servisi/youtube-premium-queue-tv-ai-plejlisti/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/youtube-social-icon-showing-interior-Depositphotos_524161728_XL.webp",
-      "date": "Fri, 25 Dec 2026 09:54:41 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Microsoft работи на побрзо читање и запишување на SSD дисковите во Windows 11",
-      "description": "Windows 11 треба да добие изворна поддршка за NVMe, протоколот преку кој работат побрзите SSD дискови. Досега системот командите за овие дискови ги преведува од SCSI, стандард од времето на класичните тврди дискови, а тоа дополнително го оптоварува процесорот. Планот го претстави Грег Гарберн, инженер во Microsoft, на конференцијата Future of Memory and Storage во […]",
-      "url": "https://smartportal.mk/novosti/operativni-sistemi/microsoft-rabotat-na-pobrza-rabota-na-ssd-diskovi-windows-11/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/paris-france-apr-2024-two-Depositphotos_736705906_XL-150x150.webp",
-      "date": "Fri, 25 Dec 2026 09:36:14 +0000"
+      "source": "Motika",
+      "title": "Како приказната за македонски земјоделец и повреден штрк освои 15 светски награди и „Зелен оскар“",
+      "description": "Документарниот филм „Приказната за Силјан“ во режија на Тамара Котевска ја освои својата 15-та меѓународна награда и со тоа ја заокружува 2026 година со 15 главни признанија и повеќе од 20 номинации. Според филмската екипа, станува збор за најнаградуваниот македонски филм за годинава. Најновото признание доаѓа од престижните „Realscreen Awards“, посветени на остварувањата во документарната ...",
+      "url": "https://motika.mk/kako-prikaznata-za-makedonski-zemjodelec-i-povreden-strk-osvoi-15-svetski-nagradi-i-zelen-oskar/",
+      "image": "https://motika.io/media/2026/12/29/img-d37aacfb-3e28-4ee7-8d04-32baa004c18c-1.jpg",
+      "date": "Tue, 29 Dec 2026 11:50:23 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Како двајца мажи ја преживеале арктичката зима, хранејќи се само со месо од бела мечка",
-      "description": "Зимата 1895-1896 година, двајца Норвежани живееле во камена земјанка на еден од арктичките острови. Наместо покрив имале кожа од морж, наместо струја и греење – рачно изработени ламби, а за појадок и вечера имале практично исто јадење: месо од бела мечка. На Земјата во тој момент никој не знаел каде се наоѓаат. Дури ни самите ...",
-      "url": "https://motika.mk/kako-dvajca-mazi-ja-preziveale-arktickata-zima-hranejki-se-samo-so-meso-od-bela-mecka/",
-      "image": "https://motika.io/media/2026/12/29/img-7d7efb48-e83c-4c16-8915-80838512b0eb-1.jpg",
-      "date": "Tue, 29 Dec 2026 09:03:48 +0000"
+      "title": "Интересна приказна за еден мајстор во хотелот Македонија во Скопје",
+      "description": "Приканзата е за еден многу познат историски настан.",
+      "url": "https://motika.mk/interesna-prikazna-za-eden-majstor-vo-hotelot-makedonija-vo-skopje/",
+      "image": "https://motika.mk/wp-content/uploads/2026/12/29/605e1a1260984857a51c23c1b9ac5f2a.jpg",
+      "date": "Tue, 29 Dec 2026 11:46:39 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Се омажила за холограм и тврди дека живеат како сите други парови, сопругот го составила од тројца поранешни, има и маани, но планираат да станат родители",
-      "description": "Кога станува збор за љубовта, границите на она што го сметаме за нормално, прифатливо или бизарно значително се поместија. Поради брзиот развој на технологијата и дигитализацијата, линијата меѓу реалното и виртуелното станува сè потанка. Сепак, она што го направила шпанската уметница Алисија Фрамис спаѓа во посебна категорија: нејзиниот сопруг нема тело, не може да ја ...",
-      "url": "https://motika.mk/se-omazila-za-hologram-i-tvrdi-deka-ziveat-kako-site-drugi-parovi-soprugot-go-sostavila-od-trojca-poranesni-ima-i-maani-no-planiraat-da-stanat-roditeli/",
-      "image": "https://motika.io/media/2026/12/29/img-c7508bd3-748a-4f1b-b35c-c7837eaac6d4-1.jpg",
-      "date": "Tue, 29 Dec 2026 09:01:32 +0000"
+      "title": "Јелена Карлеуша после концерт во Србија, на којшто пеела само 40 минути",
+      "description": "Српскиот народ почна да не трпи повеќе ничии ѓубрештии. Ќе се прелие ли чашата и наваму, останува да видиме.",
+      "url": "https://motika.mk/jelena-karleusa-posle-koncert-vo-srbija-na-kojsto-peela-samo-40-minuti/",
+      "image": "https://motika.mk/wp-content/uploads/2026/12/29/karleuza-1200x675.jpg",
+      "date": "Tue, 29 Dec 2026 11:42:35 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Бунтот „Не купувај ништо“ сè повеќе расте додека сè повеќе луѓе се откажуваат од современиот консумеризам",
-      "description": "Да не купувате ништо може да звучи како необичен трик, нешто со што некој инфлуенсер би ве задевал пред да ви побара пари за скап курс. Но трендот „не купувај ништо“ денес прераснува во вистински бунт, додека луѓето се борат да врзат крај со крај во новата економија. Нема никакви скапи лекции за купување ниту ...",
-      "url": "https://motika.mk/buntot-ne-kupuvaj-nisto-se-poveke-raste-dodeka-se-poveke-luge-se-otkazuvaat-od-sovremeniot-konsumerizam/",
-      "image": "https://motika.io/media/2026/12/29/img-adde53e8-385a-4c48-b209-1e6e7fbc7c4f-1.jpg",
-      "date": "Tue, 29 Dec 2026 08:59:51 +0000"
+      "title": "Елката за којашто сонува просечниот Македонец",
+      "description": "Ваквите подароци се највредни во вакви времиња. Мало олеснување за тесниот семеен буџет. За оние малкумина среќлии кои поим немаат какви се подароците, се работи за антидепресанти и лекови за смирување.",
+      "url": "https://motika.mk/elkata-za-kojasto-sonuva-prosecniot-makedonec/",
+      "image": "https://motika.mk/wp-content/uploads/2026/12/29/e68a64c1-6dfd-4927-8c00-b45c69054034.jpg",
+      "date": "Tue, 29 Dec 2026 11:30:59 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Цените на домовите ќе паднат за 15 отсто во 2027 година, вели човекот што ги предвидел претходните падови, а еве што прогнозираат уште петмина експерти",
-      "description": "Економистот и автор Фред Харисон, кого многумина го нарекуваат „Нострадамус за цените на куќите“ откако со години однапред ги предвидел последните два големи пада на пазарот, предупредува дека вредноста на недвижностите ќе се урне за 15 отсто во 2027 година. Харисон уште на почетокот на ноември предупреди дека очекува цените на куќите да паднат за ...",
-      "url": "https://motika.mk/cenite-na-domovite-ke-padnat-za-15-otsto-vo-2027-godina-veli-covekot-sto-gi-predvidel-prethodnite-padovi-a-eve-sto-prognoziraat-uste-petmina-eksperti/",
-      "image": "https://motika.io/media/2026/12/29/img-dd437ec9-0dd1-4599-a72a-a5155e09f10e-1.jpg",
-      "date": "Tue, 29 Dec 2026 08:57:46 +0000"
+      "title": "Превод: Моментално никој нема да излезе со нас, напролет може некој ќе се предомисли",
+      "description": "",
+      "url": "https://motika.mk/prevod-momentalno-nikoj-nema-da-izleze-so-nas-na-prolet-moze-nekoj-ke-se-predomisli/",
+      "image": "https://motika.mk/wp-content/uploads/2026/12/29/eded7b8e-7825-43f6-ab2a-072e1034146b.jpg",
+      "date": "Tue, 29 Dec 2026 11:27:27 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Тројца од четворица Македонци купуваат половни возила, а просечната старост на автомобилите на патиштата достигна речиси 20 години",
-      "description": "Сè повеќе домаќинства во Македонија поседуваат патнички автомобил, но возниот парк во земјава и натаму е стар речиси 20 години, а увозот на половни возила убедливо доминира. Иако во првите 11 месеци од годинава е забележан раст на увозот на нови автомобили од 17,1 отсто, три четвртини од увезените возила и натаму се користени. Притоа, ...",
-      "url": "https://motika.mk/trojca-od-cetvorica-makedonci-kupuvaat-polovni-vozila-a-prosecnata-starost-na-avtomobilite-na-patistata-dostigna-recisi-20-godini/",
-      "image": "https://motika.io/media/2026/12/29/img-3228afe9-88e6-47b7-b775-a0e0623fdbb2-1.jpg",
-      "date": "Tue, 29 Dec 2026 08:56:29 +0000"
+      "title": "Како српските мафијаши се подготвуваат за дочекот на Новата 2027 година",
+      "description": "Ако денот по утрото се познава, 2027 година ќе биде интересна кај комшиите.",
+      "url": "https://motika.mk/kako-srpskite-mafijasi-se-podgotvuvaat-za-docekot-na-novata-2027-godina/",
+      "image": "https://motika.mk/wp-content/uploads/2026/12/29/c71c4da6c034474cbef736e465b202c6.jpg",
+      "date": "Tue, 29 Dec 2026 11:25:28 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "„Не сакам да кревам тегови за да не се набилдам!“ Поради оваа заблуда жените го избегнуваат тренингот за сила иако носи повеќекратен ефект",
-      "description": "Ако сте жена и барем еднаш сте ја изговориле оваа реченица, не сте осамени. Со години на жените им се сугерирало дека теговите се резервирани за мажи, додека за нив „безбедна зона“ се аеробикот, кардио-вежбите и лесното вежбање. Стравот од големи мускули станал посилен од желбата за здраво и силно тело, и тоа е мит ...",
-      "url": "https://motika.mk/ne-sakam-da-krevam-tegovi-za-da-ne-se-nabildam-poradi-ovaa-zabluda-zenite-go-izbegnuvaat-treningot-za-sila-iako-nosi-povekekraten-efekt/",
-      "image": "https://motika.io/media/2026/12/29/img-658611b1-eec7-4f0c-a133-45c8c2d7a368-1.jpg",
-      "date": "Tue, 29 Dec 2026 08:55:06 +0000"
+      "title": "Митрополитот г. Агатангел: Господ Исус Христос, апостолот Павле, тие се столбовите кои нема да дозволат ниту една ронка да фали од овие наши македонски простори",
+      "description": "„Вчера слушав една документарна емисија за упокоената пејачка Васка Илиева. Над 1.500 песни, 1.500 песни само за Македонија има испеано! Можете да замислите?! Само за Македонија! Васка, Бог да ја прости, Господ да ѝ даде царство небесно – 1.500 песни испеани само за нашата родна Македонија! А што да кажеме за другите, за Сариевски, за ...",
+      "url": "https://motika.mk/mitropolitot-g-agatangel-gospod-isus-hristos-apostolot-pavle-tie-se-stolbovite-koi-nema-da-dozvolat-nitu-edna-ronka-da-fali-od-ovie-nasi-makedonski-prostori/",
+      "image": "https://motika.mk/wp-content/uploads/2026/12/29/00_kaver-1.jpg",
+      "date": "Tue, 29 Dec 2026 11:22:17 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Јапонска политичарка сними провокативно видео, „целта ми е да допрам до незаинтересираните граѓани“",
-      "description": "Кана Шиндо (33), пратеничка во собранието на токискиот округ Минато, позираше во костим за капење за јапонскиот неделник „Friday“. Таа тврди дека на тој начин сака да им ја приближи политиката на луѓето кои досега не ги интересирала, додека критичарите прашуваат дали таквото однесување ѝ прилега на избрана пратеничка. Бројот на магазинот со нејзините фотографии ...",
-      "url": "https://motika.mk/japonska-politicarka-snimi-provokativno-video-celta-mi-e-da-dopram-do-nezainteresiranite-gragani/",
-      "image": "https://motika.io/serve_video/5db31bb5-bd6b-41fb-901f-8a26fe3e1075/",
-      "date": "Tue, 29 Dec 2026 08:53:20 +0000"
+      "title": "Грчки поп пее на забава во Солун, а што прави неговиот колега со таква слика во рацете?",
+      "description": "Изгледа дека поповите малку потпретерале со винцето, па се опуштиле. Сепак тоа не ја објаснува сликата.",
+      "url": "https://motika.mk/grcki-pop-pee-na-zabava-vo-solun-a-sto-pravi-negoviot-kolega-so-takva-slika-vo-racete/",
+      "image": "https://motika.mk/wp-content/uploads/2026/12/29/606627ed271347bc87e7f242c05cf74e.jpg",
+      "date": "Tue, 29 Dec 2026 11:13:48 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Кој рече дека немаме пари: За само четири дена во Македонија потрошени речиси 12 милиони евра, еве што се купувало најмногу и дали попустите биле вистински",
-      "description": "Граѓаните во Македонија за само четири дена ноемвриски попусти за време на „Црн петок“ потрошиле 724,5 милиони денари, односно 11,78 милиони евра, покажуваат официјалните податоци на Управата за јавни приходи (УЈП). Во споредба со истите денови од претходната недела, кога во петте клучни трговски дејности биле потрошени околу 7,09 милиони евра, потрошувачката пораснала за дури ...",
-      "url": "https://motika.mk/koj-rece-deka-nemame-pari-za-samo-cetiri-dena-vo-makedonija-potroseni-recisi-12-milioni-evra-eve-sto-se-kupuvalo-najmnogu-i-dali-popustite-bile-vistinski/",
-      "image": "https://motika.io/media/2026/12/29/img-dca33cd3-2d34-42c2-93df-ede329e1d0d3-1.jpg",
-      "date": "Tue, 29 Dec 2026 08:45:52 +0000"
+      "title": "Мажот секогаш умее да најде добар изговор за да се извлече од навидум безизлезна ситуација",
+      "description": "Прашањето е: Има ли жена којашто ќе падне на ваква финта.",
+      "url": "https://motika.mk/mazot-sekogas-umee-da-najde-dobar-izgovor-za-da-se-izvlece-od-navidum-bezizlezna-situacija/",
+      "image": "https://motika.mk/wp-content/uploads/2026/12/29/2204a71bbacd4d74b21adbdb514818eb.jpg",
+      "date": "Tue, 29 Dec 2026 11:10:01 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Младите масовно бегаат од компјутерите и факултетите, еве кои професии ги избираат за да не им ги земе вештачката интелигенција",
-      "description": "Додека со децении факултетската диплома и работата пред компјутер се сметаа за најсигурен пат до добра плата, младата генерација денес прави остар пресврт. Брзиот подем на генеративната вештачка интелигенција драматично ги менува почетните канцелариски работни места, па младите активно ги приспособуваат своето образование и изборот на кариера за да се заштитат од автоматизацијата. Наместо да ...",
-      "url": "https://motika.mk/mladite-masovno-begaat-od-kompjuterite-i-fakultetite-eve-koi-profesii-gi-izbiraat-za-da-ne-im-gi-zeme-vestackata-inteligencija/",
-      "image": "https://motika.io/media/2026/12/29/img-e23a3a2a-c520-4736-8019-24446948529a-1.jpg",
-      "date": "Tue, 29 Dec 2026 08:44:13 +0000"
+      "title": "Камерите на „Безбеден град“ уловиле речиси половина милион прекршоци, а над 1.500 возачи летале со преку 170 на час",
+      "description": "Во периодот од 2 февруари до 6 декември, системот „Безбеден град“ евидентирал вкупно 470.961 сообраќаен прекршок, а најголемиот дел од нив се регистрирани на Коридорот 10 и во Скопје, покажува статистиката на секторот за аналитика при Министерството за внатрешни работи. „Од нив 453.321 се за пречекорување на дозволената брзина, 10.628 за возење со истечена сообраќајна ...",
+      "url": "https://motika.mk/kamerite-na-bezbeden-grad-ulovile-recisi-polovina-milion-prekrsoci-a-nad-1-500-vozaci-letale-so-preku-170-na-cas/",
+      "image": "https://motika.io/media/2026/12/29/img-0eef851d-c9a5-4ba4-b07d-7759cec62776-1.jpg",
+      "date": "Tue, 29 Dec 2026 11:04:18 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Брз преглед на настаните од последните денови, за да ја завршиме 2026 спектакуларно, како што доликува на една сериозна држава",
-      "description": "Ова го нема ни во Монти Пајтон.",
-      "url": "https://motika.mk/brz-pregled-na-nastanite-od-poslednite-denovi-za-da-ja-zavrsime-2026-spektakularno-kako-sto-dolikuva-na-edna-seriozna-drzava/",
-      "image": "https://motika.mk/wp-content/uploads/2026/12/29/4f05692e-019b-471e-b84d-8dfbcae764a1.jpg",
-      "date": "Tue, 29 Dec 2026 07:03:27 +0000"
+      "title": "Македонија треба да учи од Италија како се враќа украденото богатство, од САД ѝ се вратени 7 антички артефакти и мозаик стар над 2.000 години",
+      "description": "Седум антички артефакти беа вратени во Италија од Соединетите Американски Држави благодарение на соработката меѓу Канцеларијата на окружниот обвинител на Менхетен и специјалната единица на карабинерите за заштита на културното наследство. Меѓу вратените предмети се наоѓа редок мозаик од четвртиот и третиот век пред нашата ера кој прикажува леопард, како и фрагмент од египетска статуа ...",
+      "url": "https://motika.mk/makedonija-treba-da-uci-od-italija-kako-se-vraka-ukradenoto-bogatstvo-od-sad-i-se-vrateni-7-anticki-artefakti-i-mozaik-star-nad-2-000-godini/",
+      "image": "https://motika.io/media/2026/12/29/img-824d7433-8ad0-4beb-9315-d6151b2b0d35-1.webp",
+      "date": "Tue, 29 Dec 2026 11:03:06 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Приказната како настанал вулканот кај Охрид, кој не е вистински вулкан, иако чади и има кратер",
-      "description": "Приказната започнува во турско време, кога луѓето откриле дека миризбата на расипани јајца кај селото Косел е всушност поради сулфурот во земјата.",
-      "url": "https://motika.mk/prikaznata-kako-nastanal-vulkanot-kaj-ohrid-koj-ne-e-vistinski-vulkan-iako-cadi-i-ima-krater/",
-      "image": "https://motika.mk/wp-content/uploads/2026/12/29/vulkan-ohrid-1200x675.jpg",
-      "date": "Tue, 29 Dec 2026 06:58:45 +0000"
+      "title": "Фрлиле 2.000 отровни глувци од хеликоптер: Сакале да се ослободат од змиите, но ваков расплет не очекувале",
+      "description": "На пацифичкиот остров Гуам, пред 13 години, научниците испробале необична метода за сузбивање на еден од најразорните инвазивни животински видови – од хеликоптер исфрлиле 2.000 мртви глувци со отров, прицврстени за хартиени ленти за да се закачат за гранките на дрвјата. Целта на истражувачите била да се допре до кафеавите дрвни змии (Boiga irregularis) кои ...",
+      "url": "https://motika.mk/frlile-2-000-otrovni-gluvci-od-helikopter-sakale-da-se-oslobodat-od-zmiite-no-vakov-rasplet-ne-ocekuvale/",
+      "image": "https://motika.io/media/2026/12/29/img-a1090809-eafe-407a-947b-13f1f2c47c99-1.jpg",
+      "date": "Tue, 29 Dec 2026 10:59:05 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Прилепскиот Дедо Мраз е најеколошки и со многу хуман третман на животните",
-      "description": "Не е како другите да ги мачи ирвасите да му ја влечат санката.",
-      "url": "https://motika.mk/prilepskiot-dedo-mraz-e-najekoloski-i-so-mnogu-human-tretman-na-zivotnite/",
-      "image": "https://motika.mk/wp-content/uploads/2026/12/28/d419f11961764114ab98b55cd583ca42.jpg",
-      "date": "Mon, 28 Dec 2026 21:41:25 +0000"
+      "title": "Смешен разговор со Дедо Мраз во возење",
+      "description": "Си возиш по улица, кога наеднаш го престигнуваш Дедо Мраз лично… Секако дека ќе го прашаш што се случи со мојот подарок 🙂",
+      "url": "https://motika.mk/smesen-razgovor-so-dedo-mraz-vo-vozene/",
+      "image": "https://motika.mk/wp-content/uploads/2026/12/29/dedomraz-1200x675.jpg",
+      "date": "Tue, 29 Dec 2026 10:58:27 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Битолчани користат прилика додека сѐ уште немаат Сејф Сити",
-      "description": "Си фати по скратен пат, во спротивна насока на булеварот.",
-      "url": "https://motika.mk/bitolcani-koristat-prilika-dodeka-s%d1%90-uste-nemaat-sejf-siti/",
-      "image": "https://motika.mk/wp-content/uploads/2026/12/28/57ac73b6fccd4b66b75a904d842c3f1c.jpg",
-      "date": "Mon, 28 Dec 2026 21:39:42 +0000"
+      "title": "Оваа жена 50 години со сопствени раце градела театар на карпа. Денес нејзиното животно дело важи за едно од најубавите во светот",
+      "description": "Одењето во театар отсекогаш претставува посебен настан, особено кога станува збор за старите театарски згради кои сè уште зрачат со гламурот на некои минати времиња. Но, љубовта кон театарот една Англичанка ја одвела во сосема поинаков правец, па голем дел од својот живот го поминала обработувајќи камен, мешајќи бетон и подигајќи ѕидови на стрмна карпа ...",
+      "url": "https://motika.mk/ovaa-zena-50-godini-so-sopstveni-race-gradela-teatar-na-karpa-denes-nejzinoto-zivotno-delo-vazi-za-edno-od-najubavite-vo-svetot/",
+      "image": "https://motika.io/media/2026/12/29/img-64dc914a-9889-4c5e-a820-e4f695a18e8b-1.jpg",
+      "date": "Tue, 29 Dec 2026 10:57:05 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Зошто Александар Македонски не ја освоил Индија",
-      "description": "Александар Македонски ги прекројувал мапите, ги фрлал империите на колена и ги терал современиците да му се поклонуваат. Но во 326 година п.н.е., стоејќи на брегот на реката Хифасис (денешниот Бијас) на територијата на современ Пакистан, тој ненадејно издал наредба „назад“. Патот кон Индија и онака не бил прошетка. До тој момент војската марширала веќе ...",
-      "url": "https://motika.mk/zosto-aleksandar-makedonski-ne-ja-osvoil-indija/",
-      "image": "https://motika.io/media/2026/12/28/img-d9b5d57c-5eb7-4e37-a6ab-42710d02fa16-1.jpg",
-      "date": "Mon, 28 Dec 2026 14:36:19 +0000"
+      "title": "Во Дунав лежело богатство за 500 мечеви, мистерија на келтски бродолом стара повеќе од 2.200 години",
+      "description": "Кога ќе се спомене археолошко богатство, повеќето луѓе веднаш замислуваат ковчези полни со златници, раскошен накит или украсено оружје. Меѓутоа, историјата понекогаш има многу посуров сјај и се крие под дебел слој ’рѓа. Токму такво откритие излезе од Дунав во Горна Австрија, а деталните резултати од истражувањето беа објавени во престижното научно списание „Antiquity“. Приказната ...",
+      "url": "https://motika.mk/vo-dunav-lezelo-bogatstvo-za-500-mecevi-misterija-na-keltski-brodolom-stara-poveke-od-2-200-godini/",
+      "image": "https://motika.io/media/2026/12/29/img-41641ebf-c613-4f29-8c36-6d14cdfa05ed-1.jpg",
+      "date": "Tue, 29 Dec 2026 10:55:15 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Поевтинувањето на недвижностите во Дубаи отвора нови можности",
-      "description": "Војната со Иран стави крај на долготрајниот подем на пазарот на недвижности во Дубаи. Сепак, падот на цените создава нови можности за инвеститорите што бараат висока заработка од издавање станови под кирија. Според анализата на официјалните податоци на Земјишниот департман на Дубаи (DLD), во ноември 2026 година медијалната цена на станбените имоти достигнала 18.053 дирхами ...",
-      "url": "https://motika.mk/poevtinuvaneto-na-nedviznostite-vo-dubai-otvora-novi-moznosti/",
-      "image": "https://motika.io/media/2026/12/28/img-04ed5935-49c3-4825-b320-ab489994c2a7-1.png",
-      "date": "Mon, 28 Dec 2026 14:35:11 +0000"
+      "title": "Таен документ на ЦИА за Заветниот ковчег, пишува дека го чуваат непознати сили и дека секој што ќе се обиде да го отвори ќе биде уништен",
+      "description": "Американската влада во минатото финансирала истражувања на паранормални способности, обидувајќи се да утврди дали тие можат да се искористат за разузнавачки цели. Меѓу документите од кои подоцна била симната ознаката за тајност се наоѓа и необичен извештај од 1988 година, во кој се наведува дека учесник во тајна програма „успеал да опише“ една од најсветите ...",
+      "url": "https://motika.mk/taen-dokument-na-cia-za-zavetniot-kovceg-pisuva-deka-go-cuvaat-nepoznati-sili-i-deka-sekoj-sto-ke-se-obide-da-go-otvori-ke-bide-unisten/",
+      "image": "https://motika.io/media/2026/12/29/img-e76ec73a-fd57-4ff7-beda-eb664e336feb-1.jpg",
+      "date": "Tue, 29 Dec 2026 10:53:35 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "На 60 години да си во вака одлична форма, мора да има нешто: Фитнес-тајните на Хали Бери",
-      "description": "Има жени кои како да успеваат да го запрат времето, а Хали Бери дефинитивно е меѓу нив. Холивудската актерка воодушевува не само со својот младешки изглед, туку и со одличната физичка форма, силата и енергијата. На 60 години таа продолжува да докажува дека добрата форма не е прашање само на генетика, туку и на постојаност, ...",
-      "url": "https://motika.mk/na-60-godini-da-si-vo-vaka-odlicna-forma-mora-da-ima-nesto-fitnes-tajnite-na-hali-beri/",
-      "image": "https://motika.io/media/2026/12/28/img-23b7c9f2-b0fe-49c9-8c7a-afcff3a6fce2-1.jpg",
-      "date": "Mon, 28 Dec 2026 14:33:37 +0000"
+      "title": "Баба Мими има 102 години и не застанува, по 7 часа дневно не ја испушта иглата од раце за да им создаде најубава празнична магија на деветте правнуци",
+      "description": "Додека многумина на нејзини години деновите ги поминуваат одморајќи се, 102-годишната Тони Татл од Флорида има полни раце работа. Прабабата, која членовите на семејството од милост ја викаат Мими, досега рачно извезла околу 129 божиќни украси, а нејзините ракотворби секоја зима пристигнуваат на адреси во дури четири американски сојузни држави. Неверојатната баба од Нејплс има ...",
+      "url": "https://motika.mk/baba-mimi-ima-102-godini-i-ne-zastanuva-po-7-casa-dnevno-ne-ja-ispusta-iglata-od-race-za-da-im-sozdade-najubava-praznicna-magija-na-devette-pravnuci/",
+      "image": "https://motika.io/media/2026/12/29/img-96c8e27c-4cc7-4502-b467-d4e5bea09754-1.jpg",
+      "date": "Tue, 29 Dec 2026 10:52:12 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Менса објави 17 особини што укажуваат дека детето е натпросечно интелигентно и изразито надарено, еве кои карактеристики ги откриваат малите генијалци",
-      "description": "Ако некогаш сте се запрашале дали вашето дете е особено надарено или изразито интелигентно, сега имате можност да го дознаете тоа според насоките на вистински стручњаци. Имено, Менса, прочуената организација што ги обединува луѓето со висок коефициент на интелигенција, сподели 17 карактеристики што можат да се појават кај високоинтелигентните деца. Надзорните тестови што Менса им ...",
-      "url": "https://motika.mk/mensa-objavi-17-osobini-sto-ukazuvaat-deka-deteto-e-natprosecno-inteligentno-i-izrazito-nadareno-eve-koi-karakteristiki-gi-otkrivaat-malite-genijalci/",
-      "image": "https://motika.io/media/2026/12/28/img-2004fbb5-9cd2-4b86-afbd-f9c95748212f-1.jpg",
-      "date": "Mon, 28 Dec 2026 14:30:40 +0000"
+      "title": "Повеќе од 200 години трагаат по богатство на проклет остров, пророштвото на Нострадамус за важно откритие во 2027 година",
+      "description": "Сцени во пламен, заканувачка глобална должничка криза, политички интриги и со векови скриено богатство обвиткано во смртоносно проклетство – ако се суди според најновите толкувања на пророштвата на Нострадамус, 2027 година би можела да донесе драматични пресврти. Францускиот лекар, аптекар и астролог Мишел де Нотр Дам, попознат како Нострадамус, веќе речиси пет века ја заокупува ...",
+      "url": "https://motika.mk/poveke-od-200-godini-tragaat-po-bogatstvo-na-proklet-ostrov-prorostvoto-na-nostradamus-za-vazno-otkritie-vo-2027-godina/",
+      "image": "https://motika.io/media/2026/12/29/img-1e1276af-e0e3-4124-bb39-92b0cea8a5a2-1.jpg",
+      "date": "Tue, 29 Dec 2026 10:50:53 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Работев како дадилка за богаташи и не ни насетував што сè ќе бараат од мене, Ивана состави листа од бизарности што ѝ ги барале газдите",
-      "description": "Секое утро иста борба – дете кое ноќе сè уште носи пелени треба да се облече за градинка, но пред воопшто да му ја навлечете облеката, мора да го подигнете до висината на полицата во плакарот за самото да ја избере бојата на долната облека, чорапите, маицата и панталоните. Додека се оттргнува и прета, возрасните ...",
-      "url": "https://motika.mk/rabotev-kako-dadilka-za-bogatasi-i-ne-ni-nasetuvav-sto-se-ke-baraat-od-mene-ivana-sostavi-lista-od-bizarnosti-sto-i-gi-barale-gazdite/",
-      "image": "https://motika.io/media/2026/12/28/img-ec07068d-5045-462a-a416-c903dbf17eaa-1.jpg",
-      "date": "Mon, 28 Dec 2026 14:29:09 +0000"
+      "title": "Последната царица на Австро-Унгарија ги заколнала синовите да не го отвораат овој куфер 100 години, а кога конечно бил отворен во 2025, сите останале без зборови",
+      "description": "Кога во 1918 година, пред крајот на Првата светска војна, Хабсбуршкото Царство почнало незапирливо и драматично брзо да се распаѓа, Карл I, последниот цар на Австро-Унгарија, побегнал со сопругата Зита и децата во Швајцарија. Пред семејството воопшто да тргне кон безбедната Швајцарија, Карл I таму во тајност испратил и дел од скапоцениот накит од царската ...",
+      "url": "https://motika.mk/poslednata-carica-na-avstro-ungarija-gi-zakolnala-sinovite-da-ne-go-otvoraat-ovoj-kufer-100-godini-a-koga-konecno-bil-otvoren-vo-2025-site-ostanale-bez-zborovi/",
+      "image": "https://motika.io/media/2026/12/29/img-82df517e-8796-43d4-bebc-cda166cde821-1.jpg",
+      "date": "Tue, 29 Dec 2026 10:49:14 +0000"
     },
     {
       "category": "mkd",
       "source": "Motika",
-      "title": "Што тврди Москва за кризата во Volkswagen и што всушност покажуваат финансиските извештаи",
-      "description": "Кога најголемиот производител на автомобили на Стариот континент ќе пријави оперативна добивка од едвај 71 милион евра за деветмесечјето при приходи од над 233 милијарди евра, ударниот бран неизбежно одекнува низ целата индустрија. Податоците на Volkswagen Group за првите три квартали од 2026 година навистина покажуваат шокантен пад од 98,7 отсто во однос на истиот ...",
-      "url": "https://motika.mk/sto-tvrdi-moskva-za-krizata-vo-volkswagen-i-sto-vsusnost-pokazuvaat-finansiskite-izvestai/",
-      "image": "https://motika.io/media/2026/12/28/img-5077ed95-e071-4132-9c2c-3f00ec05ddfb-1.webp",
-      "date": "Mon, 28 Dec 2026 14:27:46 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "Motika",
-      "title": "Шокантни тврдења за „Усје“, горат нафтен отпад без акциза и ѓубре за ситни пари, а мерењата на државата не важат",
-      "description": "Косата да ти се крене од тоа што го изнесоа претставниците на иницијативата „Стоп за Усје“, Марија Манолчева и Давор Марков, заедно со правникот Бојан Трпевски од Македонското здружение на млади правници, во „Вечерното шоу на Богдан Илиевски“ на Алфа. Наместо вообичаена еколошка дебата, во студиото беа отворени тешки скандали – од укината акциза за ...",
-      "url": "https://motika.mk/sokantni-tvrdena-za-usje-gorat-naften-otpad-bez-akciza-i-gubre-za-sitni-pari-a-merenata-na-drzavata-ne-vazat/",
-      "image": "https://motika.io/media/2026/12/28/img-5599284b-4824-41ee-8f17-b9b9b1d12410-1.jpg",
-      "date": "Mon, 28 Dec 2026 14:25:49 +0000"
+      "title": "Не успеала да стигне до болница, па родила близначиња во возило на Брза помош, а еве кој го извршил породувањето",
+      "description": "Во возило на Брзата помош во белградската населба Бараево се родија близнаци – девојче и момче. Медицинската екипа на Домот на здравје „Др Милорад Влајковиќ“ го извршила породувањето за време на транспортот на родилката кон болница, а благодарение на брзата реакција и професионалноста на здравствените работници, на свет дошле две здрави бебиња. Родилката, која и ...",
+      "url": "https://motika.mk/ne-uspeala-da-stigne-do-bolnica-pa-rodila-bliznacina-vo-vozilo-na-brza-pomos-a-eve-koj-go-izvrsil-poroduvaneto/",
+      "image": "https://motika.io/media/2026/12/29/img-5aa18b81-53f9-44b2-8e53-d70a88a514cf-1.jpg",
+      "date": "Tue, 29 Dec 2026 10:45:37 +0000"
     }
   ],
   "de": [
@@ -458,6 +458,78 @@
     {
       "category": "eng",
       "source": "Gizmodo",
+      "title": "Windows 3.1 Source Code Leaks, So Now You Can See Exactly How Minesweeper Worked",
+      "description": "Also featured: proto-Wingdings, Rod Sirloin's Redmond lunch zone, and \"MAGIC SHIT THAT SAVED MY BALLS.\" And also serious stuff.",
+      "url": "https://gizmodo.com/windows-3-1-source-code-leaks-so-now-you-can-see-exactly-how-minesweeper-worked-2000858198",
+      "image": "https://gizmodo.com/app/uploads/2026/12/windows-3-1-1280x853.jpg",
+      "date": "Tue, 29 Dec 2026 18:15:44 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Samsung’s Galaxy Studio May Have the One Thing Apple Refuses to Give Us",
+      "description": "Leaks indicate that the first Samsung-branded over-ear headphones in roughly a decade could have some interesting—though not unfamiliar—features.",
+      "url": "https://gizmodo.com/samsungs-galaxy-studio-headphones-2000857934",
+      "image": "https://gizmodo.com/app/uploads/2026/03/airpods-max-2-review-05-1280x853.jpg",
+      "date": "Tue, 29 Dec 2026 18:10:40 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "You Can Now Watch the Extended Cut of ‘Spider-Man: Brand New Day’ on Netflix",
+      "description": "The extended version of the top-grossing movie of 2026 is now available on the streamer, in case you're in the mood for a retroactive 'Avengers: Doomsday' tease.",
+      "url": "https://gizmodo.com/you-can-now-watch-the-extended-cut-of-spider-man-brand-new-day-on-netflix-2000858189",
+      "image": "https://gizmodo.com/app/uploads/2026/09/Spider-man-Brand-new-day-swing-1280x853.jpg",
+      "date": "Tue, 29 Dec 2026 18:00:44 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Scientists Link Widely Used Drugs to a Common Heart Rhythm Problem",
+      "description": "Recent research has found a link between anticholinergic drugs and a higher risk of atrial fibrillation.",
+      "url": "https://gizmodo.com/scientists-link-widely-used-drugs-to-a-common-heart-rhythm-problem-2000858064",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Pills-and-bottle-1280x853.jpg",
+      "date": "Tue, 29 Dec 2026 17:30:09 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Bomb Cyclone Turns Deadly as Eastern States Report Multiple Fatalities",
+      "description": "A powerful winter storm will continue to hammer the Northeast today after bringing heavy rain, snow, and wind to the East Coast Monday.",
+      "url": "https://gizmodo.com/bomb-cyclone-turns-deadly-as-eastern-states-report-multiple-fatalities-2000857959",
+      "image": "https://gizmodo.com/app/uploads/2026/12/rainy-nyc-1280x853.jpg",
+      "date": "Tue, 29 Dec 2026 16:20:23 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Scientists Think They Finally Know Why Cats Keep Purring After You Stop Petting Them",
+      "description": "“It’s a lovely example of mathematics bringing together pieces of a biological puzzle.\"",
+      "url": "https://gizmodo.com/scientists-think-they-finally-know-why-cats-keep-purring-after-you-stop-petting-them-2000858084",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Ed-cara-cheddar-bowtie-picture-1280x853.jpg",
+      "date": "Tue, 29 Dec 2026 16:07:15 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Lenovo’s 6-in-1 Concept Laptop Has Me Questioning My Multitasking Fixation",
+      "description": "You've heard of 2-in-1 laptops; now try on a 6-in-1 clamshell that lets you put two screens anywhere.",
+      "url": "https://gizmodo.com/lenovo-6-in-1-laptop-concept-2000858056",
+      "image": "https://gizmodo.com/app/uploads/2026/10/Lenovo-Yoga-9n-2-in-1-review-10-1280x853.jpg",
+      "date": "Tue, 29 Dec 2026 15:15:55 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Lando Calrissian ‘Star Wars’ Movie May Be Back On at Lucasfilm",
+      "description": "Plus, 'The Revenge of La Llorona' gets a new release date.",
+      "url": "https://gizmodo.com/lando-calrissian-star-wars-movie-may-be-back-on-at-lucasfilm-2000857470",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Lando-Solo-poster-ms-1280x853.jpg",
+      "date": "Tue, 29 Dec 2026 12:00:08 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
       "title": "Decentralized Web Alternative Freenet Launches Version 1.0 After 27 Years of Development",
       "description": "Some responded to the announcement by claiming Nostr has already implemented the Freenet vision.",
       "url": "https://gizmodo.com/decentralized-web-alternative-freenet-launches-version-1-0-after-27-years-of-development-2000857339",
@@ -565,75 +637,48 @@
     },
     {
       "category": "eng",
-      "source": "Gizmodo",
-      "title": "Scientists Created Noodle-Shaped Batteries. Yes, You Can Eat Them",
-      "description": "While the invention has yet to be tested on humans, it could revolutionize how sensitive in-body medical devices are powered.",
-      "url": "https://gizmodo.com/scientists-created-noodle-shaped-batteries-yes-you-can-eat-them-2000857330",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Spaghetti_di_Gragnano_e_colatura_di_alici-1280x853.jpg",
-      "date": "Mon, 28 Dec 2026 21:30:53 +0000"
+      "source": "Lifehacker",
+      "title": "One of the Best QLED TVs of 2026 Is up to 60% Off Right Now",
+      "description": "The “Zero Border” bezel design gives this set a minimalist look.",
+      "url": "https://lifehacker.com/tech/65-inch-tcl-qm8l-qled-tv-deal-december-2026?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01KYT89MWG13K1QC3EC02NNZD5/hero-image.jpg",
+      "date": "Tue, 29 Dec 2026 18:00:07 +0000"
     },
     {
       "category": "eng",
-      "source": "Gizmodo",
-      "title": "Trump Warns That AI Chip Export Bill Could Spark World War III",
-      "description": "The president refused to sign the legislation—but he has not yet vetoed it, either.",
-      "url": "https://gizmodo.com/trump-warns-that-ai-chip-export-bill-could-spark-world-war-iii-2000857227",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Trump-1280x853.jpeg",
-      "date": "Mon, 28 Dec 2026 21:16:09 +0000"
+      "source": "Lifehacker",
+      "title": "How 'Exercise Snacking' Can Finally Help You Build a Workout Habit",
+      "description": "Use a habit tracker to give your new resolution a little backup.",
+      "url": "https://lifehacker.com/health/how-exercise-snacking-can-get-you-into-working-out?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01KGMYK5Z721QQ1SJ6QYSYGBR4/hero-image.jpg",
+      "date": "Tue, 29 Dec 2026 17:20:45 +0000"
     },
     {
       "category": "eng",
-      "source": "Gizmodo",
-      "title": "Sony Found Another Way to Really Piss Off PlayStation Users—Yes, It Involves AI",
-      "description": "PS5 gamers may have already been opted in for AI training, and there’s no clear way to opt out.",
-      "url": "https://gizmodo.com/sony-playstation-ai-training-personal-information-2000857342",
-      "image": "https://gizmodo.com/app/uploads/2026/12/PlayStation-Pulse-Elite-Wireless-Headset-review-09-1280x853.jpg",
-      "date": "Mon, 28 Dec 2026 21:00:53 +0000"
+      "source": "Lifehacker",
+      "title": "10 Shows Like 'My Favorite Murder' You Should Watch Next",
+      "description": "Stay sexy and stream some murders.",
+      "url": "https://lifehacker.com/entertainment/best-shows-like-my-favorite-murder?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01MAYPAHQYHMZCN4FM1H0KHFNV/hero-image.jpg",
+      "date": "Tue, 29 Dec 2026 14:53:07 +0000"
     },
     {
       "category": "eng",
-      "source": "Gizmodo",
-      "title": "Ultra-Realistic LED ‘Skylight’ Might Get the Smart Features It Should’ve Had All Along",
-      "description": "A Philips Hue version of the three-foot-wide fake skylight may be on its way.",
-      "url": "https://gizmodo.com/philips-skylight-new-version-2000857289",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Philips-Skylight-1280x853.jpg",
-      "date": "Mon, 28 Dec 2026 20:15:43 +0000"
+      "source": "Lifehacker",
+      "title": "These Tile Bluetooth Tracker Sets Are up to 50% Off Right Now",
+      "description": "Life360’s Tile and Tile Pro Bluetooth tracker four-packs are down to record-low prices of $39.99 and $59.99, respectively.",
+      "url": "https://lifehacker.com/tech/tile-bluetooth-tracker-four-packs-sale-december-2026?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01MB0HRN8MD7N7RFP44ZWCDSNB/hero-image.jpg",
+      "date": "Tue, 29 Dec 2026 14:00:00 +0000"
     },
     {
       "category": "eng",
-      "source": "Gizmodo",
-      "title": "Dave Filoni Wants More ‘Star Wars’ Stories Set Before ‘The Force Awakens’",
-      "description": "'Ahsoka' season two, out January 20, will continue the stories of the era, not put an end to them, the Lucasfilm president says.",
-      "url": "https://gizmodo.com/dave-filoni-wants-more-star-wars-stories-set-before-the-force-awakens-2000857233",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Dave-Filoni-Ahsoka-S2-Set-1280x853.jpg",
-      "date": "Mon, 28 Dec 2026 20:00:39 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Dual Storms Threaten Both US Coasts This Week—With Some Towns Facing ‘Impossible Travel’",
-      "description": "Mountain communities in California could be trapped for “up to a week” by blizzard conditions, as New England faces renewed threats of flash flooding.",
-      "url": "https://gizmodo.com/dual-storms-threaten-both-us-coasts-this-week-with-some-towns-facing-impossible-travel-2000857218",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Southern-California-December-2026-Floods-1280x853.jpeg",
-      "date": "Mon, 28 Dec 2026 19:10:00 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "‘Dark Matter’ Is Over and That Cliffhanger Might Haunt Us Forever",
-      "description": "Apple TV just cancelled the Blake Crouch series starring Joel Edgerton and Jennifer Connelly after two seasons.",
-      "url": "https://gizmodo.com/dark-matter-is-over-and-that-cliffhanger-might-haunt-us-forever-2000857190",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Dark_Matter_finale-1280x853.jpg",
-      "date": "Mon, 28 Dec 2026 19:00:41 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "The Arctic Ocean Is So Acidic Prize Crabs Are Dissolving",
-      "description": "The waters surrounding the Arctic are now the first in the world to display “extensive corrosive conditions.\"",
-      "url": "https://gizmodo.com/the-arctic-ocean-is-so-acidic-prize-crabs-are-dissolving-2000857207",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Alaska_King_Crab.jpeg",
-      "date": "Mon, 28 Dec 2026 18:52:36 +0000"
+      "source": "Lifehacker",
+      "title": "This Samsung OLED Gaming Monitor Is Over $400 Off Right Now",
+      "description": "The 32-inch Samsung Odyssey OLED G8 is $874, down from $1,299.99.",
+      "url": "https://lifehacker.com/tech/samsung-32-inch-oled-g80sh-gaming-monitor-sale-december-2026?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01M0WGZXSHW4MMDHZP90V7EJKE/hero-image.jpg",
+      "date": "Tue, 29 Dec 2026 13:30:00 +0000"
     },
     {
       "category": "eng",
@@ -679,51 +724,6 @@
       "url": "https://lifehacker.com/track-all-your-new-years-resolutions-with-a-ridiculously-detailed-spreadsheet?utm_medium=RSS",
       "image": "https://lifehacker.com/imagery/articles/01HF2H2SZBFEAW9AWXSWGYNT5G/hero-image.png",
       "date": "Mon, 28 Dec 2026 19:30:00 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "The Bose QuietComfort Ultra Headphones Are $110 Off Right Now",
-      "description": "Premium headphones with ANC and a user-friendly design.",
-      "url": "https://lifehacker.com/tech/bose-quietcomfort-ultra-headphones-deal-december-2026?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01KX6FVWPWA4A3HSWA2NHH43NR/hero-image.png",
-      "date": "Mon, 28 Dec 2026 18:30:54 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "If You Loved 'The Body,' There's One Movie You Need to Watch Next",
-      "description": "If you loved the guilt, sex, and toxic girl power in Netflix's “The Body,\" there’s one movie you need to watch right now.",
-      "url": "https://lifehacker.com/entertainment/one-movie-for-fans-of-netflix-the-body?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01MAYQPTRD1R76T9SFQGDQD8QA/hero-image.jpg",
-      "date": "Mon, 28 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "The Most Affordable Apple Smartwatch Is 20% Off Right Now",
-      "description": "The Apple Watch SE 3 is on sale, starting at $199.99.",
-      "url": "https://lifehacker.com/tech/apple-watch-se-3-sale-december-2026?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01MAY1400CWFTN985RY1TF0E2F/hero-image.jpg",
-      "date": "Mon, 28 Dec 2026 14:00:00 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "Bose’s Smallest Portable Bluetooth Speaker Is 39% Off Right Now",
-      "description": "The Bose SoundLink Micro (2nd Gen) is down to a record-low $79.",
-      "url": "https://lifehacker.com/tech/bose-soundlink-micro-speaker-sale-december-2026?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01MAY05JZWHCB2XC4EN7KZ4PH7/hero-image.jpg",
-      "date": "Mon, 28 Dec 2026 13:30:00 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "The Out-of-Touch Adults' Guide to Kid Culture: The Roblox Vaping Sisters",
-      "description": "Decode the latest youth culture trends: Roblox vaping sisters, \"chalant\" vs. \"nonchalant,\" \"sicnorp\" calls, and viral GTA 6 clips—plus what connects them.",
-      "url": "https://lifehacker.com/entertainment/the-out-of-touch-adults-guide-to-kid-culture-roblox-vaping-sisters?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01MAFQHYZCJCZQKHECT1EFQW65/hero-image.jpg",
-      "date": "Wed, 23 Dec 2026 22:00:00 +0000"
     }
   ],
   "starwars": [
@@ -811,6 +811,15 @@
     {
       "category": "starwars",
       "source": "Star Wars Union",
+      "title": "Filoni: Mehr Geschichten um die Neue Republik",
+      "description": "Die 2. Season von 'Ahsoka' soll unter anderem den Weg dafür ebnen ... und ein schickes neues Plakatmotiv ist gesichtet worden!",
+      "url": "https://starwars-union.de/filoni-mehr-geschichten-um-die-neue-republik/",
+      "image": "https://swuimagestorage.s3.eu-central-1.amazonaws.com/2026/08/20260815-ahsoka-s2-teaser-105.jpg",
+      "date": "Tue, 29 Dec 2026 13:32:57 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Star Wars Union",
       "title": "Heute zeigt ProSieben Episode IX",
       "description": "Die Suche nach Exegol, dem Imperator und seiner niederwerfenden Vergeltungs-Flotte ...",
       "url": "https://starwars-union.de/heute-zeigt-prosieben-episode-ix/",
@@ -888,15 +897,6 @@
       "url": "https://starwars-union.de/spiel-update-8-0-masters-of-the-force-fuer-the-old-republic-erschienen/",
       "image": "https://swuimagestorage.s3.eu-central-1.amazonaws.com/2026/12/MastersofhteForce-1-1200x675.png",
       "date": "Tue, 15 Dec 2026 19:19:50 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Star Wars Union",
-      "title": "Keine Hausaufgaben: Shawn Levy verspricht einen niedrigschwelligen Einstieg in Starfighter",
-      "description": "Die Nostalgie-Schiene will der Film bewusst nur sehr dosiert fahren.",
-      "url": "https://starwars-union.de/keine-hausaufgaben-shawn-levy-verspricht-einen-niedrigschwelligen-einstieg-in-starfighter/",
-      "image": "https://swuimagestorage.s3.eu-central-1.amazonaws.com/2026/12/20261202-starfighter-teaser-64.jpg",
-      "date": "Tue, 15 Dec 2026 13:07:56 +0000"
     },
     {
       "category": "starwars",
@@ -1002,6 +1002,24 @@
     {
       "category": "youtube",
       "source": "Hood Informatik",
+      "title": "Dein FireTV Stick kann dich abhören ?!",
+      "description": "",
+      "url": "https://www.youtube.com/shorts/xd7_tfPe7OQ",
+      "image": "https://i.ytimg.com/vi/xd7_tfPe7OQ/hqdefault.jpg",
+      "date": "2026-12-29T16:55:37+00:00"
+    },
+    {
+      "category": "youtube",
+      "source": "Hood Informatik",
+      "title": "Eine Werbeanzeige reicht, um deinen Rechner mit Spyware zu infizieren...",
+      "description": "",
+      "url": "https://www.youtube.com/shorts/aZKaD-qXtQ4",
+      "image": "https://i.ytimg.com/vi/aZKaD-qXtQ4/hqdefault.jpg",
+      "date": "2026-12-29T11:00:26+00:00"
+    },
+    {
+      "category": "youtube",
+      "source": "Hood Informatik",
       "title": "Frisch vom #40C3 in Hamburg. Verschlüsselt heißt nicht, dass alle dasselbe lesen...",
       "description": "",
       "url": "https://www.youtube.com/shorts/5-bMx7gy0Os",
@@ -1070,24 +1088,6 @@
       "url": "https://www.youtube.com/watch?v=2MdOFUR5DgM",
       "image": "https://i.ytimg.com/vi/2MdOFUR5DgM/hqdefault.jpg",
       "date": "2026-12-18T04:30:16+00:00"
-    },
-    {
-      "category": "youtube",
-      "source": "Hood Informatik",
-      "title": "BSI Warnung über eine Backdoor ?! #informatik #cybersecurity #backdoor #news #code",
-      "description": "",
-      "url": "https://www.youtube.com/shorts/TeuEzm0uL9A",
-      "image": "https://i.ytimg.com/vi/TeuEzm0uL9A/hqdefault.jpg",
-      "date": "2026-12-17T13:30:27+00:00"
-    },
-    {
-      "category": "youtube",
-      "source": "Hood Informatik",
-      "title": "Diese Passwort-Manager-Firma hat 5 Fehler gemacht",
-      "description": "",
-      "url": "https://www.youtube.com/watch?v=7gIPqlDVygM",
-      "image": "https://i.ytimg.com/vi/7gIPqlDVygM/hqdefault.jpg",
-      "date": "2026-12-16T17:00:00+00:00"
     },
     {
       "category": "youtube",
