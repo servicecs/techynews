@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-29T18:36:47.586707+00:00",
+  "updated": "2026-12-30T00:13:40.770369+00:00",
   "mkd": [
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "Сега и бесплатните корисници на X може да објавуваат статии, но заработката останува за претплатниците",
+      "description": "Објавувањето статии на X, форматот за подолги текстови, повеќе не бара претплата. Мридул Сингхаи, кој работи на развојот на производите во X, објави дека „сите корисници (не само премиум) сега може да објавуваат статии“ на мрежата. Пишувањето е бесплатно, но заработката од него не е. За „наградната“ програма што X ја воведе во август потребни […]",
+      "url": "https://smartportal.mk/novosti/socijalni-mrezi/x-besplatni-korisnici-objava-statii/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/twitter-rebranding-mobile-icon-app-Depositphotos_723999908_XL.webp",
+      "date": "Tue, 29 Dec 2026 19:17:25 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "Anthropic исклучија скриена проверка на компјутерите во апликацијата Claude по обвинувања за шпионирање",
+      "description": "Десктоп апликацијата на Claude содржела скриена проверка која на дел од корисниците можела детално да им го прегледа компјутерот. Откако независни програмери ја објавија својата анализа, Ади Османи од тимот на Claude Code во Anthropic на 27 декември потврди на X дека тоа бил тест кој сега е исклучен. Целта, според Османи, била откривање на […]",
+      "url": "https://smartportal.mk/novosti/kompanii-institucii/anthropic-isklucija-skriena-proverka-po-obvinuvanja-za-spioniranje/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/bandung-indonesia-may-2026-photo-Depositphotos_883905928_XL-150x150.webp",
+      "date": "Tue, 29 Dec 2026 19:04:01 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "YourFlix ги прикажува филмовите од вашиот компјутер како на Netflix, но засега само на Linux",
+      "description": "Jellyfin и Plex можат да претворат папка со филмови во уредена библиотека со постери и описи, но за тоа бараат сервер што треба да се инсталира и одржува. Од порталот It’s FOSS сметаат дека тоа е многу работа за некој што само сака да ги гледа филмовите од својот диск, па ја направија YourFlix, бесплатна […]",
+      "url": "https://smartportal.mk/novosti/softver-prog/yourflix-linux-aplikacija/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/yourflix-home-150x150.webp",
+      "date": "Tue, 29 Dec 2026 18:49:54 +0000"
+    },
     {
       "category": "mkd",
       "source": "SmartPortal",
@@ -63,33 +90,6 @@
       "url": "https://smartportal.mk/novosti/licnosti/satya-nadella-se-prasuva-dali-vi-ke-go-podobri-zivotot/",
       "image": "https://smartportal.mk/wp-content/uploads/2026/10/Depositphotos_717746766_XL-150x150.webp",
       "date": "Mon, 28 Dec 2026 12:43:44 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Десетици нови прелистувачи се нудат како замена за Arc, а дел не се ажурираат редовно",
-      "description": "Откако Arc на 22 декември престана да работи, корисниците што бараат замена имаат од што да изберат, но порталот It’s FOSS на X советува да не се брза. Според нив, има десетици нови прелистувачи направени со „vibe coding“, односно во главно со помош на вештачка интелигенција. Кој сака може да ги проба за обично прелистување, […]",
-      "url": "https://smartportal.mk/novosti/softver-prog/desetici-novi-prelistuvaci-kako-zamena-za-arc/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/address-bar-of-web-browser-Depositphotos_42907667_XL-150x150.webp",
-      "date": "Mon, 28 Dec 2026 12:06:45 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Microsoft потврди дека интерфејсот на новата галерија во Photos главно го напишале „AI“ агенти",
-      "description": "Додека ја граделе новата галерија во Photos, апликацијата за слики во Windows 11, агентите со вештачка интелигенција постојано враќале грешки што тимот на Microsoft штотуку ги поправил. Тоа го признаа тројца раководители на проектот во објава од 22 декември, според која делот од галеријата што корисникот го гледа и го користи е „напишан во главно […]",
-      "url": "https://smartportal.mk/novosti/softver-prog/microsoft-potvrdi-interfejs-photos-ai-agenti/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/Windows-Photos-Gallery-and-Editor-1600x1067-1-150x150.webp",
-      "date": "Mon, 28 Dec 2026 10:23:52 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Samsung претстави нов сензор од 200 мегапиксели кој веројатно нема да стигне во Galaxy S27 Ultra",
-      "description": "Samsung денеска на својата страница го објавија ISOCELL HPU, нов сензор од 200 мегапиксели за камерите на мобилните телефони, кој веќе е во масовно производство. Компанијата не наведува во кои модели ќе се најде, а според неофицијалните информации Galaxy S27 Ultra не е меѓу нив. Ice Universe, познат извор на неофицијални информации за Samsung, во […]",
-      "url": "https://smartportal.mk/novosti/smartfoni/samsung-nov-senzor-200-megapikseli/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/amanz-MYFySiWABQE-unsplash-150x150.webp",
-      "date": "Mon, 28 Dec 2026 09:38:37 +0000"
     },
     {
       "category": "mkd",
@@ -458,6 +458,141 @@
     {
       "category": "eng",
       "source": "Gizmodo",
+      "title": "Dave Filoni Doesn’t Feel Like He’s Repeating Himself With ‘Ahsoka’",
+      "description": "The Lucasfilm president discussed how some fans feel as if he's using the same characters over and over.",
+      "url": "https://gizmodo.com/dave-filoni-doesnt-feel-like-hes-repeating-himself-with-ahsoka-2000858466",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Ahsoka-S2-sabine-saber-1280x853.jpg",
+      "date": "Tue, 29 Dec 2026 23:30:20 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "‘The Hunger Games: Sunrise on the Reaping’ Is Now on Digital and a Lavish Physical Release Is Coming",
+      "description": "The odds are ever in your favor if you're longing for a return to Panem filled with bonus features.",
+      "url": "https://gizmodo.com/the-hunger-games-sunrise-on-the-reaping-is-now-on-digital-and-a-lavish-physical-release-is-coming-2000858451",
+      "image": "https://gizmodo.com/app/uploads/2026/11/the-hunger-games-sunrise-on-the-reaping-1-1280x853.jpg",
+      "date": "Tue, 29 Dec 2026 22:45:05 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Two of Google’s Most Powerful AI Models Were Hacked Over Christmas",
+      "description": "Copies of code from Gemini 4 Hydrogen and Carbon were stolen via “a vulnerability involving an employee credential,” Alphabet wrote in an SEC filing.",
+      "url": "https://gizmodo.com/two-of-googles-most-powerful-ai-models-were-hacked-over-christmas-2000858369",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Gemini-1280x853.jpeg",
+      "date": "Tue, 29 Dec 2026 21:30:28 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "One of the Best Moments in ‘Avengers: Doomsday’ Just Got Better",
+      "description": "Marvel just added some context to a scene between Florence Pugh and Chris Evans, making it much more emotional.",
+      "url": "https://gizmodo.com/one-of-the-best-moments-in-avengers-doomsday-just-got-better-2000858380",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Avengers-Doomsday-Florence-Pugh-1280x853.jpg",
+      "date": "Tue, 29 Dec 2026 21:15:27 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "The AI Execs are Getting Called to Congress to Testify on AI Safety",
+      "description": "Must-see TV.",
+      "url": "https://gizmodo.com/the-ai-execs-are-getting-called-to-congress-to-testify-on-ai-safety-2000858246",
+      "image": "https://gizmodo.com/app/uploads/2026/12/GettyImages-2261851111-1280x853.jpg",
+      "date": "Tue, 29 Dec 2026 20:45:49 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Tens of Thousands of Manuscripts Were Sealed in a Cave 1,000 Years Ago. We’re Finally Closer to Knowing Why",
+      "description": "The findings eliminate a good chunk of theories why Dunhuang's Library Cave was sealed for centuries.",
+      "url": "https://gizmodo.com/tens-of-thousands-of-manuscripts-were-sealed-in-a-cave-1000-years-ago-were-finally-closer-to-knowing-why-2000858202",
+      "image": "https://gizmodo.com/app/uploads/2026/12/entrance-to-dunhuang-library-cave-e1798566972775-1280x853.jpg",
+      "date": "Tue, 29 Dec 2026 20:45:10 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "News of the Pope’s Chow Chow Puppy Prompts Papal Pup-Date",
+      "description": "“Photographs of a dog in a papal vehicle have prompted considerable interest in recent days.”",
+      "url": "https://gizmodo.com/news-of-the-popes-chow-chow-puppy-prompts-papal-pup-date-2000857980",
+      "image": "https://gizmodo.com/app/uploads/2026/12/cq5dam.thumbnail.cropped.1500.844.jpeg",
+      "date": "Tue, 29 Dec 2026 20:15:06 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "An Oura Smart Ring Rival Just Killed Its Blood Oxygen Tracking",
+      "description": "Ultrahuman says its SpO2 tracking feature for the Ring Pro and Ring Air isn't up to its accuracy standards.",
+      "url": "https://gizmodo.com/superhuman-smart-ring-blood-oxygen-feature-2000858364",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Ultrahuman-Ring-Air-1280x833.jpg",
+      "date": "Tue, 29 Dec 2026 20:10:57 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Watch Hawaii’s Kīlauea Volcano Blast Lava Into the Sky at a Record Rate",
+      "description": "This latest episode of eruptive activity beat the record for peak effusion rate by a long shot.",
+      "url": "https://gizmodo.com/watch-hawaiis-kilauea-volcano-blast-lava-into-the-sky-at-a-record-rate-2000858146",
+      "image": "https://gizmodo.com/app/uploads/2026/12/kilauea-eruption-1280x853.jpg",
+      "date": "Tue, 29 Dec 2026 20:05:19 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Anthropic Closes Out the Year In a PR Hellscape",
+      "description": "An employee wrote in a (now deleted) social media post that \"Claude should be allowed to kill in some circumstances\"—and that was after the company was already facing public backlash.",
+      "url": "https://gizmodo.com/anthropic-closes-out-the-year-in-a-pr-hellscape-2000858161",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Anthropic-1-1280x853.jpeg",
+      "date": "Tue, 29 Dec 2026 19:45:48 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "A Vacuum Company Made These Popular LED Face Masks. Now the FDA Is Looking Into Burns and Eye Damage",
+      "description": "The FDA wants the public to report any evidence of “skin burns and blisters, scarring and skin discoloration” linked to two red light LED face masks.",
+      "url": "https://gizmodo.com/a-vacuum-company-made-a-popular-led-face-mask-now-the-fda-is-looking-into-burns-and-eye-damage-2000858249",
+      "image": "https://gizmodo.com/app/uploads/2026/12/man-armchair-red-light-therapy-mask-1280x853.jpg",
+      "date": "Tue, 29 Dec 2026 19:40:14 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "A Hilarious Typo Is Wreaking Havoc on iPhones Through AirPods Pro 3",
+      "description": "Don't worry—there's a fix (but it's not great).",
+      "url": "https://gizmodo.com/iphone-airpods-3-pro-storage-bug-2000858164",
+      "image": "https://gizmodo.com/app/uploads/2026/10/iPhone-Duo-Review-12-1280x855.jpg",
+      "date": "Tue, 29 Dec 2026 19:25:07 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Popular TV Show Pirate EZTV Hacked, Malware-Laced Torrents Spread to The Pirate Bay",
+      "description": "Pirated TV shows are now distributed via an .exe file wrapped in a .zip file? Seems legit.",
+      "url": "https://gizmodo.com/popular-tv-show-pirate-eztv-hacked-malware-laced-torrents-spread-to-the-pirate-bay-2000858171",
+      "image": "https://gizmodo.com/app/uploads/2025/08/Pirates-1280x853.jpg",
+      "date": "Tue, 29 Dec 2026 19:15:47 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "‘The Odyssey’ Gets Its Best Trailer Yet for a Theatrical Re-Release",
+      "description": "Christopher Nolan's epic blockbuster can still generate buzz months after release thanks to this spoiler-filled trailer.",
+      "url": "https://gizmodo.com/the-odyssey-gets-its-best-trailer-yet-for-a-theatrical-re-release-2000858267",
+      "image": "https://gizmodo.com/app/uploads/2026/12/The-Odyssey-ending-1280x853.jpg",
+      "date": "Tue, 29 Dec 2026 19:00:08 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "The Government Is Probing 3.7 Million Teslas Over Potential Safety Defect",
+      "description": "The Tesla door handle probe has been expanded to more models, including Cybertrucks and Model S.",
+      "url": "https://gizmodo.com/the-government-is-probing-3-7-million-teslas-over-potential-safety-defect-2000858016",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Tesla-1280x853.jpg",
+      "date": "Tue, 29 Dec 2026 18:45:09 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
       "title": "Windows 3.1 Source Code Leaks, So Now You Can See Exactly How Minesweeper Worked",
       "description": "Also featured: proto-Wingdings, Rod Sirloin's Redmond lunch zone, and \"MAGIC SHIT THAT SAVED MY BALLS.\" And also serious stuff.",
       "url": "https://gizmodo.com/windows-3-1-source-code-leaks-so-now-you-can-see-exactly-how-minesweeper-worked-2000858198",
@@ -502,138 +637,39 @@
     },
     {
       "category": "eng",
-      "source": "Gizmodo",
-      "title": "Scientists Think They Finally Know Why Cats Keep Purring After You Stop Petting Them",
-      "description": "“It’s a lovely example of mathematics bringing together pieces of a biological puzzle.\"",
-      "url": "https://gizmodo.com/scientists-think-they-finally-know-why-cats-keep-purring-after-you-stop-petting-them-2000858084",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Ed-cara-cheddar-bowtie-picture-1280x853.jpg",
-      "date": "Tue, 29 Dec 2026 16:07:15 +0000"
+      "source": "Lifehacker",
+      "title": "Lifehacker Deals Live Blog: The Best Tech Sales, All in One Place",
+      "description": "Keep up with all of the best deals that Lifehacker publishes, including laptops, speakers, TVs, security cameras, and more.",
+      "url": "https://lifehacker.com/lifehacker-deals-live-blog?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01K6182WX6ZDMX6P1Y4STAJQJ2/hero-image.jpg",
+      "date": "Tue, 29 Dec 2026 22:29:57 +0000"
     },
     {
       "category": "eng",
-      "source": "Gizmodo",
-      "title": "Lenovo’s 6-in-1 Concept Laptop Has Me Questioning My Multitasking Fixation",
-      "description": "You've heard of 2-in-1 laptops; now try on a 6-in-1 clamshell that lets you put two screens anywhere.",
-      "url": "https://gizmodo.com/lenovo-6-in-1-laptop-concept-2000858056",
-      "image": "https://gizmodo.com/app/uploads/2026/10/Lenovo-Yoga-9n-2-in-1-review-10-1280x853.jpg",
-      "date": "Tue, 29 Dec 2026 15:15:55 +0000"
+      "source": "Lifehacker",
+      "title": "YouTube Might Doxx You When You Share Links, but You Can Stop It",
+      "description": "Turn off this setting to keep your profile private.",
+      "url": "https://lifehacker.com/tech/youtube-may-doxx-you-when-you-share-links?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01MB1VS4DZDZDY5S98TV7RR26F/hero-image.webp",
+      "date": "Tue, 29 Dec 2026 22:00:00 +0000"
     },
     {
       "category": "eng",
-      "source": "Gizmodo",
-      "title": "Lando Calrissian ‘Star Wars’ Movie May Be Back On at Lucasfilm",
-      "description": "Plus, 'The Revenge of La Llorona' gets a new release date.",
-      "url": "https://gizmodo.com/lando-calrissian-star-wars-movie-may-be-back-on-at-lucasfilm-2000857470",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Lando-Solo-poster-ms-1280x853.jpg",
-      "date": "Tue, 29 Dec 2026 12:00:08 +0000"
+      "source": "Lifehacker",
+      "title": "This Pocket E-Reader Is a Chunky Guy With a Massive Battery",
+      "description": "The EEGOREAD A4 is the latest micro-e-reader, and it's got the best battery life of any device on the market.",
+      "url": "https://lifehacker.com/tech/eegoread-a4-ereader-review?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01MB1R1KMZRV6XSYB2RHPB15KE/hero-image.png",
+      "date": "Tue, 29 Dec 2026 20:30:00 +0000"
     },
     {
       "category": "eng",
-      "source": "Gizmodo",
-      "title": "Decentralized Web Alternative Freenet Launches Version 1.0 After 27 Years of Development",
-      "description": "Some responded to the announcement by claiming Nostr has already implemented the Freenet vision.",
-      "url": "https://gizmodo.com/decentralized-web-alternative-freenet-launches-version-1-0-after-27-years-of-development-2000857339",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Freenet-Decentralized-Web-Launch-1280x853.jpg",
-      "date": "Tue, 29 Dec 2026 10:00:35 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Bill Gates Quietly Created a New Nonprofit With Lobbying Intentions",
-      "description": "A $10 billion donation made Gates Global Philanthropy one of America’s largest 501(c)4 nonprofits.",
-      "url": "https://gizmodo.com/bill-gates-quietly-created-a-new-nonprofit-with-lobbying-intentions-2000857539",
-      "image": "https://gizmodo.com/app/uploads/2026/08/BillGates-1280x853.jpg",
-      "date": "Tue, 29 Dec 2026 10:00:02 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "The Drone Rationale for Trump’s Cuba Strike Makes Less and Less Sense the More You Look Into It",
-      "description": "Meanwhile Cuba's story—that it has no plans to drone strike the U.S.—mostly checks out.",
-      "url": "https://gizmodo.com/the-drone-rationale-for-trumps-cuba-strike-makes-less-and-less-sense-the-more-you-look-into-it-2000857528",
-      "image": "https://gizmodo.com/app/uploads/2026/12/two-hundred-dollar-cuban-drone.avif",
-      "date": "Tue, 29 Dec 2026 02:22:00 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Underground Filmmaking Pioneer Craig Baldwin Has Died",
-      "description": "The avant-garde filmmaker, curator, and longtime fixture of the Bay Area cinema scene was 74.",
-      "url": "https://gizmodo.com/underground-filmmaking-pioneer-craig-baldwin-has-died-2000857481",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Craig_Baldwin-1280x853.jpg",
-      "date": "Tue, 29 Dec 2026 00:15:35 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "YouTuber Designs CPU for the Sole Purpose of Running ‘Doom’ Really Well",
-      "description": "This is a post about a superhero named Tony.",
-      "url": "https://gizmodo.com/youtuber-designs-cpu-for-the-sole-purpose-of-running-doom-really-well-2000857305",
-      "image": "https://gizmodo.com/app/uploads/2026/12/doom-1280x720.jpg",
-      "date": "Mon, 28 Dec 2026 23:30:33 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Aaron Taylor-Johnson Spent 6 Months Learning to Run on All Fours for ‘Werwulf’",
-      "description": "In a new interview, Aaron Taylor-Johnson talks about the physical toll 'Werwulf' took on his body.",
-      "url": "https://gizmodo.com/aaron-taylor-johnson-spent-6-months-learning-to-run-on-all-fours-for-werwulf-2000857350",
-      "image": "https://gizmodo.com/app/uploads/2026/09/Werwulf-poster-crop-1280x853.jpg",
-      "date": "Mon, 28 Dec 2026 23:15:38 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Investors Finally Start to Question if OpenAI Is Worth Its Trillion Dollar Valuation",
-      "description": "What if... no?",
-      "url": "https://gizmodo.com/investors-finally-start-to-question-if-openai-is-worth-its-trillion-dollar-valuation-2000857231",
-      "image": "https://gizmodo.com/app/uploads/2026/12/OpenAI-1280x853.jpeg",
-      "date": "Mon, 28 Dec 2026 23:00:17 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Even David Sacks Is Now Calling for Some Federal Guardrails Around AI",
-      "description": "Trump’s former AI czar said that lawmakers “should be checking the power” being accumulated by Anthropic—but failed to mention his own longstanding opposition to regulating the AI industry.",
-      "url": "https://gizmodo.com/even-david-sacks-is-now-calling-for-some-federal-guardrails-around-ai-2000857387",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Sacks-1280x853.jpeg",
-      "date": "Mon, 28 Dec 2026 22:30:07 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Atmospheric Scientists Predict America’s ‘Tornado Alley’ Could Move by Midcentury",
-      "description": "Researchers had to fine-tune climate models down to just a few miles to finally model tornadoes reliably.",
-      "url": "https://gizmodo.com/atmospheric-scientists-predict-americas-tornado-alley-could-move-by-midcentury-2000857385",
-      "image": "https://gizmodo.com/app/uploads/2026/12/tornado-cell-kansas-2015-1280x853.jpeg",
-      "date": "Mon, 28 Dec 2026 22:15:48 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Some Bettors With Incredible Timing Make $143,000 off Polymarket Bets on U.S. Attack on Cuba",
-      "description": "Wow, what an unlikely coincidence!",
-      "url": "https://gizmodo.com/some-bettors-with-incredible-timing-make-143000-off-polymarket-bets-on-u-s-attack-on-cuba-2000857306",
-      "image": "https://gizmodo.com/app/uploads/2026/12/polymarket-1280x853.jpg",
-      "date": "Mon, 28 Dec 2026 22:07:04 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Springer Nature Reels From Cyberattack, With Services Still Down Days Later",
-      "description": "The top academic publisher will being reinstating access to its platform later this week.",
-      "url": "https://gizmodo.com/springer-nature-reels-from-cyberattack-with-services-still-down-days-later-2000857301",
-      "image": "https://gizmodo.com/app/uploads/2025/06/GettyImages-2175714214-1280x853.jpg",
-      "date": "Mon, 28 Dec 2026 22:00:43 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "This Experimental Vaccine May Stop Stomach Cancer in Its Tracks",
-      "description": "Researchers in Sweden have developed a vaccine against Helicobacter pylori bacteria, the leading cause of stomach cancer.",
-      "url": "https://gizmodo.com/this-experimental-vaccine-may-stop-stomach-cancer-in-its-tracks-2000857211",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Helicobacter-pylori-1280x853.jpg",
-      "date": "Mon, 28 Dec 2026 21:45:56 +0000"
+      "source": "Lifehacker",
+      "title": "One of the Best Living-Room-Ready Projectors Is $1,500 Off and Comes With a Free 120-Inch Screen",
+      "description": "The Awol Vision Aetherion Pro is 43% off right now.",
+      "url": "https://lifehacker.com/tech/awol-aetherion-ultra-short-throw-projector-sale-december-2026?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01MB1MATQ0JXSVAG7HVAHZS45X/hero-image.png",
+      "date": "Tue, 29 Dec 2026 19:30:00 +0000"
     },
     {
       "category": "eng",
@@ -688,42 +724,6 @@
       "url": "https://lifehacker.com/entertainment/gen-alpha-gen-z-slang-that-defined-2026?utm_medium=RSS",
       "image": "https://lifehacker.com/imagery/articles/01MAZ8V9RS6G3WYDNK3H3XR804/hero-image.webp",
       "date": "Mon, 28 Dec 2026 22:00:00 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "Lifehacker Deals Live Blog: The Best Tech Sales, All in One Place",
-      "description": "Keep up with all of the best deals that Lifehacker publishes, including laptops, speakers, TVs, security cameras, and more.",
-      "url": "https://lifehacker.com/lifehacker-deals-live-blog?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01K6182WX6ZDMX6P1Y4STAJQJ2/hero-image.jpg",
-      "date": "Mon, 28 Dec 2026 21:36:34 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "The Best Sales on Headphones and Earbuds Right Now",
-      "description": "Find great prices on headphones and earbuds from Bose, Sony, Soundcore, and more.",
-      "url": "https://lifehacker.com/best-deals-on-earbuds-and-headphones-right-now?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01HF2HFA1NX2ZENNBGHJ79AMPW/hero-image.png",
-      "date": "Mon, 28 Dec 2026 21:30:00 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "This 65-Inch Sony Bravia TV Is on Sale for Just Under $1,000 Right Now",
-      "description": "This mini LED 4K TV from Sony has deep blacks and impressive brightness.",
-      "url": "https://lifehacker.com/tech/sonys-65-inch-bravia-7-tv-deal-december-2026?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01MAZ7589TN5YYA53S0RH97ADN/hero-image.jpg",
-      "date": "Mon, 28 Dec 2026 21:09:30 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Lifehacker",
-      "title": "This Ridiculously Detailed Spreadsheet Has Helped Me Stick to My New Year’s Resolutions for Years",
-      "description": "If you’re interested in documenting your life, I've created a free, downloadable spreadsheet template.",
-      "url": "https://lifehacker.com/track-all-your-new-years-resolutions-with-a-ridiculously-detailed-spreadsheet?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01HF2H2SZBFEAW9AWXSWGYNT5G/hero-image.png",
-      "date": "Mon, 28 Dec 2026 19:30:00 +0000"
     }
   ],
   "starwars": [
@@ -901,6 +901,60 @@
     {
       "category": "starwars",
       "source": "Jedi News",
+      "title": "Oswald | Official Trailer | Streaming on Disney+ February 17th",
+      "description": "He's been waiting to share his magic with the world. Oswald, a 3-episode special event from director Jon Favreau, streams February 17th only on Disney+, and features Star Wars alumni Ravi Cabot-Conyers​​​​​ and Amy Sedaris. The post Oswald | Official Trailer | Streaming on Disney+ February 17th appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/film-music-tv/articles/oswald-official-trailer-streaming-on-disney-february-17th/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/maxresdefault-47-300x169.jpg",
+      "date": "Tue, 29 Dec 2026 19:17:19 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Jedi News",
+      "title": "Ahsoka Reunites with Ezra on Peridea | Star Wars: Ahsoka | Official Clip",
+      "description": "Ahsoka Tano, Sabine Wren and Ezra Bridger share an emotional reunion on Peridea! Stream the first season of Star Wars: Ahsoka now on Disney+, with the second season arriving on January 20th, 2027. The post Ahsoka Reunites with Ezra on Peridea | Star Wars: Ahsoka | Official Clip appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/film-music-tv/articles/ahsoka-reunites-with-ezra-on-peridea-star-wars-ahsoka-official-clip/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/maxresdefault-45-300x169.jpg",
+      "date": "Tue, 29 Dec 2026 16:38:23 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Jedi News",
+      "title": "Ben Burtt Discusses Editing the Prequels with George Lucas",
+      "description": "In a recent interview for Ray Gunn, available now on Netflix, Collider's Steve Weintraub talks to Academy Award winning sound designer Ben Burtt about what George Lucas actually watched when he brought him a first cut. The post Ben Burtt Discusses Editing the Prequels with George Lucas appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/film-music-tv/articles/ben-burtt-discusses-editing-the-prequels-with-george-lucas/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/Ben-Burtt-Dec26-300x201.jpg",
+      "date": "Tue, 29 Dec 2026 01:01:01 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Jedi News",
+      "title": "Sabine Wren’s Battle To Unite Mandalore | Star Wars Rebels | Star Wars Kids",
+      "description": "On a mission to recruit her family, the Mandalorian Clan Wren, for the Rebellion, Sabine travels to the Outer Rim planet Krownest with Kanan Jarrus and Ezra Bridger. Stream Star Wars Rebels on Disney+. The post Sabine Wren’s Battle To Unite Mandalore | Star Wars Rebels | Star Wars Kids appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/film-music-tv/articles/sabine-wrens-battle-to-unite-mandalore-star-wars-rebels-star-wars-kids/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/maxresdefault-43-300x169.jpg",
+      "date": "Tue, 29 Dec 2026 00:29:49 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Jedi News",
+      "title": "EFX Signature Edition Maul Shadow Lord Lightsaber Replica Preorder on December 29th",
+      "description": "EFX Collectibles have announced their latest Star Wars product as the Signature Edition Maul Shadow Lord Lightsaber Replica signed by Sam Witwer with an edition size of just 400, available for pre-order on December 29th, 2026 at noon ET | 5pm GMT. The post EFX Signature Edition Maul Shadow Lord Lightsaber Replica Preorder on December 29th appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/collecting/articles/efx-signature-edition-maul-shadow-lord-lightsaber-replica-preorder-on-december-29th/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/EFX-Maul-Shadow-Lord-03-Dec26-300x201.jpg",
+      "date": "Mon, 28 Dec 2026 21:43:41 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Jedi News",
+      "title": "Dave Filoni Wants to Build More Stories Set in the New Republic Era",
+      "description": "Speaking in the latest issue of SFX magazine, Dave Filoni has shared his excitement about the setting of the new season of Ahsoka and what it means for future stories, comparing it those told in the Rebels vs. Empire era. The post Dave Filoni Wants to Build More Stories Set in the New Republic Era appeared first on Jedi News .",
+      "url": "https://www.jedinews.com/film-music-tv/articles/dave-filoni-wants-to-build-more-stories-set-in-the-new-republic-era/",
+      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/Dave-Filoni-01-Dec26-300x201.jpg",
+      "date": "Mon, 28 Dec 2026 21:09:44 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Jedi News",
       "title": "Enjoy Stuff: TechnoRetrospective 2026",
       "description": "Jovial Jay and Shua bring you the latest episode of Enjoy Stuff: A TechnoRetro Podcast. The post Enjoy Stuff: TechnoRetrospective 2026 appeared first on Jedi News .",
       "url": "https://www.jedinews.com/podcasts/articles/enjoy-stuff-technoretrospective-2026/",
@@ -942,60 +996,6 @@
       "url": "https://www.jedinews.com/film-music-tv/articles/star-wars-vintage-droids-full-episode-marathon-3-full-episodes-star-wars-kids/",
       "image": "https://www.jedinews.com/wp-content/uploads/2026/12/maxresdefault-40-300x169.jpg",
       "date": "Mon, 28 Dec 2026 00:28:00 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "‘Small Talk’ with Warwick Davis Coming in 2027",
-      "description": "Something BIG is coming… and it’s called SMALL TALK! Join Warwick Davis OBE for a brand-new chat show coming in 2027 where big personalities, fascinating stories, laughter and a little magic come together. The post ‘Small Talk’ with Warwick Davis Coming in 2027 appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/film-music-tv/articles/small-talk-with-warwick-davis-coming-in-2027/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/maxresdefault-42-300x169.jpg",
-      "date": "Sun, 27 Dec 2026 19:07:59 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "‘Feel the Force’ as Pringles Return for 50th Anniversary of Star Wars",
-      "description": "Fourteen years after their last Star Wars promotion, Pringles are returning to a galaxy far, far away for the franchise's 50th anniversary with a new promotion and new flavours 'Feel the Force, Pass the Pringles' officially launching on January 5th, 2027. The post ‘Feel the Force’ as Pringles Return for 50th Anniversary of Star Wars appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/film-music-tv/articles/feel-the-force-as-pringles-return-for-50th-anniversary-of-star-wars/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/Pringles-Feel-the-Force-01-Dec26-300x201.jpg",
-      "date": "Sun, 27 Dec 2026 18:33:29 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "Happy Holidays from Ahsoka’s Rosario Dawson | Star Wars",
-      "description": "Celebrate the 50th Anniversary of Star Wars with a special message from Rosario Dawson. Watch the all-new season of Ahsoka streaming January 20th only on Disney+. The post Happy Holidays from Ahsoka’s Rosario Dawson | Star Wars appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/film-music-tv/articles/happy-holidays-from-ahsokas-rosario-dawson-star-wars/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/maxresdefault-41-300x169.jpg",
-      "date": "Sun, 27 Dec 2026 17:56:31 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "Mickey & Minnie Mouse Coming to Disney Parks in Costumes Inspired by Luke Skywalker & Princess Leia",
-      "description": "Over a decade after Kathleen Kennedy called quits on Disney characters as the stars of Star Wars, during the ABC Christmas Day Parade we got a first look at Mickey & Minnie returning to Disney Parks in costumes inspired by Luke Skywalker & Princess Leia. The post Mickey & Minnie Mouse Coming to Disney Parks in Costumes Inspired by Luke Skywalker & Princess Leia appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/events/articles/mickey-minnie-mouse-coming-to-disney-parks-in-costumes-inspired-by-luke-skywalker-princess-leia/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/Mickey-and-Minnie-Star-Wars-Dec26-300x201.jpg",
-      "date": "Sun, 27 Dec 2026 17:22:41 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "Three More Guests Announced for Rebel Scum Con IV, July 9th – 11th, 2027",
-      "description": "The next three guests for Rebel Scum Con IV have been announced as Jamie Glover, Andy Lister and Rino Romano, coming to the Irving Convention Center in Las Colinasis, Texas, between July 9th and 11th, 2027. The post Three More Guests Announced for Rebel Scum Con IV, July 9th – 11th, 2027 appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/events/articles/three-more-guests-announced-for-rebel-scum-con-iv-july-9th-11th-2027/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/12/Three-Rebel-Scum-Con-Guests-Announced-Dec26-300x201.jpg",
-      "date": "Sun, 27 Dec 2026 16:50:41 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Jedi News",
-      "title": "Watch Star Wars: Gobaith Newydd | Star Wars: A New Hope on S4C Now",
-      "description": "Star Wars: Gobaith Newydd, the Welsh language dub of Star Wars: A New Hope, produced by Lucasfilm and Disney in collaboration with S4C and the Welsh Government via Creative Wales, is now available to watch on S4C! The post Watch Star Wars: Gobaith Newydd | Star Wars: A New Hope on S4C Now appeared first on Jedi News .",
-      "url": "https://www.jedinews.com/film-music-tv/articles/watch-star-wars-gobaith-newydd-star-wars-a-new-hope-on-s4c-now/",
-      "image": "https://www.jedinews.com/wp-content/uploads/2026/11/maxresdefault-33-300x169.jpg",
-      "date": "Sun, 27 Dec 2026 16:16:59 +0000"
     }
   ],
   "youtube": [
