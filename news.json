@@ -1,6 +1,51 @@
 {
-  "updated": "2027-01-01T12:21:55.114946+00:00",
+  "updated": "2027-01-01T20:17:23.341925+00:00",
   "mkd": [
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "Џон Просер го „прикажува“ iPhone 18 со 9 GB RAM и без испакнување околу камерите",
+      "description": "Основниот iPhone 18 наводно ќе добие само 1 GB повеќе RAM меморија од претходникот, па можеби нема да го поддржува најспособниот „AI“ модел на Apple што работи на самиот уред. Ова го тврди Џон Просер, кој на 31 декември на својот YouTube канал „fpt.“ објави ново видео со рендери од телефонот во розова боја. Необичната […]",
+      "url": "https://smartportal.mk/novosti/smartfoni/jon-prosser-go-prikazuva-iphone-18/",
+      "image": "https://smartportal.mk/wp-content/uploads/2027/01/fpt-iphone-18-1-150x150.webp",
+      "date": "Fri, 01 Jan 2027 18:39:24 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "OpenAI потврдија дека апликацијата ChatGPT за компјутерите праќала локален код и кога аналитиката била исклучена",
+      "description": "OpenAI потврдија дека апликацијата ChatGPT за компјутерите, со која во јули беше споена апликацијата за програмирање Codex, праќала локални измени во кодот до нивните сервери и кога корисникот ја исклучил аналитиката. Грешката во Codex се појавила во јуни, а функцијата сега е исклучена, но бришењето на податоците ќе трае подолго од ветеното. Тибо Сотио од […]",
+      "url": "https://smartportal.mk/novosti/ai/openai-potvrda-chatgpt-aplikacija-prakjala-lokalen-kod/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/06/Depositphotos_692579234_XL-150x150.webp",
+      "date": "Fri, 01 Jan 2027 15:15:29 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "Samsung наводно планираат „телефото“ камера од 200 мегапиксели за Galaxy S28 Ultra",
+      "description": "Galaxy S27 Ultra сè уште не е претставен, а веќе има информации за камерите на неговиот наследник. Холандскиот портал GalaxyClub дознава дека Samsung за Galaxy S28 Ultra планираат „телефото“ камера од 200 мегапиксели, па со главната камера, која и сега е со таква резолуција, телефонот би имал две. Порталот не го открива изворот, а информацијата […]",
+      "url": "https://smartportal.mk/novosti/smartfoni/samsung-navodno-planiraat-telefoto-200-mp-s28-ultra/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/new-samsung-galaxy-s26-ultra-Depositphotos_870499722_XL-150x150.webp",
+      "date": "Fri, 01 Jan 2027 14:57:32 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "WhatsApp за Mac има код за детална статистика за разговорите без читање на пораките",
+      "description": "Во WhatsApp за Mac е откриен запис со 198 полиња посветен на еден разговор, во кој може да стои колку пати сте го отвориле профилот на другата страна и колку пораки исчезнале пред да ги прочитате. До ова дојдоа од Symbolic Software, компанија за применета криптографија од Париз, кои со „reverse engineering“ ја анализираа верзијата […]",
+      "url": "https://smartportal.mk/novosti/softver-prog/whatsapp-za-mac-kod-za-detalna-statistika/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/11/sankt-petersburg-russia-january-24-Depositphotos_181580026_XL-150x150.webp",
+      "date": "Fri, 01 Jan 2027 14:43:28 +0000"
+    },
+    {
+      "category": "mkd",
+      "source": "SmartPortal",
+      "title": "Независниот прелистувач Ladybird стигна и на Windows, многу порано од првично планираното",
+      "description": "Кога Ladybird излезе во алфа верзија за macOS и Linux, за Windows пишуваше само дека е планиран за подоцна. Чекањето заврши по пет недели, бидејќи алфа верзијата од 30 декември е достапна и за Windows, почнувајќи со верзијата 2026.53.0. Според оперативниот директор Јеле Раијмакерс, верзијата за Windows првично била планирана за 2028 година, но толку […]",
+      "url": "https://smartportal.mk/novosti/softver-prog/ladybird-stigna-i-na-windows/",
+      "image": "https://smartportal.mk/wp-content/uploads/2026/12/ladybird-logo-new-light.webp",
+      "date": "Fri, 01 Jan 2027 14:28:11 +0000"
+    },
     {
       "category": "mkd",
       "source": "SmartPortal",
@@ -45,51 +90,6 @@
       "url": "https://smartportal.mk/novosti/softver-prog/novata-catch-aplikacija-pokazuva-koga-prijatelite-se-slobodni-za-razgovor/",
       "image": "https://smartportal.mk/wp-content/uploads/2026/12/02-home-screen-light-with-neon-sign-dsc00092-150x150.webp",
       "date": "Wed, 30 Dec 2026 09:24:53 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Сега и бесплатните корисници на X може да објавуваат статии, но заработката останува за претплатниците",
-      "description": "Објавувањето статии на X, форматот за подолги текстови, повеќе не бара претплата. Мридул Сингхаи, кој работи на развојот на производите во X, објави дека „сите корисници (не само премиум) сега може да објавуваат статии“ на мрежата. Пишувањето е бесплатно, но заработката од него не е. За „наградната“ програма што X ја воведе во август потребни […]",
-      "url": "https://smartportal.mk/novosti/socijalni-mrezi/x-besplatni-korisnici-objava-statii/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/twitter-rebranding-mobile-icon-app-Depositphotos_723999908_XL.webp",
-      "date": "Tue, 29 Dec 2026 19:17:25 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "Anthropic исклучија скриена проверка на компјутерите во апликацијата Claude по обвинувања за шпионирање",
-      "description": "Десктоп апликацијата на Claude содржела скриена проверка која на дел од корисниците можела детално да им го прегледа компјутерот. Откако независни програмери ја објавија својата анализа, Ади Османи од тимот на Claude Code во Anthropic на 27 декември потврди на X дека тоа бил тест кој сега е исклучен. Целта, според Османи, била откривање на […]",
-      "url": "https://smartportal.mk/novosti/kompanii-institucii/anthropic-isklucija-skriena-proverka-po-obvinuvanja-za-spioniranje/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/bandung-indonesia-may-2026-photo-Depositphotos_883905928_XL-150x150.webp",
-      "date": "Tue, 29 Dec 2026 19:04:01 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "YourFlix ги прикажува филмовите од вашиот компјутер како на Netflix, но засега само на Linux",
-      "description": "Jellyfin и Plex можат да претворат папка со филмови во уредена библиотека со постери и описи, но за тоа бараат сервер што треба да се инсталира и одржува. Од порталот It’s FOSS сметаат дека тоа е многу работа за некој што само сака да ги гледа филмовите од својот диск, па ја направија YourFlix, бесплатна […]",
-      "url": "https://smartportal.mk/novosti/softver-prog/yourflix-linux-aplikacija/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/yourflix-home-150x150.webp",
-      "date": "Tue, 29 Dec 2026 18:49:54 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "АЕТМ: Речиси 800 милиони евра онлајн трансакции во првите 9 месеци од 2026 година – раст од 13,7%",
-      "description": "Вредност на реализирани трансакции Асоцијацијата за е-трговија ги анализираше најновите објавени податоци за трансакции на места на продажба за е-трговија на Народната банка на Република Македонија, согласно кои во првите девет месеци од 2026 година вредноста на вкупните трансакции направени кон е-продажни места од Македонци дома и во странство, како и од иматели на странски […]",
-      "url": "https://smartportal.mk/novosti/veb-i-bezbednost/aetm-recisi-800-milioni-evra-onlajn-transakcii-vo-prvite-9-meseci-od-2026/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/aetm-nbrm-pod-2026-sep-1-150x150.webp",
-      "date": "Tue, 29 Dec 2026 18:25:52 +0000"
-    },
-    {
-      "category": "mkd",
-      "source": "SmartPortal",
-      "title": "ВФП и Еуролинк oсигурување со стратешка инвестиција во македонскиот пензиски систем – преку ВФП Пензиско влегуваат во вториот пензиски столб",
-      "description": "Агенцијата за супервизија на капитално финансирано пензиско осигурување (МАПАС) издаде дозвола за проширување на дејноста на ВФП Пензиско со управување со задолжителни пензиски фондови. По започнувањето на работењето на новиот задолжителен пензиски фонд, граѓаните ќе имаат дополнителна можност за избор на друштво кое ќе управува со нивните пензиски заштеди. Што значи влезот на ново пензиско […]",
-      "url": "https://smartportal.mk/novosti/kompanii-institucii/vfp-i-eurolink-so-strateska-investicija-vo-mk-penziski-sistem/",
-      "image": "https://smartportal.mk/wp-content/uploads/2026/12/938832717_1604695145017384_7680855344965174349_n-150x150.webp",
-      "date": "Tue, 29 Dec 2026 13:02:59 +0000"
     },
     {
       "category": "mkd",
@@ -276,6 +276,15 @@
     {
       "category": "de",
       "source": "Tarnkappe",
+      "title": "Antopolis: Horror-Raubkopie, FitGirl und das Rätsel um eine verschwundene Schwester",
+      "description": "Antopolis wird als Raubkopie zum Horror-Game: Sieben Akte, drei Enden, rätselhafte Inhalte. Was steckt hinter der unheimlichen Spielversion? Der Artikel Antopolis: Horror-Raubkopie, FitGirl und das Rätsel um eine verschwundene Schwester erschien zuerst auf TARNKAPPE.INFO",
+      "url": "https://tarnkappe.info/artikel/gaming/antopolis-raubkopie-horror-game-338367.html",
+      "image": "https://cdn.tarnkappe.info/wp-content/uploads/Unheimliches-Ameisenreich-mit-flackerndem-Gesicht.png",
+      "date": "Fri, 01 Jan 2027 17:15:02 +0000"
+    },
+    {
+      "category": "de",
+      "source": "Tarnkappe",
       "title": "Ounce86 erlaubt PC-Spiele auf der Nintendo Switch 2",
       "description": "Mit der Homebrew-Lösung Ounce86 laufen bald PC-Spiele auf der Nintendo Switch 2. So auch \"Red Dead Redemption 2\", \"Half-Life 2\" und weitere. Der Artikel Ounce86 erlaubt PC-Spiele auf der Nintendo Switch 2 erschien zuerst auf TARNKAPPE.INFO",
       "url": "https://tarnkappe.info/artikel/gaming/ounce86-erlaubt-pc-spiele-auf-der-nintendo-switch-2-338349.html",
@@ -443,18 +452,63 @@
       "url": "https://tarnkappe.info/artikel/netzpolitik/vorratsdatenspeicherung-ip-speicherfrist-337210.html",
       "image": "https://cdn.tarnkappe.info/wpimg/vorratsdatenspeicherung-ip-speicherfrist",
       "date": "Sat, 19 Dec 2026 15:47:15 +0000"
-    },
-    {
-      "category": "de",
-      "source": "Tarnkappe",
-      "title": "ChatGPT Skydive: KI übernimmt den PC – wollen wir das wirklich?",
-      "description": "ChatGPT Skydive steuert den PC per Sprache und Text. OpenAI verspricht mehr Tempo. Doch wie sicher ist die KI? Der Artikel ChatGPT Skydive: KI übernimmt den PC – wollen wir das wirklich? erschien zuerst auf TARNKAPPE.INFO",
-      "url": "https://tarnkappe.info/artikel/kuenstliche-intelligenz/chatgpt-skydive-pc-steuerung-337196.html",
-      "image": "https://cdn.tarnkappe.info/wpimg/chatgpt-skydive-pc-steuerung",
-      "date": "Thu, 17 Dec 2026 16:50:56 +0000"
     }
   ],
   "eng": [
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Virginia Becomes the Latest State to Declare a State of Emergency Over Cyberattacks",
+      "description": "That's at least five states now. Where's the federal response?",
+      "url": "https://gizmodo.com/virginia-becomes-the-latest-state-to-declare-a-state-of-emergency-over-cyberattacks-2000859372",
+      "image": "https://gizmodo.com/app/uploads/2027/01/GettyImages-2305000045-1280x853.jpg",
+      "date": "Fri, 01 Jan 2027 18:09:28 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "The Films and Shows You Should Be Streaming in January 2027",
+      "description": "We've picked out the best horror, sci-fi, and genre titles coming to Netflix, Hulu, Disney+, and more this month.",
+      "url": "https://gizmodo.com/the-films-and-shows-you-should-be-streaming-in-january-2027-2000857399",
+      "image": "https://gizmodo.com/app/uploads/2027/01/Nerds-Watch-Jan-2027-a-1280x853.jpg",
+      "date": "Fri, 01 Jan 2027 17:00:21 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Trump’s Ban on Chinese EVs Surely Is a Win for Detroit, Right?",
+      "description": "We won't see Chinese EVs in the U.S. for at least 15 years.",
+      "url": "https://gizmodo.com/trumps-ban-on-chinese-evs-surely-is-a-win-for-detroit-right-2000859346",
+      "image": "https://gizmodo.com/app/uploads/2026/12/BYD-2025-1280x853.jpg",
+      "date": "Fri, 01 Jan 2027 16:43:27 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "77 New Sci-Fi, Fantasy, and Horror Books Releasing in January",
+      "description": "Get 2027 started off right by digging into this towering pile of titles from Sarah J. Maas, Chuck Palahniuk, Heather Fawcett, and more.",
+      "url": "https://gizmodo.com/77-new-sci-fi-fantasy-and-horror-books-releasing-in-january-2000856315",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Jan_books_top_art-1280x853.jpg",
+      "date": "Fri, 01 Jan 2027 15:00:36 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "Historian Finds Unknown Lawsuit Against Shakespeare, Filling a ‘Crucial Gap’ in His Life Story",
+      "description": "Not even the greats could escape the common fate of an early-career writer.",
+      "url": "https://gizmodo.com/historian-finds-unknown-lawsuit-against-shakespeare-filling-a-crucial-gap-in-his-life-story-2000859022",
+      "image": "https://gizmodo.com/app/uploads/2026/12/William_Shakespeare_memorial_at_Southwark_Cathedral_detail-1280x853.jpg",
+      "date": "Fri, 01 Jan 2027 14:30:03 +0000"
+    },
+    {
+      "category": "eng",
+      "source": "Gizmodo",
+      "title": "We Visited a Galaxy Far, Far, Away: The Set of ‘Ahsoka’ Season 2",
+      "description": "io9 was among a small group of journalists who visited the 'Star Wars' set outside of London. Here's part one of the experience.",
+      "url": "https://gizmodo.com/we-visited-a-galaxy-far-far-away-the-set-of-ahsoka-season-2-2000857296",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Ahsoka-S2-set-visit-1-1280x853.jpg",
+      "date": "Fri, 01 Jan 2027 13:00:25 +0000"
+    },
     {
       "category": "eng",
       "source": "Gizmodo",
@@ -583,60 +637,6 @@
     },
     {
       "category": "eng",
-      "source": "Gizmodo",
-      "title": "What We’re Expecting at CES 2027",
-      "description": "The biggest tech show of the year is going to be so AI-pilled.",
-      "url": "https://gizmodo.com/ces-2027-predictions-2000856832",
-      "image": "https://gizmodo.com/app/uploads/2026/12/GettyImages-2254308225-1280x853.jpg",
-      "date": "Thu, 31 Dec 2026 11:30:24 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "The Best Gadgets of December 2026",
-      "description": "Let's say goodbye to a not-so-calming end to an absolutely hectic year in tech.",
-      "url": "https://gizmodo.com/best-gadgets-december-2026-2000858234",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Gizmodo_BestGadgets_DEC2026-1280x853.jpg",
-      "date": "Thu, 31 Dec 2026 11:00:55 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "NSA Discloses AI-Fueled Encryption Discoveries Affect Widely Used P-256 Algorithm, Others",
-      "description": "Officials hadn't named the encryption algorithms in question in a warning earlier this month, raising the hair on some experts' necks.",
-      "url": "https://gizmodo.com/nsa-discloses-ai-fueled-encryption-discoveries-affect-widely-used-p-256-algorithm-others-2000859164",
-      "image": "https://gizmodo.com/app/uploads/2026/11/nsa-headquarters-fort-meade-1280x853.jpg",
-      "date": "Thu, 31 Dec 2026 02:48:24 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Satoshi Nakamoto May Have Mined Early Bitcoin With a PS3",
-      "description": "Researchers also claim Satoshi may have more bitcoin than previously assumed.",
-      "url": "https://gizmodo.com/satoshi-nakamoto-may-have-mined-early-bitcoin-with-a-ps3-2000859093",
-      "image": "https://gizmodo.com/app/uploads/2024/10/A-Statue-of-the-Mysterious-Bitcoin-Inventor-Satoshi-Nakamoto-in-Budapest-Park-1024x683.jpg",
-      "date": "Wed, 30 Dec 2026 23:43:58 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Release Roger Corman’s ‘Fantastic Four,’ You Cowards",
-      "description": "Joseph Culp, who starred in the shelved 1994 'Fantastic Four' film as Doctor Doom, is asking fans to sign a petition lobbying for its release.",
-      "url": "https://gizmodo.com/release-roger-cormans-fantastic-four-you-cowards-2000859018",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Joseph-Culp-Avengers-Doomsday-premiere-main-1280x853.jpg",
-      "date": "Wed, 30 Dec 2026 23:00:42 +0000"
-    },
-    {
-      "category": "eng",
-      "source": "Gizmodo",
-      "title": "Elon Musk’s SpaceX Secretly Used Claude to Train Grok: Report",
-      "description": "Musk quickly fired back, calling the New York Times \"truly the worst piece of shit rag that has ever blighted the face of this Earth.\"",
-      "url": "https://gizmodo.com/elon-musks-spacex-secretly-used-claude-to-train-grok-report-2000859014",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Musk-1280x853.jpeg",
-      "date": "Wed, 30 Dec 2026 22:49:32 +0000"
-    },
-    {
-      "category": "eng",
       "source": "Lifehacker",
       "title": "Where to Find How Much an Empty Gym Machine Weighs",
       "description": "There isn't a standard answer for Smith machines or leg presses.",
@@ -730,6 +730,15 @@
     {
       "category": "starwars",
       "source": "Star Wars News Net",
+      "title": "‘Ahsoka’ Season 2 Full Trailer Breakdown",
+      "description": "The trailer for Ahsoka Season 2 has arrived, giving us a clearer picture of the large-scale war that will take The post ‘Ahsoka’ Season 2 Full Trailer Breakdown appeared first on Star Wars News Net .",
+      "url": "https://www.starwarsnewsnet.com/2027/01/ahsoka-season-2-full-trailer-breakdown.html",
+      "image": "https://www.starwarsnewsnet.com/wp-content/uploads/2027/01/AHSOKA-FF-1.2.28-scaled.jpg",
+      "date": "Fri, 01 Jan 2027 14:00:18 +0000"
+    },
+    {
+      "category": "starwars",
+      "source": "Star Wars News Net",
       "title": "‘Ahsoka’ Season 2 Full Trailer Released Online",
       "description": "Happy New Year! Lucasfilm debuted the second trailer for Ahsoka Season 2 during Dick Clark’s New Year’s Rockin’ Eve, 20 days The post ‘Ahsoka’ Season 2 Full Trailer Released Online appeared first on Star Wars News Net .",
       "url": "https://www.starwarsnewsnet.com/2027/01/ahsoka-season-2-full-trailer-released-online.html",
@@ -798,15 +807,6 @@
       "url": "https://www.starwarsnewsnet.com/2026/12/merry-christmas-from-the-star-wars-news-net-team-3.html",
       "image": "https://www.starwarsnewsnet.com/wp-content/uploads/2021/12/r2-dr-c-3po-christmas1.jpg",
       "date": "Fri, 25 Dec 2026 20:29:44 +0000"
-    },
-    {
-      "category": "starwars",
-      "source": "Star Wars News Net",
-      "title": "Lumpawaroo – ‘Star Wars’ Character Spotlight",
-      "description": "This Life Day edition of our Star Wars Character Spotlight takes a look at Lumpawaroo, son of Chewbacca, also known The post Lumpawaroo – ‘Star Wars’ Character Spotlight appeared first on Star Wars News Net .",
-      "url": "https://www.starwarsnewsnet.com/2026/12/lumpawaroo-star-wars-character-spotlight.html",
-      "image": "https://www.starwarsnewsnet.com/wp-content/uploads/2026/12/Lumpawaroo-watches-holo.jpg",
-      "date": "Fri, 25 Dec 2026 13:00:14 +0000"
     },
     {
       "category": "starwars",
@@ -985,7 +985,7 @@
       "title": "Coffee With Kenobi #875: Star Wars: Looking Back at 2026 and Ahead to 2027",
       "description": "Join Dan Zehr and co for episode 875 of Coffee With Kenobi. The post Coffee With Kenobi #875: Star Wars: Looking Back at 2026 and Ahead to 2027 appeared first on Jedi News .",
       "url": "https://www.jedinews.com/podcasts/articles/coffee-with-kenobi-875-star-wars-looking-back-at-2026-and-ahead-to-2027/",
-      "image": "",
+      "image": "https://www.jedinews.com/wp-content/uploads/2026/01/xJediNews_Header_1800x250_Jan26.png.pagespeed.ic.KzOLyYEYh1.webp",
       "date": "Wed, 30 Dec 2026 18:25:50 +0000"
     },
     {
@@ -999,6 +999,15 @@
     }
   ],
   "youtube": [
+    {
+      "category": "youtube",
+      "source": "Hood Informatik",
+      "title": "Claude verschickt Chat Daten an Dritte weiter... #informatik #claude #cybersecurity #news",
+      "description": "",
+      "url": "https://www.youtube.com/shorts/d-NGi8mpSk0",
+      "image": "https://i.ytimg.com/vi/d-NGi8mpSk0/hqdefault.jpg",
+      "date": "2027-01-01T17:41:03+00:00"
+    },
     {
       "category": "youtube",
       "source": "Hood Informatik",
@@ -1079,15 +1088,6 @@
       "url": "https://www.youtube.com/shorts/NrEQiqW-PVo",
       "image": "https://i.ytimg.com/vi/NrEQiqW-PVo/hqdefault.jpg",
       "date": "2026-12-22T16:00:10+00:00"
-    },
-    {
-      "category": "youtube",
-      "source": "Hood Informatik",
-      "title": "Der Bundestag speichert jetzt deine IP-Adresse. Was das technisch wirklich bringt",
-      "description": "",
-      "url": "https://www.youtube.com/watch?v=nlefuj9RHK0",
-      "image": "https://i.ytimg.com/vi/nlefuj9RHK0/hqdefault.jpg",
-      "date": "2026-12-20T11:14:41+00:00"
     },
     {
       "category": "youtube",
